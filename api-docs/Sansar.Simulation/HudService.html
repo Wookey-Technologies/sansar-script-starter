@@ -219,7 +219,7 @@
     </div>
     <div class="Remarks" id="T:Sansar.Simulation.HudService:Docs">
       <h2 class="Section">Remarks</h2>
-      <div class="SectionBox" id="T:Sansar.Simulation.HudService:Docs:Remarks">Private services address one player; broadcast services retain state for all current players and late joiners. Handles belong to their creating script and end on script stop or world teardown. Limits: 16 layers and 64 elements per script per scope; private scope is per player. A recipient allows 256 layers and 1024 elements across scripts. Setters coalesce every 100 ms at most.</div>
+      <div class="SectionBox" id="T:Sansar.Simulation.HudService:Docs:Remarks">Private services address one player; broadcast services retain state for all current players and late joiners. Handles belong to their creating script and end on script stop or world teardown. Limits: 16 layers per owner/scope, 64 broadcast or 128 private counted elements per owner (private per player). Panel/Stack/Grid are free. A recipient allows 256 layers, 1024 counted elements and 2048 total records across scripts. Setters coalesce every 100 ms at most.</div>
       <h2 class="Section">Requirements</h2>
       <div class="SectionBox" id="T:Sansar.Simulation.HudService:Docs:Version Information">
         <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -261,8 +261,28 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.HudService.ClearTheme()">ClearTheme</a>
+                  </b>()<blockquote>Resets the shared script owner default to Native.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.HudService.CreateLayer(System.String)">CreateLayer</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>)<nobr> : <a href="../Sansar.Simulation/HudLayer.html">HudLayer</a></nobr><blockquote>Creates a layer in this service's private-player or retained broadcast scope.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudService.SetTheme(Sansar.Simulation.HudTheme)">SetTheme</a>
+                  </b>(<a href="../Sansar.Simulation/HudTheme.html">HudTheme</a>)<blockquote>Publishes a complete theme snapshot. Null throws ArgumentNullException; invalid tokens throw ArgumentException.</blockquote></td>
               </tr>
             </table>
           </div>
@@ -272,6 +292,20 @@
     <div class="Members" id="T:Sansar.Simulation.HudService:Members">
       <h2 class="Section" id="MemberDetails">Member Details</h2>
       <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.HudService.ClearTheme()">ClearTheme Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudService.ClearTheme():member">
+          <div class="msummary">Resets the shared script owner default to Native.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearTheme</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudService.ClearTheme():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudService.ClearTheme():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.HudService.CreateLayer(System.String)">CreateLayer Method</h3>
         <blockquote id="M:Sansar.Simulation.HudService.CreateLayer(System.String):member">
           <div class="msummary">Creates a layer in this service's private-player or retained broadcast scope.</div>
@@ -289,7 +323,7 @@
           <h4 class="Subsection">Returns</h4>
           <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudService.CreateLayer(System.String):Returns">The script-owned layer.</blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.HudService.CreateLayer(System.String):Remarks">At most 16 layers and 64 elements per script per scope; private scope is per player.
+          <div class="SectionBox" id="M:Sansar.Simulation.HudService.CreateLayer(System.String):Remarks">At most 16 layers per script/scope, 64 broadcast or 128 private counted elements per script (private per player); Panel/Stack/Grid are free.
             Invalid names raise ArgumentException; exhausted limits raise InvalidOperationException.
             Broadcast layers replay to late joiners. All layers are removed on script stop; private layers also end on player departure.
             <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
@@ -362,6 +396,31 @@ public class HudExample : SceneObjectScript
 </pre></td></tr></table></div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.HudService.CreateLayer(System.String):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudService.SetTheme(Sansar.Simulation.HudTheme)">SetTheme Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudService.SetTheme(Sansar.Simulation.HudTheme):member">
+          <div class="msummary">Publishes a complete theme snapshot. Null throws ArgumentNullException; invalid tokens throw ArgumentException.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetTheme</b> (<a href="../Sansar.Simulation/HudTheme.html">HudTheme</a> theme)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudService.SetTheme(Sansar.Simulation.HudTheme):Parameters">
+            <dl>
+              <dt>
+                <i>theme</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudService.SetTheme(Sansar.Simulation.HudTheme):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudService.SetTheme(Sansar.Simulation.HudTheme):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

@@ -220,7 +220,10 @@
     <div class="Remarks" id="T:Sansar.Simulation.HudLayout:Docs">
       <h2 class="Section">Remarks</h2>
       <div class="SectionBox" id="T:Sansar.Simulation.HudLayout:Docs:Remarks">Offsets and sizes must be finite; width and height must be positive. CriticalSafe is the default.
-            Mutate a layout and assign it back to update an element. A layer's private or broadcast scope applies to every element.</div>
+            Mutate a layout and assign it back to update an element. Assignment makes the layout explicit, even if values are unchanged.
+            Unchanged parameterless CreatePanel/Stack/Grid/Image/Button layouts reset anchor/pivot to TopLeft and offsets to zero
+            atomically on first parenting, retaining size, safe area and auto-size settings. Explicit layouts retain their offsets.
+            A layer's private or broadcast scope applies to every element.</div>
       <h2 class="Section">Requirements</h2>
       <div class="SectionBox" id="T:Sansar.Simulation.HudLayout:Docs:Version Information">
         <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>

@@ -604,6 +604,18 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.ObjectPrivate.GetComponents``1()">GetComponents&lt;ComponentClass&gt;</a>
+                  </b>()<nobr> : <i title="The component type, such as  or .">ComponentClass</i>[]</nobr><blockquote>
+            Gets all components of a specific type on this ObjectPrivate.
+            </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.ObjectPrivate.LookupScripts()">LookupScripts</a>
                   </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[]</nobr><blockquote>
             Get handles to the scripts on the ObjectPrivate
@@ -1313,7 +1325,7 @@
             Looks up scripts on this ObjectPrivate that match the interface type.
             </div>
           <h2>Syntax</h2>
-          <div class="Signature">[Sansar.Script.Interface]<br />[Sansar.Script.NonReflective]<br />[System.Runtime.CompilerServices.IteratorStateMachine(typeof(Sansar.Simulation.ObjectPrivate/&lt;FindScripts&gt;d__72`1))]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Collections.Generic.IEnumerable`1">IEnumerable&lt;TInterface&gt;</a> <b>FindScripts&lt;TInterface&gt;</b> ()<br /> where TInterface : class</div>
+          <div class="Signature">[Sansar.Script.Interface]<br />[Sansar.Script.NonReflective]<br />[System.Runtime.CompilerServices.IteratorStateMachine(typeof(Sansar.Simulation.ObjectPrivate/&lt;FindScripts&gt;d__73`1))]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Collections.Generic.IEnumerable`1">IEnumerable&lt;TInterface&gt;</a> <b>FindScripts&lt;TInterface&gt;</b> ()<br /> where TInterface : class</div>
           <h4 class="Subsection">Type Parameters</h4>
           <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ObjectPrivate.FindScripts``1():Type Parameters">
             <dl>
@@ -1338,7 +1350,7 @@
             Looks up scripts on this ObjectPrivate that match the interface type by class name.
             </div>
           <h2>Syntax</h2>
-          <div class="Signature">[Sansar.Script.Interface]<br />[Sansar.Script.NonReflective]<br />[System.Runtime.CompilerServices.IteratorStateMachine(typeof(Sansar.Simulation.ObjectPrivate/&lt;FindScripts&gt;d__71`1))]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Collections.Generic.IEnumerable`1">IEnumerable&lt;TInterface&gt;</a> <b>FindScripts&lt;TInterface&gt;</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> name)<br /> where TInterface : class</div>
+          <div class="Signature">[Sansar.Script.Interface]<br />[Sansar.Script.NonReflective]<br />[System.Runtime.CompilerServices.IteratorStateMachine(typeof(Sansar.Simulation.ObjectPrivate/&lt;FindScripts&gt;d__72`1))]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Collections.Generic.IEnumerable`1">IEnumerable&lt;TInterface&gt;</a> <b>FindScripts&lt;TInterface&gt;</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> name)<br /> where TInterface : class</div>
           <h4 class="Subsection">Type Parameters</h4>
           <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ObjectPrivate.FindScripts``1(System.String):Type Parameters">
             <dl>
@@ -1474,6 +1486,32 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ObjectPrivate.GetComponentCount(Sansar.Simulation.ComponentType):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.ObjectPrivate.GetComponents``1()">GetComponents&lt;ComponentClass&gt; Generic Method</h3>
+        <blockquote id="M:Sansar.Simulation.ObjectPrivate.GetComponents``1():member">
+          <div class="msummary">
+            Gets all components of a specific type on this ObjectPrivate.
+            </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <i title="The component type, such as  or .">ComponentClass</i>[] <b>GetComponents&lt;ComponentClass&gt;</b> ()<br /> where ComponentClass : class</div>
+          <h4 class="Subsection">Type Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ObjectPrivate.GetComponents``1():Type Parameters">
+            <dl>
+              <dt>
+                <i>ComponentClass</i>
+              </dt>
+              <dd>The component type, such as <a href="../Sansar.Simulation/RopeComponent.html">Sansar.Simulation.RopeComponent</a> or <a href="../Sansar.Simulation/RigidBodyComponent.html">Sansar.Simulation.RigidBodyComponent</a>.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ObjectPrivate.GetComponents``1():Returns">An array of all matching components on this ObjectPrivate, or an empty array if none are found.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ObjectPrivate.GetComponents``1():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ObjectPrivate.GetComponents``1():Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

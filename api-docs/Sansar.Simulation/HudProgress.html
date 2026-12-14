@@ -219,7 +219,7 @@
     </div>
     <div class="Remarks" id="T:Sansar.Simulation.HudProgress:Docs">
       <h2 class="Section">Remarks</h2>
-      <div class="SectionBox" id="T:Sansar.Simulation.HudProgress:Docs:Remarks">Private services address one player; broadcast services retain state for all current players and late joiners. Handles belong to their creating script and end on script stop or world teardown. Limits: 16 layers and 64 elements per script per scope; private scope is per player. A recipient allows 256 layers and 1024 elements across scripts. Setters coalesce every 100 ms at most.</div>
+      <div class="SectionBox" id="T:Sansar.Simulation.HudProgress:Docs:Remarks">Private services address one player; broadcast services retain state for all current players and late joiners. Handles belong to their creating script and end on script stop or world teardown. Limits: 16 layers per owner/scope, 64 broadcast or 128 private counted elements per owner (private per player). Panel/Stack/Grid are free. A recipient allows 256 layers, 1024 counted elements and 2048 total records across scripts. Setters coalesce every 100 ms at most.</div>
       <h2 class="Section">Requirements</h2>
       <div class="SectionBox" id="T:Sansar.Simulation.HudProgress:Docs:Version Information">
         <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -233,6 +233,21 @@
         <div class="SectionBox" id="Public Properties">
           <div class="SubsectionBox">
             <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HudProgress.ChildOrder">ChildOrder</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Sibling layout order in -32768..32767; ties use element identity. Independent of paint order; defaults to zero.</td>
+              </tr>
               <tr valign="top">
                 <td>
                   <div>
@@ -306,6 +321,21 @@
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
                   </i>. Opacity in 0..1; defaults to 1. Assigning cancels its opacity fade.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HudProgress.Parent">Parent</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/IHudContainer.html">IHudContainer</a>
+                  </i>. Live Panel, Stack, Grid or Scroll in this layer; null detaches to root. Maximum depth eight; cycles and invalid moves reject atomically.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -391,6 +421,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.HudProgress.ClearRange()">ClearRange</a>
+                  </b>()<blockquote>Removes only the range band.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.HudProgress.FadeOpacity(System.Single,System.Single,System.Double,System.Boolean)">FadeOpacity</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Starts a server-stamped linear opacity fade in this layer's scope.</blockquote></td>
               </tr>
@@ -401,8 +441,38 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.HudProgress.InheritTheme()">InheritTheme</a>
+                  </b>()<blockquote>Inherits supported theme styles; retains requested values, geometry, text and game data.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.HudProgress.Remove()">Remove</a>
                   </b>()<blockquote>Removes this element from its private player or all broadcast recipients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudProgress.SetMarkers(System.Collections.Generic.IEnumerable{Sansar.Simulation.HudProgressMarker})">SetMarkers</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Collections.Generic.IEnumerable`1">IEnumerable&lt;HudProgressMarker&gt;</a>)<blockquote>Replaces at most sixteen passive markers atomically. Empty clears; input order is paint order.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudProgress.SetRange(System.Single,System.Single,Sansar.Color)">SetRange</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar/Color.html">Sansar.Color</a>)<blockquote>Sets a passive hatched range; finite 0 &lt;= start &lt;= end &lt;= 1 and linear RGBA in 0..1.</blockquote></td>
               </tr>
             </table>
           </div>
@@ -438,6 +508,38 @@
           <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.AnimateValue(System.Single,System.Single,System.Double):Remarks">Late joiners see remaining animation. Invalid values raise ArgumentException; invalid handles raise InvalidOperationException.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.AnimateValue(System.Single,System.Single,System.Double):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HudProgress.ChildOrder">ChildOrder Property</h3>
+        <blockquote id="P:Sansar.Simulation.HudProgress.ChildOrder:member">
+          <div class="msummary">Sibling layout order in -32768..32767; ties use element identity. Independent of paint order; defaults to zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>ChildOrder</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudProgress.ChildOrder:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudProgress.ChildOrder:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudProgress.ChildOrder:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudProgress.ClearRange()">ClearRange Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudProgress.ClearRange():member">
+          <div class="msummary">Removes only the range band.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearRange</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.ClearRange():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.ClearRange():Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -506,6 +608,20 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.HudProgress.InheritTheme()">InheritTheme Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudProgress.InheritTheme():member">
+          <div class="msummary">Inherits supported theme styles; retains requested values, geometry, text and game data.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>InheritTheme</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.InheritTheme():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.InheritTheme():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.HudProgress.Layout">Layout Property</h3>
         <blockquote id="P:Sansar.Simulation.HudProgress.Layout:member">
           <div class="msummary">Finite layout, positive width and height, nine-point anchors; defaults to top-left 320 by 40 in CriticalSafe.</div>
@@ -538,6 +654,22 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.HudProgress.Parent">Parent Property</h3>
+        <blockquote id="P:Sansar.Simulation.HudProgress.Parent:member">
+          <div class="msummary">Live Panel, Stack, Grid or Scroll in this layer; null detaches to root. Maximum depth eight; cycles and invalid moves reject atomically.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/IHudContainer.html">IHudContainer</a> <b>Parent</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudProgress.Parent:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudProgress.Parent:Remarks">Reparenting preserves identity and cancels held input. Removing a container invalidates every descendant.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudProgress.Parent:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.HudProgress.Remove()">Remove Method</h3>
         <blockquote id="M:Sansar.Simulation.HudProgress.Remove():member">
           <div class="msummary">Removes this element from its private player or all broadcast recipients.</div>
@@ -547,6 +679,68 @@
           <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.Remove():Remarks">Repeated removal is harmless while its layer and script are alive. Only the creating script may remove it.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.Remove():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudProgress.SetMarkers(System.Collections.Generic.IEnumerable{Sansar.Simulation.HudProgressMarker})">SetMarkers Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudProgress.SetMarkers(System.Collections.Generic.IEnumerable{Sansar.Simulation.HudProgressMarker}):member">
+          <div class="msummary">Replaces at most sixteen passive markers atomically. Empty clears; input order is paint order.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetMarkers</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Collections.Generic.IEnumerable`1">IEnumerable&lt;HudProgressMarker&gt;</a> markers)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudProgress.SetMarkers(System.Collections.Generic.IEnumerable{Sansar.Simulation.HudProgressMarker}):Parameters">
+            <dl>
+              <dt>
+                <i>markers</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.SetMarkers(System.Collections.Generic.IEnumerable{Sansar.Simulation.HudProgressMarker}):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.SetMarkers(System.Collections.Generic.IEnumerable{Sansar.Simulation.HudProgressMarker}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudProgress.SetRange(System.Single,System.Single,Sansar.Color)">SetRange Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudProgress.SetRange(System.Single,System.Single,Sansar.Color):member">
+          <div class="msummary">Sets a passive hatched range; finite 0 &lt;= start &lt;= end &lt;= 1 and linear RGBA in 0..1.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetRange</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> start, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> end, <a href="../Sansar/Color.html">Sansar.Color</a> colour)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudProgress.SetRange(System.Single,System.Single,Sansar.Color):Parameters">
+            <dl>
+              <dt>
+                <i>start</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>colour</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.SetRange(System.Single,System.Single,Sansar.Color):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudProgress.SetRange(System.Single,System.Single,Sansar.Color):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

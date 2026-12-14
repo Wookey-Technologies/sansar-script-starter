@@ -219,7 +219,7 @@
     </div>
     <div class="Remarks" id="T:Sansar.Simulation.HudText:Docs">
       <h2 class="Section">Remarks</h2>
-      <div class="SectionBox" id="T:Sansar.Simulation.HudText:Docs:Remarks">Private services address one player; broadcast services retain state for all current players and late joiners. Handles belong to their creating script and end on script stop or world teardown. Limits: 16 layers and 64 elements per script per scope; private scope is per player. A recipient allows 256 layers and 1024 elements across scripts. Setters coalesce every 100 ms at most.</div>
+      <div class="SectionBox" id="T:Sansar.Simulation.HudText:Docs:Remarks">Private services address one player; broadcast services retain state for all current players and late joiners. Handles belong to their creating script and end on script stop or world teardown. Limits: 16 layers per owner/scope, 64 broadcast or 128 private counted elements per owner (private per player). Panel/Stack/Grid are free. A recipient allows 256 layers, 1024 counted elements and 2048 total records across scripts. Setters coalesce every 100 ms at most.</div>
       <h2 class="Section">Requirements</h2>
       <div class="SectionBox" id="T:Sansar.Simulation.HudText:Docs:Version Information">
         <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -247,6 +247,21 @@
                   <i>
                     <a href="../Sansar.Simulation/HudAlignment.html">HudAlignment</a>
                   </i>. Left, Center or Right; defaults to Left.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HudText.ChildOrder">ChildOrder</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Sibling layout order in -32768..32767; ties use element identity. Independent of paint order; defaults to zero.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -359,6 +374,21 @@
                 </td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.HudText.Parent">Parent</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/IHudContainer.html">IHudContainer</a>
+                  </i>. Live Panel, Stack, Grid or Scroll in this layer; null detaches to root. Maximum depth eight; cycles and invalid moves reject atomically.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.HudText.Text">Text</a>
                   </b>
                 </td>
@@ -446,6 +476,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.HudText.InheritTheme()">InheritTheme</a>
+                  </b>()<blockquote>Inherits supported theme styles; retains requested values, geometry, text and game data.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.HudText.Remove()">Remove</a>
                   </b>()<blockquote>Removes this element from its private player or all broadcast recipients.</blockquote></td>
               </tr>
@@ -470,6 +510,24 @@
           <div class="SectionBox" id="P:Sansar.Simulation.HudText.Alignment:Remarks">Retains this layer's private or broadcast scope. Only the creating script may access the handle. Invalid values raise ArgumentException; removed or foreign handles raise InvalidOperationException. Setters coalesce at most every 100 ms.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.HudText.Alignment:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HudText.ChildOrder">ChildOrder Property</h3>
+        <blockquote id="P:Sansar.Simulation.HudText.ChildOrder:member">
+          <div class="msummary">Sibling layout order in -32768..32767; ties use element identity. Independent of paint order; defaults to zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>ChildOrder</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudText.ChildOrder:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudText.ChildOrder:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudText.ChildOrder:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -588,6 +646,20 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.HudText.InheritTheme()">InheritTheme Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudText.InheritTheme():member">
+          <div class="msummary">Inherits supported theme styles; retains requested values, geometry, text and game data.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>InheritTheme</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudText.InheritTheme():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudText.InheritTheme():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.HudText.Layout">Layout Property</h3>
         <blockquote id="P:Sansar.Simulation.HudText.Layout:member">
           <div class="msummary">Finite layout, positive width and height, nine-point anchors; defaults to top-left 320 by 40 in CriticalSafe.</div>
@@ -633,6 +705,22 @@
           <div class="SectionBox" id="P:Sansar.Simulation.HudText.Outline:Remarks">Retains this layer's private or broadcast scope. Only the creating script may access the handle. Invalid values raise ArgumentException; removed or foreign handles raise InvalidOperationException. Setters coalesce at most every 100 ms.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.HudText.Outline:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HudText.Parent">Parent Property</h3>
+        <blockquote id="P:Sansar.Simulation.HudText.Parent:member">
+          <div class="msummary">Live Panel, Stack, Grid or Scroll in this layer; null detaches to root. Maximum depth eight; cycles and invalid moves reject atomically.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/IHudContainer.html">IHudContainer</a> <b>Parent</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudText.Parent:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudText.Parent:Remarks">Reparenting preserves identity and cancels held input. Removing a container invalidates every descendant.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudText.Parent:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
