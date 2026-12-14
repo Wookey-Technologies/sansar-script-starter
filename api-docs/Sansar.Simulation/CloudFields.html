@@ -1,0 +1,370 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.CloudFields</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.CloudFields">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CloudFields:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CloudFields:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CloudFields:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.CloudFields">CloudFields  Enum</h1>
+    <p class="Summary" id="T:Sansar.Simulation.CloudFields:Summary">Fields selected by a sparse cloud patch or clear.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.CloudFields:Signature">[Sansar.Script.Interface]<br />[System.Flags]<br />public enum <b>CloudFields</b></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.CloudFields:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CloudFields:Docs:Remarks">
+        <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+      </div>
+      <h2 class="Section">Members</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CloudFields:Docs:Members">
+        <table class="Enumeration">
+          <tr>
+            <th>Member Name</th>
+            <th>Description</th>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.All">
+              <b>All</b>
+            </td>
+            <td>All supported cloud fields.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Base">
+              <b>Base</b>
+            </td>
+            <td>Layer base altitude.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Bearing">
+              <b>Bearing</b>
+            </td>
+            <td>Wind bearing from.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Cirrus">
+              <b>Cirrus</b>
+            </td>
+            <td>Cirrus contribution.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Coverage">
+              <b>Coverage</b>
+            </td>
+            <td>Coverage threshold.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Density">
+              <b>Density</b>
+            </td>
+            <td>Density multiplier.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Depth">
+              <b>Depth</b>
+            </td>
+            <td>Layer depth.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Enabled">
+              <b>Enabled</b>
+            </td>
+            <td>Visible layer enabled.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.EvolutionAmount">
+              <b>EvolutionAmount</b>
+            </td>
+            <td>Growth amplitude.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.EvolutionRate">
+              <b>EvolutionRate</b>
+            </td>
+            <td>Lifecycle rate.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Haze">
+              <b>Haze</b>
+            </td>
+            <td>Atmosphere Mie and aerial perspective multiplier.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.None">
+              <b>None</b>
+            </td>
+            <td>No fields.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.RegionOffset">
+              <b>RegionOffset</b>
+            </td>
+            <td>Both components of RegionOffset.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.RegionX">
+              <b>RegionX</b>
+            </td>
+            <td>Native horizontal X development offset.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.RegionY">
+              <b>RegionY</b>
+            </td>
+            <td>Native horizontal Y development offset.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Shadow">
+              <b>Shadow</b>
+            </td>
+            <td>Shadow strength.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Speed">
+              <b>Speed</b>
+            </td>
+            <td>Cloud drift speed, independent of rain wind.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Type">
+              <b>Type</b>
+            </td>
+            <td>Cloud development type.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Variety">
+              <b>Variety</b>
+            </td>
+            <td>Development variety.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.VarietyMode">
+              <b>VarietyMode</b>
+            </td>
+            <td>Development variety mode.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CloudFields.Wisp">
+              <b>Wisp</b>
+            </td>
+            <td>Edge erosion.</td>
+          </tr>
+        </table>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CloudFields:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.CloudFields:Members">
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

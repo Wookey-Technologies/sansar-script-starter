@@ -252,6 +252,18 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.UI.Hud">Hud</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/HudService.html">HudService</a>
+                  </i>. HUD service for this player only. Other players never receive its private layers.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="../Sansar.Script/InstanceInterface.html#P:Sansar.Script.InstanceInterface.IsValid">IsValid</a>
                   </b>
                 </td>
@@ -469,6 +481,23 @@
           <div class="SectionBox" id="P:Sansar.Simulation.UI.HintText:Remarks">Limited to 80 characters.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.UI.HintText:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.UI.Hud">Hud Property</h3>
+        <blockquote id="P:Sansar.Simulation.UI.Hud:member">
+          <div class="msummary">HUD service for this player only. Other players never receive its private layers.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudService.html">HudService</a> <b>Hud</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.UI.Hud:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.UI.Hud:Remarks">Layers belong to the calling script and end on script stop, player departure or world teardown.
+            Limits are 16 layers and 64 elements per script for this player. Setters coalesce at most every 100 ms.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.UI.Hud:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

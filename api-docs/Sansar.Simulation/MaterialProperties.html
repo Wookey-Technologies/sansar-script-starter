@@ -1067,6 +1067,21 @@
                 </td>
                 <td>
                   <b>
+                    <a href="#F:Sansar.Simulation.MaterialProperties.ScrollSpeed">ScrollSpeed</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Signed U/V texture cycles per scene second in X/Y, in [-100,100]. Z/W must be zero. Scripted speed changes preserve accumulated phase.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
                     <a href="#F:Sansar.Simulation.MaterialProperties.SelfShadowStrength">SelfShadowStrength</a>
                   </b>
                 </td>
@@ -1134,6 +1149,51 @@
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
                   </i>. </td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MaterialProperties.UvMode">UvMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/UvControlMode.html">UvControlMode</a>
+                  </i>. Authored preserves existing UV behavior and ignores the new UV fields, including a zero-initialized scale. Set Scripted to enable the shared transform.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MaterialProperties.UvOffset">UvOffset</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Static U/V translation in texture units in X/Y, in [-10000,10000], added to scroll phase. Z/W must be zero.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MaterialProperties.UvScale">UvScale</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. U/V multipliers on authored coordinates in X/Y, in [-100,100]. One preserves authored scale; zero pins an axis and negative values mirror it. Z/W must be zero. GetProperties returns (1,1) in Authored mode; default C# structs must set this explicitly when enabling Scripted.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -2048,6 +2108,19 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="F:Sansar.Simulation.MaterialProperties.ScrollSpeed">ScrollSpeed Field</h3>
+        <blockquote id="F:Sansar.Simulation.MaterialProperties.ScrollSpeed:member">
+          <div class="msummary">Signed U/V texture cycles per scene second in X/Y, in [-100,100]. Z/W must be zero. Scripted speed changes preserve accumulated phase.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>ScrollSpeed</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.ScrollSpeed:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.ScrollSpeed:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="F:Sansar.Simulation.MaterialProperties.SelfShadowStrength">SelfShadowStrength Field</h3>
         <blockquote id="F:Sansar.Simulation.MaterialProperties.SelfShadowStrength:member">
           <div class="msummary">
@@ -2115,6 +2188,45 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.UseCustomBladeShape:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MaterialProperties.UvMode">UvMode Field</h3>
+        <blockquote id="F:Sansar.Simulation.MaterialProperties.UvMode:member">
+          <div class="msummary">Authored preserves existing UV behavior and ignores the new UV fields, including a zero-initialized scale. Set Scripted to enable the shared transform.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/UvControlMode.html">UvControlMode</a> <b>UvMode</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.UvMode:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.UvMode:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MaterialProperties.UvOffset">UvOffset Field</h3>
+        <blockquote id="F:Sansar.Simulation.MaterialProperties.UvOffset:member">
+          <div class="msummary">Static U/V translation in texture units in X/Y, in [-10000,10000], added to scroll phase. Z/W must be zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>UvOffset</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.UvOffset:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.UvOffset:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MaterialProperties.UvScale">UvScale Field</h3>
+        <blockquote id="F:Sansar.Simulation.MaterialProperties.UvScale:member">
+          <div class="msummary">U/V multipliers on authored coordinates in X/Y, in [-100,100]. One preserves authored scale; zero pins an axis and negative values mirror it. Z/W must be zero. GetProperties returns (1,1) in Authored mode; default C# structs must set this explicitly when enabling Scripted.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>UvScale</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.UvScale:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MaterialProperties.UvScale:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

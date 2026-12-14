@@ -212,7 +212,7 @@
       </p>
     </div>
     <h1 class="PageTitle" id="T:Sansar.Simulation.MeshComponent">MeshComponent  Class</h1>
-    <p class="Summary" id="T:Sansar.Simulation.MeshComponent:Summary">The MeshComponent handles interactions with static meshes.</p>
+    <p class="Summary" id="T:Sansar.Simulation.MeshComponent:Summary">The MeshComponent handles interactions with meshes.</p>
     <div>
       <h2>Syntax</h2>
       <div class="Signature" id="T:Sansar.Simulation.MeshComponent:Signature">[Sansar.Script.Interface]<br />public class  <b>MeshComponent</b> : <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a></div>
@@ -319,6 +319,26 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit()">ClearRenderStretchToHit</a>
+                  </b>()<blockquote>Clears continuous render stretch, restoring the current ordinary render scale and script visibility.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit(System.Action{Sansar.Script.OperationCompleteEvent})">ClearRenderStretchToHit</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Clears continuous render stretch, restoring the current ordinary render scale and script visibility.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.MeshComponent.GetIsVisible()">GetIsVisible</a>
                   </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a></nobr><blockquote>Retrieves the visibility state of this MeshComponent.</blockquote></td>
               </tr>
@@ -341,6 +361,16 @@
                   <b>
                     <a href="#M:Sansar.Simulation.MeshComponent.GetRenderMaterials()">GetRenderMaterials</a>
                   </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Collections.Generic.IEnumerable`1">IEnumerable&lt;RenderMaterial&gt;</a></nobr><blockquote>Gets the array of all RenderMaterials for this MeshComponent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.GetRenderScale()">GetRenderScale</a>
+                  </b>()<nobr> : <a href="../Sansar/Vector.html">Sansar.Vector</a></nobr><blockquote>Gets the current render scale multiplier on the authored mesh scale.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -404,6 +434,66 @@
               </tr>
               <tr valign="top">
                 <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector)">SetRenderScale</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>)<blockquote>Sets the render scale multiplier around the mesh pivot.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">SetRenderScale</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets the render scale multiplier around the mesh pivot.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode)">SetRenderScale</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Interpolates the render scale multiplier around the mesh pivot.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetRenderScale</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Interpolates the render scale multiplier around the mesh pivot.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions)">SetRenderStretchToHit</a>
+                  </b>(<a href="../Sansar.Simulation/RenderStretchToHitOptions.html">RenderStretchToHitOptions</a>)<blockquote>Enables continuous client collision driven render stretch.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions,System.Action{Sansar.Script.OperationCompleteEvent})">SetRenderStretchToHit</a>
+                  </b>(<a href="../Sansar.Simulation/RenderStretchToHitOptions.html">RenderStretchToHitOptions</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Enables continuous client collision driven render stretch.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
                   <div>override </div>
                 </td>
                 <td colspan="2">
@@ -419,6 +509,39 @@
     <div class="Members" id="T:Sansar.Simulation.MeshComponent:Members">
       <h2 class="Section" id="MemberDetails">Member Details</h2>
       <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit()">ClearRenderStretchToHit Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit():member">
+          <div class="msummary">Clears continuous render stretch, restoring the current ordinary render scale and script visibility.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearRenderStretchToHit</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit():Remarks">Idempotent. Releases the world's admission slot. Requires a scriptable rigid mesh.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit(System.Action{Sansar.Script.OperationCompleteEvent})">ClearRenderStretchToHit Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit(System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Clears continuous render stretch, restoring the current ordinary render scale and script visibility.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearRenderStretchToHit</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit(System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Idempotent. Releases the world's admission slot. Requires a scriptable rigid mesh.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.ClearRenderStretchToHit(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.MeshComponent.ComponentId">ComponentId Property</h3>
         <blockquote id="P:Sansar.Simulation.MeshComponent.ComponentId:member">
           <div class="msummary">Retrieves the component id for this MeshComponent.</div>
@@ -502,6 +625,20 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.GetRenderMaterials():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.GetRenderScale()">GetRenderScale Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.GetRenderScale():member">
+          <div class="msummary">Gets the current render scale multiplier on the authored mesh scale.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>GetRenderScale</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.GetRenderScale():Returns">The current positive per-axis multiplier (one on each axis until set).</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.GetRenderScale():Remarks">Render and culling only. Collision, children and script positions are unchanged.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.GetRenderScale():Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -693,6 +830,232 @@
           <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetIsVisible(Sansar.Simulation.AgentPrivate,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">It will only change static mesh visibility for a single user and will not persist across client restarts, server restarts, or leaving the scene (even for changing avatars). </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetIsVisible(Sansar.Simulation.AgentPrivate,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector)">SetRenderScale Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector):member">
+          <div class="msummary">Sets the render scale multiplier around the mesh pivot.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetRenderScale</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> scale)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>scale</i>
+              </dt>
+              <dd>Finite per-axis multipliers in [0.001, 100].</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector):Remarks">Requires a scriptable mesh, including meshes on objects with collision. Render and culling only: collision, children and script positions are unchanged. Invalid scale, duration or interpolation mode reports an unsuccessful operation without changing the current scale transition. Supersedes any running scale interpolation. Scale is about the mesh pivot. Billboards stay camera-facing: X controls width and Z controls height; for lollipops, Z controls length along the locked axis. Multipliers apply to the authored scale. Once set, camera-facing render-scale behavior remains enabled even at (1, 1, 1), and motion history includes scale changes. Shadows and debug overlays remain transform-based.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">SetRenderScale Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Sets the render scale multiplier around the mesh pivot.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetRenderScale</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> scale, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>scale</i>
+              </dt>
+              <dd>Finite per-axis multipliers in [0.001, 100].</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Requires a scriptable mesh, including meshes on objects with collision. Render and culling only: collision, children and script positions are unchanged. Invalid scale, duration or interpolation mode reports an unsuccessful operation without changing the current scale transition. Supersedes any running scale interpolation. Scale is about the mesh pivot. Billboards stay camera-facing: X controls width and Z controls height; for lollipops, Z controls length along the locked axis. Multipliers apply to the authored scale. Once set, camera-facing render-scale behavior remains enabled even at (1, 1, 1), and motion history includes scale changes. Shadows and debug overlays remain transform-based.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode)">SetRenderScale Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode):member">
+          <div class="msummary">Interpolates the render scale multiplier around the mesh pivot.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetRenderScale</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> scale, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> timeInSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode):Parameters">
+            <dl>
+              <dt>
+                <i>scale</i>
+              </dt>
+              <dd>Finite per-axis multipliers in [0.001, 100].</dd>
+              <dt>
+                <i>timeInSeconds</i>
+              </dt>
+              <dd>Finite duration from zero through 86400 seconds.</dd>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Interpolation curve.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode):Remarks">Requires a scriptable mesh, including meshes on objects with collision. Render and culling only: collision, children and script positions are unchanged. Invalid scale, duration or interpolation mode reports an unsuccessful operation without changing the current scale transition. Supersedes any running scale interpolation, starting from its current value. Scale is about the mesh pivot. Billboards stay camera-facing: X controls width and Z controls height; for lollipops, Z controls length along the locked axis. Multipliers apply to the authored scale. Once set, camera-facing render-scale behavior remains enabled even at (1, 1, 1), and motion history includes scale changes. Shadows and debug overlays remain transform-based.</div>
+          <h2 class="Section">Example</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode):Example:1">
+            <table class="CodeExampleTable">
+              <tr>
+                <td>
+                  <b>
+                    <font size="-1"> Example</font>
+                  </b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <pre class="">
+                  </pre>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetRenderScale Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Interpolates the render scale multiplier around the mesh pivot.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetRenderScale</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> scale, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> timeInSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>scale</i>
+              </dt>
+              <dd>Finite per-axis multipliers in [0.001, 100].</dd>
+              <dt>
+                <i>timeInSeconds</i>
+              </dt>
+              <dd>Finite duration from zero through 86400 seconds.</dd>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Interpolation curve.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Requires a scriptable mesh, including meshes on objects with collision. Render and culling only: collision, children and script positions are unchanged. Invalid scale, duration or interpolation mode reports an unsuccessful operation without changing the current scale transition. Supersedes any running scale interpolation, starting from its current value. Scale is about the mesh pivot. Billboards stay camera-facing: X controls width and Z controls height; for lollipops, Z controls length along the locked axis. Multipliers apply to the authored scale. Once set, camera-facing render-scale behavior remains enabled even at (1, 1, 1), and motion history includes scale changes. Shadows and debug overlays remain transform-based.</div>
+          <h2 class="Section">Example</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Example:1">
+            <table class="CodeExampleTable">
+              <tr>
+                <td>
+                  <b>
+                    <font size="-1"> Example</font>
+                  </b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <pre class="">
+                  </pre>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderScale(Sansar.Vector,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions)">SetRenderStretchToHit Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions):member">
+          <div class="msummary">Enables continuous client collision driven render stretch.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetRenderStretchToHit</b> (<a href="../Sansar.Simulation/RenderStretchToHitOptions.html">RenderStretchToHitOptions</a> options)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions):Parameters">
+            <dl>
+              <dt>
+                <i>options</i>
+              </dt>
+              <dd>Complete configuration. Every float must be finite.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions):Remarks">Requires a scriptable rigid mesh; rigged meshes are rejected. The selected ordinary render-scale axis is masked while enabled; transverse scale ramps continue and GetRenderScale is unchanged. Each client targets its collision shapes, not rendered triangles; no hit or damage is reported. Invalid options or exceeding 32 enabled meshes in the world completes unsuccessfully and preserves existing state. Replacing an enabled mesh uses its existing slot. Success acknowledges retained configuration, not client asset eligibility. Rigid lollipop beams are supported along PositiveZ or NegativeZ when every camera-facing part has Lollipop and InheritOrientation enabled and LocalOrigin.X/Y are zero; axial Z offsets are supported. Ordinary parts may coexist. Any full billboard, world-Z-locked lollipop, transverse origin or other axis makes the whole mesh fall back to ordinary render scale without a ray, with one client diagnostic. Script shutdown does not clear this state; clear explicitly or destroy the object.</div>
+          <h2 class="Section">Example</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions):Example:1">
+            <table class="CodeExampleTable">
+              <tr>
+                <td>
+                  <b>
+                    <font size="-1"> Example</font>
+                  </b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <pre class="">
+                  </pre>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions,System.Action{Sansar.Script.OperationCompleteEvent})">SetRenderStretchToHit Method</h3>
+        <blockquote id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Enables continuous client collision driven render stretch.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetRenderStretchToHit</b> (<a href="../Sansar.Simulation/RenderStretchToHitOptions.html">RenderStretchToHitOptions</a> options, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>options</i>
+              </dt>
+              <dd>Complete configuration. Every float must be finite.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Requires a scriptable rigid mesh; rigged meshes are rejected. The selected ordinary render-scale axis is masked while enabled; transverse scale ramps continue and GetRenderScale is unchanged. Each client targets its collision shapes, not rendered triangles; no hit or damage is reported. Invalid options or exceeding 32 enabled meshes in the world completes unsuccessfully and preserves existing state. Replacing an enabled mesh uses its existing slot. Success acknowledges retained configuration, not client asset eligibility. Rigid lollipop beams are supported along PositiveZ or NegativeZ when every camera-facing part has Lollipop and InheritOrientation enabled and LocalOrigin.X/Y are zero; axial Z offsets are supported. Ordinary parts may coexist. Any full billboard, world-Z-locked lollipop, transverse origin or other axis makes the whole mesh fall back to ordinary render scale without a ray, with one client diagnostic. Script shutdown does not clear this state; clear explicitly or destroy the object.</div>
+          <h2 class="Section">Example</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions,System.Action{Sansar.Script.OperationCompleteEvent}):Example:1">
+            <table class="CodeExampleTable">
+              <tr>
+                <td>
+                  <b>
+                    <font size="-1"> Example</font>
+                  </b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <pre class="">
+                  </pre>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MeshComponent.SetRenderStretchToHit(Sansar.Simulation.RenderStretchToHitOptions,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

@@ -410,6 +410,26 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode)">ClearAtmosphere</a>
+                  </b>(<a href="../Sansar.Simulation/AtmosphereFields.html">AtmosphereFields</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Clears selected fields to inheritance from the lower scope.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">ClearAtmosphere</a>
+                  </b>(<a href="../Sansar.Simulation/AtmosphereFields.html">AtmosphereFields</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Clears selected fields to inheritance from the lower scope.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.AgentPrivate.ClearColorLutOverride()">ClearColorLutOverride</a>
                   </b>()<blockquote>Clears this agent's color LUT override.</blockquote></td>
               </tr>
@@ -432,6 +452,36 @@
                   <b>
                     <a href="#M:Sansar.Simulation.AgentPrivate.GetAllowFlight()">GetAllowFlight</a>
                   </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a></nobr><blockquote>Gets whether flying is available for this agent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.GetAtmosphereOverride()">GetAtmosphereOverride</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/AtmosphereProperties.html">AtmosphereProperties</a></nobr><blockquote>Returns this scope's exact committed targets; Fields excludes fields being cleared.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.GetAttachedObjects()">GetAttachedObjects</a>
+                  </b>()<nobr> : <a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[]</nobr><blockquote>Return a sorted snapshot of live direct bone-attached child ObjectIds of this avatar. Descendants are not included.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone)">GetBoneTransform</a>
+                  </b>(<a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>)<nobr> : <a href="../Sansar.Simulation/AvatarBoneTransform.html">AvatarBoneTransform</a></nobr><blockquote>Return an approximate server bone anchor in world space.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -522,6 +572,26 @@
                   <b>
                     <a href="#M:Sansar.Simulation.AgentPrivate.GetSpeedFactor()">GetSpeedFactor</a>
                   </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a></nobr><blockquote>Retrieves what factor of the base speed to apply to this agent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.GetSupportedAtmosphereFields()">GetSupportedAtmosphereFields</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/AtmosphereFields.html">AtmosphereFields</a></nobr><blockquote>Returns fields supported by this session's negotiated client protocol; None after departure.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.HasBone(Sansar.Simulation.AvatarBone)">HasBone</a>
+                  </b>(<a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a></nobr><blockquote>Whether this avatar currently exposes the named bone. Invalid, unavailable and missing bones return false.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -752,6 +822,26 @@
                   <b>
                     <a href="#M:Sansar.Simulation.AgentPrivate.SetAllowFlight(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetAllowFlight</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets whether flying is available for this agent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode)">SetAtmosphere</a>
+                  </b>(<a href="../Sansar.Simulation/AtmosphereProperties.html">AtmosphereProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Queues a sparse atmosphere patch for this scope.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetAtmosphere</a>
+                  </b>(<a href="../Sansar.Simulation/AtmosphereProperties.html">AtmosphereProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Queues a sparse atmosphere patch for this scope.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1248,6 +1338,68 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode)">ClearAtmosphere Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode):member">
+          <div class="msummary">Clears selected fields to inheritance from the lower scope.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearAtmosphere</b> (<a href="../Sansar.Simulation/AtmosphereFields.html">AtmosphereFields</a> fields, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> blendSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode):Parameters">
+            <dl>
+              <dt>
+                <i>fields</i>
+              </dt>
+              <dd>Known fields; None succeeds without mutation.</dd>
+              <dt>
+                <i>blendSeconds</i>
+              </dt>
+              <dd>Finite duration from 0 through 3600 seconds.</dd>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Interpolation mode.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode):Remarks">Completion reports authoritative commit and queued delivery.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">ClearAtmosphere Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Clears selected fields to inheritance from the lower scope.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearAtmosphere</b> (<a href="../Sansar.Simulation/AtmosphereFields.html">AtmosphereFields</a> fields, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> blendSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>fields</i>
+              </dt>
+              <dd>Known fields; None succeeds without mutation.</dd>
+              <dt>
+                <i>blendSeconds</i>
+              </dt>
+              <dd>Finite duration from 0 through 3600 seconds.</dd>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Interpolation mode.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Completion reports authoritative commit and queued delivery.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.ClearAtmosphere(Sansar.Simulation.AtmosphereFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.AgentPrivate.ClearColorLutOverride()">ClearColorLutOverride Method</h3>
         <blockquote id="M:Sansar.Simulation.AgentPrivate.ClearColorLutOverride():member">
           <div class="msummary">Clears this agent's color LUT override.</div>
@@ -1310,6 +1462,85 @@
           <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAllowFlight():Remarks">This is the committed effective permission; control mode and interaction rules still apply.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAllowFlight():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.GetAtmosphereOverride()">GetAtmosphereOverride Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.GetAtmosphereOverride():member">
+          <div class="msummary">Returns this scope's exact committed targets; Fields excludes fields being cleared.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/AtmosphereProperties.html">AtmosphereProperties</a> <b>GetAtmosphereOverride</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAtmosphereOverride():Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAtmosphereOverride():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAtmosphereOverride():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.GetAttachedObjects()">GetAttachedObjects Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.GetAttachedObjects():member">
+          <div class="msummary">Return a sorted snapshot of live direct bone-attached child ObjectIds of this avatar. Descendants are not included.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] <b>GetAttachedObjects</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAttachedObjects():Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAttachedObjects():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetAttachedObjects():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone)">GetBoneTransform Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone):member">
+          <div class="msummary">Return an approximate server bone anchor in world space.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/AvatarBoneTransform.html">AvatarBoneTransform</a> <b>GetBoneTransform</b> (<a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> bone)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone):Parameters">
+            <dl>
+              <dt>
+                <i>bone</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>The bone enum value is invalid, including AvatarBone.Invalid.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone):Remarks">Uses the server attachment resolver's reference pose, not the smooth animated client pose.
+            Unavailable avatars or missing bones return IsValid=false, Position=Zero and Rotation=Identity.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetBoneTransform(Sansar.Simulation.AvatarBone):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1514,6 +1745,52 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetSpeedFactor():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.GetSupportedAtmosphereFields()">GetSupportedAtmosphereFields Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.GetSupportedAtmosphereFields():member">
+          <div class="msummary">Returns fields supported by this session's negotiated client protocol; None after departure.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/AtmosphereFields.html">AtmosphereFields</a> <b>GetSupportedAtmosphereFields</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.GetSupportedAtmosphereFields():Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetSupportedAtmosphereFields():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.GetSupportedAtmosphereFields():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.HasBone(Sansar.Simulation.AvatarBone)">HasBone Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.HasBone(Sansar.Simulation.AvatarBone):member">
+          <div class="msummary">Whether this avatar currently exposes the named bone. Invalid, unavailable and missing bones return false.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>HasBone</b> (<a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> bone)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.HasBone(Sansar.Simulation.AvatarBone):Parameters">
+            <dl>
+              <dt>
+                <i>bone</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.HasBone(Sansar.Simulation.AvatarBone):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.HasBone(Sansar.Simulation.AvatarBone):Remarks">V1 avatars lack grips and accessory anchors (values 16-17 and 26-39). No substitute bone is used.
+            Custom rigs may expose unskinned bones; true does not guarantee nearby visible geometry follows the bone. Chin and Jaw move with speech.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.HasBone(Sansar.Simulation.AvatarBone):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -2160,6 +2437,72 @@
             and queued the client update, not client acknowledgment; it fails if the agent has left.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.SetAllowFlight(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode)">SetAtmosphere Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode):member">
+          <div class="msummary">Queues a sparse atmosphere patch for this scope.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetAtmosphere</b> (<a href="../Sansar.Simulation/AtmosphereProperties.html">AtmosphereProperties</a> properties, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> blendSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode):Parameters">
+            <dl>
+              <dt>
+                <i>properties</i>
+              </dt>
+              <dd>Selected fields and creator targets, copied before queueing.</dd>
+              <dt>
+                <i>blendSeconds</i>
+              </dt>
+              <dd>Finite duration from 0 through 3600 seconds.</dd>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Linear, Smoothstep, EaseIn, EaseOut, or midpoint Step.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode):Remarks">Invalid input fails atomically. Completion reports authoritative commit and queued delivery,
+            not client acknowledgment or blend completion. Fails if the agent leaves or its client does not support selected fields.
+            Personal fields take precedence over scene fields. Instance-only; saved settings and LUT are independent.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetAtmosphere Method</h3>
+        <blockquote id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Queues a sparse atmosphere patch for this scope.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetAtmosphere</b> (<a href="../Sansar.Simulation/AtmosphereProperties.html">AtmosphereProperties</a> properties, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> blendSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>properties</i>
+              </dt>
+              <dd>Selected fields and creator targets, copied before queueing.</dd>
+              <dt>
+                <i>blendSeconds</i>
+              </dt>
+              <dd>Finite duration from 0 through 3600 seconds.</dd>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Linear, Smoothstep, EaseIn, EaseOut, or midpoint Step.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Invalid input fails atomically. Completion reports authoritative commit and queued delivery,
+            not client acknowledgment or blend completion. Fails if the agent leaves or its client does not support selected fields.
+            Personal fields take precedence over scene fields. Instance-only; saved settings and LUT are independent.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.AgentPrivate.SetAtmosphere(Sansar.Simulation.AtmosphereProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

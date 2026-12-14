@@ -1112,6 +1112,18 @@
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
                   </i>. Gets a string identifying the type of shader.</td>
               </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.RenderMaterial.SupportsUvTransform">SupportsUvTransform</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this material has scrolling channels supporting the shared script UV transform. This describes the material, not individual viewer support.</td>
+              </tr>
             </table>
           </div>
         </div>
@@ -1127,7 +1139,27 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.RenderMaterial.GetProperties()">GetProperties</a>
-                  </b>()<nobr> : <a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a></nobr><blockquote>Get the MaterialProperties</blockquote></td>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a></nobr><blockquote>Get current material values, including evaluated UV speed, offset and scale. Authored UV values use the authored speed, zero offset and unit scale.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback)">PlayAnimation</a>
+                  </b>(<a href="../Sansar.Simulation/MaterialAnimationPlayback.html">MaterialAnimationPlayback</a>)<blockquote>Replaces this material's playback and starts the clip at a server-stamped simulation frame.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback,System.Action{Sansar.Script.OperationCompleteEvent})">PlayAnimation</a>
+                  </b>(<a href="../Sansar.Simulation/MaterialAnimationPlayback.html">MaterialAnimationPlayback</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Replaces this material's playback and starts the clip at a server-stamped simulation frame.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1157,7 +1189,7 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties,System.Single,Sansar.Simulation.InterpolationMode)">SetProperties</a>
-                  </b>(<a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Set new values for MaterialProperties interpolated over time</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Interpolate material properties, including UV velocity, offset and scale, over scene seconds. Scripted speed changes integrate the selected curve analytically and preserve phase. UV mode changes at command start. UV transforms apply to channels selected by the existing Scroll flags.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1167,7 +1199,27 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetProperties</a>
-                  </b>(<a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Set new values for MaterialProperties interpolated over time</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Interpolate material properties, including UV velocity, offset and scale, over scene seconds. Scripted speed changes integrate the selected curve analytically and preserve phase. UV mode changes at command start. UV transforms apply to channels selected by the existing Scroll flags.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean)">StopAnimation</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Stops playback at the server's current phase and freezes that frame; optionally hides this material's geometry.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">StopAnimation</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Stops playback at the server's current phase and freezes that frame; optionally hides this material's geometry.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1188,7 +1240,7 @@
       <div class="SectionBox" id="_MemberDetails">
         <h3 id="M:Sansar.Simulation.RenderMaterial.GetProperties()">GetProperties Method</h3>
         <blockquote id="M:Sansar.Simulation.RenderMaterial.GetProperties():member">
-          <div class="msummary">Get the MaterialProperties</div>
+          <div class="msummary">Get current material values, including evaluated UV speed, offset and scale. Authored UV values use the authored speed, zero offset and unit scale.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a> <b>GetProperties</b> ()</div>
           <h4 class="Subsection">Returns</h4>
@@ -2410,6 +2462,60 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback)">PlayAnimation Method</h3>
+        <blockquote id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback):member">
+          <div class="msummary">Replaces this material's playback and starts the clip at a server-stamped simulation frame.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>PlayAnimation</b> (<a href="../Sansar.Simulation/MaterialAnimationPlayback.html">MaterialAnimationPlayback</a> playback)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback):Parameters">
+            <dl>
+              <dt>
+                <i>playback</i>
+              </dt>
+              <dd>The clip, rate, repetitions, end behavior and delay.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback):Remarks">Playback is replicated once and evaluated locally. Delayed or joining clients catch up;
+            they do not restart at frame zero. Playback overrides this channel's frame, rate, subclip,
+            loop and ping-pong settings, and reveals its geometry subject to mesh visibility.
+            Other material properties remain editable. This call does not move the object.
+            The handler reports installation on the server, not client display or animation completion.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback,System.Action{Sansar.Script.OperationCompleteEvent})">PlayAnimation Method</h3>
+        <blockquote id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Replaces this material's playback and starts the clip at a server-stamped simulation frame.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>PlayAnimation</b> (<a href="../Sansar.Simulation/MaterialAnimationPlayback.html">MaterialAnimationPlayback</a> playback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>playback</i>
+              </dt>
+              <dd>The clip, rate, repetitions, end behavior and delay.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Playback is replicated once and evaluated locally. Delayed or joining clients catch up;
+            they do not restart at frame zero. Playback overrides this channel's frame, rate, subclip,
+            loop and ping-pong settings, and reveals its geometry subject to mesh visibility.
+            Other material properties remain editable. This call does not move the object.
+            The handler reports installation on the server, not client display or animation completion.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.PlayAnimation(Sansar.Simulation.MaterialAnimationPlayback,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties)">SetProperties Method</h3>
         <blockquote id="M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties):member">
           <div class="msummary">Set new values for MaterialProperties</div>
@@ -2460,7 +2566,7 @@
         </blockquote>
         <h3 id="M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties,System.Single,Sansar.Simulation.InterpolationMode)">SetProperties Method</h3>
         <blockquote id="M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties,System.Single,Sansar.Simulation.InterpolationMode):member">
-          <div class="msummary">Set new values for MaterialProperties interpolated over time</div>
+          <div class="msummary">Interpolate material properties, including UV velocity, offset and scale, over scene seconds. Scripted speed changes integrate the selected curve analytically and preserve phase. UV mode changes at command start. UV transforms apply to channels selected by the existing Scroll flags.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetProperties</b> (<a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a> properties, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> timeInSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> interpolationMode)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -2473,11 +2579,11 @@
               <dt>
                 <i>timeInSeconds</i>
               </dt>
-              <dd>timeInSeconds</dd>
+              <dd>Scene seconds, quantized to simulation frames. Scripted UV durations must be finite and in [0,3600].</dd>
               <dt>
                 <i>interpolationMode</i>
               </dt>
-              <dd>timeInSeconds</dd>
+              <dd>Curve used for material values and UV velocity. UV phase integrates this curve.</dd>
             </dl>
           </blockquote>
           <h2 class="Section">Remarks</h2>
@@ -2490,7 +2596,7 @@
         </blockquote>
         <h3 id="M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetProperties Method</h3>
         <blockquote id="M:Sansar.Simulation.RenderMaterial.SetProperties(Sansar.Simulation.MaterialProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):member">
-          <div class="msummary">Set new values for MaterialProperties interpolated over time</div>
+          <div class="msummary">Interpolate material properties, including UV velocity, offset and scale, over scene seconds. Scripted speed changes integrate the selected curve analytically and preserve phase. UV mode changes at command start. UV transforms apply to channels selected by the existing Scroll flags.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetProperties</b> (<a href="../Sansar.Simulation/MaterialProperties.html">MaterialProperties</a> properties, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> timeInSeconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> interpolationMode, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -2503,11 +2609,11 @@
               <dt>
                 <i>timeInSeconds</i>
               </dt>
-              <dd>timeInSeconds</dd>
+              <dd>Scene seconds, quantized to simulation frames. Scripted UV durations must be finite and in [0,3600].</dd>
               <dt>
                 <i>interpolationMode</i>
               </dt>
-              <dd>timeInSeconds</dd>
+              <dd>Curve used for material values and UV velocity. UV phase integrates this curve.</dd>
               <dt>
                 <i>handler</i>
               </dt>
@@ -2536,6 +2642,73 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.RenderMaterial.ShaderType:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean)">StopAnimation Method</h3>
+        <blockquote id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean):member">
+          <div class="msummary">Stops playback at the server's current phase and freezes that frame; optionally hides this material's geometry.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>StopAnimation</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> hide)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>hide</i>
+              </dt>
+              <dd>True hides the material; false clears its playback hide gate. Mesh visibility still applies.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean):Remarks">The handler reports installation on the server, not client display.
+            With hide false, freezes the current pose and clears the playback visibility gate.
+            Calling StopAnimation without an active playback is harmless.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">StopAnimation Method</h3>
+        <blockquote id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Stops playback at the server's current phase and freezes that frame; optionally hides this material's geometry.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>StopAnimation</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> hide, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>hide</i>
+              </dt>
+              <dd>True hides the material; false clears its playback hide gate. Mesh visibility still applies.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">The handler reports installation on the server, not client display.
+            With hide false, freezes the current pose and clears the playback visibility gate.
+            Calling StopAnimation without an active playback is harmless.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RenderMaterial.StopAnimation(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.RenderMaterial.SupportsUvTransform">SupportsUvTransform Property</h3>
+        <blockquote id="P:Sansar.Simulation.RenderMaterial.SupportsUvTransform:member">
+          <div class="msummary">Whether this material has scrolling channels supporting the shared script UV transform. This describes the material, not individual viewer support.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsUvTransform</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.RenderMaterial.SupportsUvTransform:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RenderMaterial.SupportsUvTransform:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RenderMaterial.SupportsUvTransform:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
