@@ -367,6 +367,26 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData})">CreateJoint</a>
+                  </b>(<a href="../Sansar.Simulation/JointType.html">JointType</a>, <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="../Sansar.Simulation/JointSettings.html">JointSettings</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;RigidBodyComponent.CreateJointData&gt;</a>)<blockquote>Creates a new runtime joint with this rigid body as the child, attached to another rigid body or to World.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData})">CreateJoint</a>
+                  </b>(<a href="../Sansar.Simulation/JointType.html">JointType</a>, <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="../Sansar.Simulation/JointSettings.html">JointSettings</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;RigidBodyComponent.CreateJointData&gt;</a>)<blockquote>Creates a new runtime joint with this rigid body as the child, attached to a bone of a present avatar.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.RigidBodyComponent.GetAngularDamping()">GetAngularDamping</a>
                   </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a></nobr><blockquote>Retrieves the amount of damping applied to this object's angular motion.</blockquote></td>
               </tr>
@@ -1312,6 +1332,96 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="F:Sansar.Simulation.RigidBodyComponent.ComponentType:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData})">CreateJoint Method</h3>
+        <blockquote id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):member">
+          <div class="msummary">Creates a new runtime joint with this rigid body as the child, attached to another rigid body or to World.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>CreateJoint</b> (<a href="../Sansar.Simulation/JointType.html">JointType</a> type, <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a> targetBody, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> childAnchor, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> targetAnchor, <a href="../Sansar.Simulation/JointSettings.html">JointSettings</a> settings, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;RigidBodyComponent.CreateJointData&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):Parameters">
+            <dl>
+              <dt>
+                <i>type</i>
+              </dt>
+              <dd>The immutable <a href="../Sansar.Simulation/JointType.html">Sansar.Simulation.JointType</a> of the new joint.</dd>
+              <dt>
+                <i>targetBody</i>
+              </dt>
+              <dd>Target rigid body <a href="../Sansar.Simulation/RigidBodyComponent.html#P:Sansar.Simulation.RigidBodyComponent.ComponentId">RigidBodyComponent.ComponentId</a>, or <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a> to connect to World.</dd>
+              <dt>
+                <i>childAnchor</i>
+              </dt>
+              <dd>Anchor frame in this child body's local space.</dd>
+              <dt>
+                <i>targetAnchor</i>
+              </dt>
+              <dd>Anchor frame in the target body's local space, or in world space when <i>targetBody</i> is <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a>.</dd>
+              <dt>
+                <i>settings</i>
+              </dt>
+              <dd>Initial <a href="../Sansar.Simulation/JointSettings.html">Sansar.Simulation.JointSettings</a> in editor units.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Optional callback invoked when creation completes or fails.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData})">CreateJoint Method</h3>
+        <blockquote id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):member">
+          <div class="msummary">Creates a new runtime joint with this rigid body as the child, attached to a bone of a present avatar.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>CreateJoint</b> (<a href="../Sansar.Simulation/JointType.html">JointType</a> type, <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a> agent, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> bone, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> childAnchor, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> boneAnchor, <a href="../Sansar.Simulation/JointSettings.html">JointSettings</a> settings, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;RigidBodyComponent.CreateJointData&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):Parameters">
+            <dl>
+              <dt>
+                <i>type</i>
+              </dt>
+              <dd>The immutable <a href="../Sansar.Simulation/JointType.html">Sansar.Simulation.JointType</a> of the new joint.</dd>
+              <dt>
+                <i>agent</i>
+              </dt>
+              <dd>Target avatar's <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>.</dd>
+              <dt>
+                <i>bone</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/AvatarBone.html">Sansar.Simulation.AvatarBone</a>.</dd>
+              <dt>
+                <i>childAnchor</i>
+              </dt>
+              <dd>Anchor frame in this child body's local space.</dd>
+              <dt>
+                <i>boneAnchor</i>
+              </dt>
+              <dd>Anchor frame in bone-local space.</dd>
+              <dt>
+                <i>settings</i>
+              </dt>
+              <dd>Initial <a href="../Sansar.Simulation/JointSettings.html">Sansar.Simulation.JointSettings</a> in editor units.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Optional callback invoked when creation completes or fails.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RigidBodyComponent.CreateJoint(Sansar.Simulation.JointType,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,Sansar.Simulation.JointSettings,System.Action{Sansar.Simulation.RigidBodyComponent.CreateJointData}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

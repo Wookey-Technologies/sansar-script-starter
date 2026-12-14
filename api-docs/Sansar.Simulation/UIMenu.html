@@ -292,7 +292,7 @@
                 <td>
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
-                  </i>. The zero-based index of the last selected menu item, or -1 if none selected.</td>
+                  </i>. The zero-based index of the last selected menu item, -1 if none is selected or the Back button was pressed, or -2 if the close (X) button was pressed.</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -304,7 +304,7 @@
                 <td>
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
-                  </i>. The label of the last selected menu item.</td>
+                  </i>. The label of the last selected menu item, "back" if the Back button was pressed, or "closed" if the close (X) button was pressed.</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -356,6 +356,18 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">Show</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>
+            Show a scriptable menu using the default client theme, optionally with a Back button.
+            </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean)">Show</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>
             Show a scriptable menu using the default client theme.
@@ -380,6 +392,18 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean)">Show</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>
+            Show a scriptable menu using the default client theme, optionally with a Back button.
+            </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color)">ShowStyled</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>)<blockquote>
             Show a scriptable menu with caller-provided colors.
@@ -395,6 +419,30 @@
                     <a href="#M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent})">ShowStyled</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>
             Show a scriptable menu with caller-provided colors.
+            </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color)">ShowStyled</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>)<blockquote>
+            Show a scriptable menu with caller-provided colors, optionally with a Back button.
+            </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent})">ShowStyled</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="../Sansar/Color.html">Sansar.Color</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>
+            Show a scriptable menu with caller-provided colors, optionally with a Back button.
             </blockquote></td>
               </tr>
               <tr valign="top">
@@ -464,7 +512,7 @@
         </blockquote>
         <h3 id="P:Sansar.Simulation.UIMenu.SelectedIndex">SelectedIndex Property</h3>
         <blockquote id="P:Sansar.Simulation.UIMenu.SelectedIndex:member">
-          <div class="msummary">The zero-based index of the last selected menu item, or -1 if none selected.</div>
+          <div class="msummary">The zero-based index of the last selected menu item, -1 if none is selected or the Back button was pressed, or -2 if the close (X) button was pressed.</div>
           <h2>Syntax</h2>
           <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>SelectedIndex</b>  { get; }</div>
           <h4 class="Subsection">Value</h4>
@@ -472,9 +520,10 @@
             <span class="NotEntered">Documentation for this section has not yet been entered.</span>
           </blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="P:Sansar.Simulation.UIMenu.SelectedIndex:Remarks">
-            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
-          </div>
+          <div class="SectionBox" id="P:Sansar.Simulation.UIMenu.SelectedIndex:Remarks">Both "no selection" and Back report -1, so also check that SelectedItem is "back".
+            A menu that closes itself after a row click keeps that row's selection.
+            Only the click that completes a handler's event is recorded; later clicks on the same menu are ignored until it is shown again.
+            Show, ShowStyled and Hide reset the selection, so read it before calling them.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.UIMenu.SelectedIndex:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -482,7 +531,7 @@
         </blockquote>
         <h3 id="P:Sansar.Simulation.UIMenu.SelectedItem">SelectedItem Property</h3>
         <blockquote id="P:Sansar.Simulation.UIMenu.SelectedItem:member">
-          <div class="msummary">The label of the last selected menu item.</div>
+          <div class="msummary">The label of the last selected menu item, "back" if the Back button was pressed, or "closed" if the close (X) button was pressed.</div>
           <h2>Syntax</h2>
           <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>SelectedItem</b>  { get; }</div>
           <h4 class="Subsection">Value</h4>
@@ -542,8 +591,6 @@
               <dd>If true, the menu closes on the first click.</dd>
             </dl>
           </blockquote>
-          <h4 class="Subsection">Returns</h4>
-          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean):Returns">The internal event id for the selection completion event.</blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean):Remarks">Call this with WaitFor to block until the first menu row is clicked.</div>
           <h2 class="Section">Requirements</h2>
@@ -599,12 +646,130 @@
               <dd>Handler to be called when the event completes.</dd>
             </dl>
           </blockquote>
-          <h4 class="Subsection">Returns</h4>
-          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The internal event id for the selection completion event.</blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Call this with WaitFor to block until the first menu row is clicked.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean)">Show Method</h3>
+        <blockquote id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean):member">
+          <div class="msummary">
+            Show a scriptable menu using the default client theme, optionally with a Back button.
+            </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Show</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> title, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> subtitle, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> footer, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[] items, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionXPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionYPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> interactive, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> closeOnSelection, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> showBackButton)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>title</i>
+              </dt>
+              <dd>Primary header text.</dd>
+              <dt>
+                <i>subtitle</i>
+              </dt>
+              <dd>Optional secondary header text.</dd>
+              <dt>
+                <i>footer</i>
+              </dt>
+              <dd>Optional footer or hint text.</dd>
+              <dt>
+                <i>items</i>
+              </dt>
+              <dd>List of rows to display.</dd>
+              <dt>
+                <i>positionXPercent</i>
+              </dt>
+              <dd>Horizontal menu center position in percent of screen width.</dd>
+              <dt>
+                <i>positionYPercent</i>
+              </dt>
+              <dd>Vertical menu center position in percent of screen height.</dd>
+              <dt>
+                <i>interactive</i>
+              </dt>
+              <dd>If false, the menu becomes a click-through display panel.</dd>
+              <dt>
+                <i>closeOnSelection</i>
+              </dt>
+              <dd>If true, the menu closes on the first row click.</dd>
+              <dt>
+                <i>showBackButton</i>
+              </dt>
+              <dd>If true, the menu shows a Back button. Ignored when interactive is false.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean):Remarks">A handler, or WaitFor, completes once: on the first row click, Back press or close (X) click.
+            Back reports SelectedIndex -1 and SelectedItem 'back' and leaves the menu open, even when closeOnSelection is true.
+            The script decides what to show next, for example by calling Show again with the previous page.
+            Without a handler no event completes, but SelectedIndex and SelectedItem still update on each click.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">Show Method</h3>
+        <blockquote id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">
+            Show a scriptable menu using the default client theme, optionally with a Back button.
+            </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Show</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> title, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> subtitle, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> footer, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[] items, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionXPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionYPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> interactive, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> closeOnSelection, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> showBackButton, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>title</i>
+              </dt>
+              <dd>Primary header text.</dd>
+              <dt>
+                <i>subtitle</i>
+              </dt>
+              <dd>Optional secondary header text.</dd>
+              <dt>
+                <i>footer</i>
+              </dt>
+              <dd>Optional footer or hint text.</dd>
+              <dt>
+                <i>items</i>
+              </dt>
+              <dd>List of rows to display.</dd>
+              <dt>
+                <i>positionXPercent</i>
+              </dt>
+              <dd>Horizontal menu center position in percent of screen width.</dd>
+              <dt>
+                <i>positionYPercent</i>
+              </dt>
+              <dd>Vertical menu center position in percent of screen height.</dd>
+              <dt>
+                <i>interactive</i>
+              </dt>
+              <dd>If false, the menu becomes a click-through display panel.</dd>
+              <dt>
+                <i>closeOnSelection</i>
+              </dt>
+              <dd>If true, the menu closes on the first row click.</dd>
+              <dt>
+                <i>showBackButton</i>
+              </dt>
+              <dd>If true, the menu shows a Back button. Ignored when interactive is false.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">A handler, or WaitFor, completes once: on the first row click, Back press or close (X) click.
+            Back reports SelectedIndex -1 and SelectedItem 'back' and leaves the menu open, even when closeOnSelection is true.
+            The script decides what to show next, for example by calling Show again with the previous page.
+            Without a handler no event completes, but SelectedIndex and SelectedItem still update on each click.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.Show(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -672,8 +837,6 @@
               <dd>Accent color used for hover and separators.</dd>
             </dl>
           </blockquote>
-          <h4 class="Subsection">Returns</h4>
-          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color):Returns">The internal event id for the selection completion event.</blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color):Remarks">Call this with WaitFor to block until the first menu row is clicked.</div>
           <h2 class="Section">Requirements</h2>
@@ -749,12 +912,170 @@
               <dd>Handler to be called when the event completes.</dd>
             </dl>
           </blockquote>
-          <h4 class="Subsection">Returns</h4>
-          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The internal event id for the selection completion event.</blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Call this with WaitFor to block until the first menu row is clicked.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color)">ShowStyled Method</h3>
+        <blockquote id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color):member">
+          <div class="msummary">
+            Show a scriptable menu with caller-provided colors, optionally with a Back button.
+            </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ShowStyled</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> title, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> subtitle, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> footer, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[] items, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionXPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionYPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> interactive, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> closeOnSelection, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> showBackButton, <a href="../Sansar/Color.html">Sansar.Color</a> panelBackgroundColor, <a href="../Sansar/Color.html">Sansar.Color</a> panelBorderColor, <a href="../Sansar/Color.html">Sansar.Color</a> titleColor, <a href="../Sansar/Color.html">Sansar.Color</a> textColor, <a href="../Sansar/Color.html">Sansar.Color</a> accentColor)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color):Parameters">
+            <dl>
+              <dt>
+                <i>title</i>
+              </dt>
+              <dd>Primary header text.</dd>
+              <dt>
+                <i>subtitle</i>
+              </dt>
+              <dd>Optional secondary header text.</dd>
+              <dt>
+                <i>footer</i>
+              </dt>
+              <dd>Optional footer or hint text.</dd>
+              <dt>
+                <i>items</i>
+              </dt>
+              <dd>List of rows to display.</dd>
+              <dt>
+                <i>positionXPercent</i>
+              </dt>
+              <dd>Horizontal menu center position in percent of screen width.</dd>
+              <dt>
+                <i>positionYPercent</i>
+              </dt>
+              <dd>Vertical menu center position in percent of screen height.</dd>
+              <dt>
+                <i>interactive</i>
+              </dt>
+              <dd>If false, the menu becomes a click-through display panel.</dd>
+              <dt>
+                <i>closeOnSelection</i>
+              </dt>
+              <dd>If true, the menu closes on the first row click.</dd>
+              <dt>
+                <i>showBackButton</i>
+              </dt>
+              <dd>If true, the menu shows a Back button. Ignored when interactive is false.</dd>
+              <dt>
+                <i>panelBackgroundColor</i>
+              </dt>
+              <dd>Background color for the menu body.</dd>
+              <dt>
+                <i>panelBorderColor</i>
+              </dt>
+              <dd>Border color for the menu frame.</dd>
+              <dt>
+                <i>titleColor</i>
+              </dt>
+              <dd>Title text color.</dd>
+              <dt>
+                <i>textColor</i>
+              </dt>
+              <dd>Body and row text color.</dd>
+              <dt>
+                <i>accentColor</i>
+              </dt>
+              <dd>Accent color used for hover and separators.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color):Remarks">A handler, or WaitFor, completes once: on the first row click, Back press or close (X) click.
+            Back reports SelectedIndex -1 and SelectedItem 'back' and leaves the menu open, even when closeOnSelection is true.
+            The script decides what to show next, for example by calling ShowStyled again with the previous page.
+            Without a handler no event completes, but SelectedIndex and SelectedItem still update on each click.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent})">ShowStyled Method</h3>
+        <blockquote id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">
+            Show a scriptable menu with caller-provided colors, optionally with a Back button.
+            </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ShowStyled</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> title, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> subtitle, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> footer, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>[] items, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionXPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> positionYPercent, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> interactive, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> closeOnSelection, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> showBackButton, <a href="../Sansar/Color.html">Sansar.Color</a> panelBackgroundColor, <a href="../Sansar/Color.html">Sansar.Color</a> panelBorderColor, <a href="../Sansar/Color.html">Sansar.Color</a> titleColor, <a href="../Sansar/Color.html">Sansar.Color</a> textColor, <a href="../Sansar/Color.html">Sansar.Color</a> accentColor, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>title</i>
+              </dt>
+              <dd>Primary header text.</dd>
+              <dt>
+                <i>subtitle</i>
+              </dt>
+              <dd>Optional secondary header text.</dd>
+              <dt>
+                <i>footer</i>
+              </dt>
+              <dd>Optional footer or hint text.</dd>
+              <dt>
+                <i>items</i>
+              </dt>
+              <dd>List of rows to display.</dd>
+              <dt>
+                <i>positionXPercent</i>
+              </dt>
+              <dd>Horizontal menu center position in percent of screen width.</dd>
+              <dt>
+                <i>positionYPercent</i>
+              </dt>
+              <dd>Vertical menu center position in percent of screen height.</dd>
+              <dt>
+                <i>interactive</i>
+              </dt>
+              <dd>If false, the menu becomes a click-through display panel.</dd>
+              <dt>
+                <i>closeOnSelection</i>
+              </dt>
+              <dd>If true, the menu closes on the first row click.</dd>
+              <dt>
+                <i>showBackButton</i>
+              </dt>
+              <dd>If true, the menu shows a Back button. Ignored when interactive is false.</dd>
+              <dt>
+                <i>panelBackgroundColor</i>
+              </dt>
+              <dd>Background color for the menu body.</dd>
+              <dt>
+                <i>panelBorderColor</i>
+              </dt>
+              <dd>Border color for the menu frame.</dd>
+              <dt>
+                <i>titleColor</i>
+              </dt>
+              <dd>Title text color.</dd>
+              <dt>
+                <i>textColor</i>
+              </dt>
+              <dd>Body and row text color.</dd>
+              <dt>
+                <i>accentColor</i>
+              </dt>
+              <dd>Accent color used for hover and separators.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">A handler, or WaitFor, completes once: on the first row click, Back press or close (X) click.
+            Back reports SelectedIndex -1 and SelectedItem 'back' and leaves the menu open, even when closeOnSelection is true.
+            The script decides what to show next, for example by calling ShowStyled again with the previous page.
+            Without a handler no event completes, but SelectedIndex and SelectedItem still update on each click.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.UIMenu.ShowStyled(System.String,System.String,System.String,System.Object[],System.Single,System.Single,System.Boolean,System.Boolean,System.Boolean,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,Sansar.Color,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

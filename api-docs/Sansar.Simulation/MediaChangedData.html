@@ -1,0 +1,577 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.MediaChangedData</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.MediaChangedData">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MediaChangedData:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MediaChangedData:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MediaChangedData:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.MediaChangedData">MediaChangedData  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.MediaChangedData:Summary">Event delivered when a scene-wide media channel changes.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.MediaChangedData:Signature">[Sansar.Script.Interface]<br />public class  <b>MediaChangedData</b> : <a href="../Sansar.Script/EventData.html">Sansar.Script.EventData</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.MediaChangedData:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MediaChangedData:Docs:Remarks">Fires once for each scene-wide change committed by a script or user (including <a href="../Sansar.Simulation/ScenePrivate.html#M:Sansar.Simulation.ScenePrivate.PlayMedia(System.Int32,System.String,Sansar.Simulation.MediaOptions)">ScenePrivate.PlayMedia(int, string, MediaOptions)</a>, <a href="../Sansar.Simulation/ScenePrivate.html#M:Sansar.Simulation.ScenePrivate.StopMedia(System.Int32)">ScenePrivate.StopMedia(int)</a>, and <a href="../Sansar.Simulation/ScenePrivate.html#M:Sansar.Simulation.ScenePrivate.OverrideMediaSource(System.String,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">ScenePrivate.OverrideMediaSource(string, int, int, Action&lt;Sansar.Script.OperationCompleteEvent&gt;)</a>).
+            Does not fire for initial world-default seeding, legacy duplicate sets, size-only updates, or per-agent overrides.
+            Carries the committed snapshot for this change, even if another change was committed later in the same tick.
+            <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
+ * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
+ */
+
+using System;
+using Sansar.Script;
+using Sansar.Simulation;
+
+/// &lt;summary&gt;Demonstrates controlling and observing shared and per-agent media channels with PlayMedia, StopMedia, GetMediaState, SubscribeToMediaChanged, and indexed overrides.&lt;/summary&gt;
+/// &lt;remarks&gt;Chat commands on the default channel:
+/// /play &amp;lt;channel&amp;gt; &amp;lt;url&amp;gt; — plays a looping URL for everyone on channels 1–4.
+/// /stop &amp;lt;channel&amp;gt; — stops and clears the channel for everyone.
+/// /state &amp;lt;channel&amp;gt; — logs the current shared state of the channel.
+/// /myplay &amp;lt;channel&amp;gt; &amp;lt;url&amp;gt; — plays a URL starting at 10 s for the sender only.
+/// /mystop &amp;lt;channel&amp;gt; — stops the channel for the sender only.
+/// /override &amp;lt;channel&amp;gt; &amp;lt;url&amp;gt; — sets an indexed channel using the no-callback legacy overload.&lt;/remarks&gt;
+public class MediaPlayerExample : SceneObjectScript
+{
+    public override void Init()
+    {
+        ScenePrivate.SubscribeToMediaChanged(OnMediaChanged);
+        ScenePrivate.Chat.Subscribe(Chat.DefaultChannel, OnChat, true);
+
+        MediaChannelState ch1 = ScenePrivate.GetMediaState(1);
+        Log.Write("Initial channel 1: hasUrl=" + !string.IsNullOrEmpty(ch1.Url) + " source=" + (ch1.Source.HasValue ? ch1.Source.Value.ToString() : "null") + " loop=" + ch1.Loop);
+    }
+
+    private void OnMediaChanged(MediaChangedData data)
+    {
+        Log.Write("MediaChanged ch=" + data.Channel
+            + " hasUrl=" + !string.IsNullOrEmpty(data.Url)
+            + " source=" + data.Source
+            + " setBy=" + data.SetBy
+            + " loop=" + data.Loop
+            + " start=" + data.StartSeconds);
+    }
+
+    private void OnChat(ChatData data)
+    {
+        if (data == null || string.IsNullOrEmpty(data.Message))
+        {
+            return;
+        }
+
+        string[] tokens = data.Message.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+        if (tokens.Length &lt; 2)
+        {
+            return;
+        }
+
+        int channel;
+        if (!int.TryParse(tokens[1], out channel) || channel &lt; 1 || channel &gt; 4)
+        {
+            return;
+        }
+
+        string cmd = tokens[0].ToLowerInvariant();
+        if (cmd == "/play" &amp;&amp; tokens.Length &gt;= 3)
+        {
+            MediaOptions options = new MediaOptions
+            {
+                Loop = true,
+                StartSeconds = 0.0f,
+                Width = 1280,
+                Height = 720
+            };
+            ScenePrivate.PlayMedia(channel, tokens[2], options, (opc) =&gt;
+            {
+                if (!opc.Success)
+                {
+                    Log.Write("Scene PlayMedia failed: " + opc.Message);
+                }
+            });
+        }
+        else if (cmd == "/stop")
+        {
+            ScenePrivate.StopMedia(channel);
+        }
+        else if (cmd == "/state")
+        {
+            MediaChannelState state = ScenePrivate.GetMediaState(channel);
+            Log.Write("Channel " + channel
+                + ": hasUrl=" + !string.IsNullOrEmpty(state.Url)
+                + " loop=" + state.Loop
+                + " start=" + state.StartSeconds
+                + " elapsed=" + state.ElapsedSeconds
+                + " source=" + (state.Source.HasValue ? state.Source.Value.ToString() : "null")
+                + " setBy=" + state.SetBy);
+        }
+        else if (cmd == "/myplay" &amp;&amp; tokens.Length &gt;= 3)
+        {
+            AgentPrivate agent = ScenePrivate.FindAgent(data.SourceId);
+            if (agent != null &amp;&amp; agent.IsValid)
+            {
+                agent.PlayMedia(channel, tokens[2], new MediaOptions
+                {
+                    Loop = false,
+                    StartSeconds = 10.0f
+                });
+            }
+        }
+        else if (cmd == "/mystop")
+        {
+            AgentPrivate agent = ScenePrivate.FindAgent(data.SourceId);
+            if (agent != null &amp;&amp; agent.IsValid)
+            {
+                agent.StopMedia(channel);
+            }
+        }
+        else if (cmd == "/override" &amp;&amp; tokens.Length &gt;= 3)
+        {
+            ScenePrivate.OverrideIndexedMediaSource(tokens[2], channel);
+        }
+    }
+}
+</pre></td></tr></table></div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MediaChangedData:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="../Sansar.Script/EventData.html">Sansar.Script.EventData</a>.
+							</p>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaChangedData.Channel">Channel</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>.  Media channel index from 1 to 4.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaChangedData.Loop">Loop</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>.  Whether playback loops when it reaches the end.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaChangedData.SetBy">SetBy</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a>
+                  </i>.  The persona UUID of the user who set the channel when Source is User, or Guid.Empty otherwise.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaChangedData.Source">Source</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/MediaChangeSource.html">MediaChangeSource</a>
+                  </i>.  Who changed the channel: Script, User, or World.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaChangedData.StartSeconds">StartSeconds</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>.  The requested starting offset in seconds.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaChangedData.Url">Url</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
+                  </i>.  The plain media URL set on the channel, or an empty string if the channel was stopped or cleared.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MediaChangedData.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote> A string representation of this object. </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="../Sansar.Script/EventData.html#M:Sansar.Script.EventData.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote>
+            Generates a string representation of the EventData.
+             (<i>Inherited from <a href="../Sansar.Script/EventData.html">Sansar.Script.EventData</a>.</i>)</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.MediaChangedData:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="P:Sansar.Simulation.MediaChangedData.Channel">Channel Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaChangedData.Channel:member">
+          <div class="msummary"> Media channel index from 1 to 4.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Channel</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaChangedData.Channel:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Channel:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Channel:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaChangedData.Loop">Loop Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaChangedData.Loop:member">
+          <div class="msummary"> Whether playback loops when it reaches the end.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>Loop</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaChangedData.Loop:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Loop:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Loop:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaChangedData.SetBy">SetBy Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaChangedData.SetBy:member">
+          <div class="msummary"> The persona UUID of the user who set the channel when Source is User, or Guid.Empty otherwise.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a> <b>SetBy</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaChangedData.SetBy:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.SetBy:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.SetBy:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaChangedData.Source">Source Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaChangedData.Source:member">
+          <div class="msummary"> Who changed the channel: Script, User, or World.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/MediaChangeSource.html">MediaChangeSource</a> <b>Source</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaChangedData.Source:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Source:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Source:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaChangedData.StartSeconds">StartSeconds Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaChangedData.StartSeconds:member">
+          <div class="msummary"> The requested starting offset in seconds.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>StartSeconds</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaChangedData.StartSeconds:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.StartSeconds:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.StartSeconds:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MediaChangedData.ToString()">ToString Method</h3>
+        <blockquote id="M:Sansar.Simulation.MediaChangedData.ToString():member">
+          <div class="msummary"> A string representation of this object. </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public override <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>ToString</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MediaChangedData.ToString():Returns">A string representation of this object.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MediaChangedData.ToString():Remarks">The format of this string may change between releases.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MediaChangedData.ToString():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaChangedData.Url">Url Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaChangedData.Url:member">
+          <div class="msummary"> The plain media URL set on the channel, or an empty string if the channel was stopped or cleared.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>Url</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaChangedData.Url:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Url:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaChangedData.Url:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

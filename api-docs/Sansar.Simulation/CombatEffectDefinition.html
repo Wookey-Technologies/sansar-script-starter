@@ -1,0 +1,761 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.CombatEffectDefinition</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.CombatEffectDefinition">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatEffectDefinition:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatEffectDefinition:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatEffectDefinition:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.CombatEffectDefinition">CombatEffectDefinition  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.CombatEffectDefinition:Summary">EffectDefinition descriptor. Percentages use decimal fractions (0.10 = 10%).</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.CombatEffectDefinition:Signature">[Sansar.Script.Interface]<br />public sealed class  <b>CombatEffectDefinition</b></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.CombatEffectDefinition:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CombatEffectDefinition:Docs:Remarks">
+        <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CombatEffectDefinition:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>.
+							</p>
+        <h2 class="Section">Public Constructors</h2>
+        <div class="SectionBox" id="Public Constructors">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <div>
+                    <b>
+                      <a href="#C:Sansar.Simulation.CombatEffectDefinition()">CombatEffectDefinition</a>
+                    </b>()</div>
+                </td>
+                <td>Creates a readable definition descriptor. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.DurationSeconds">DurationSeconds</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>
+                  </i>. Exclusive durationSeconds in seconds, rounded up to fixed ticks; at most 86400. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.Flags">Flags</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a>
+                  </i>. Game-defined active status flags; Instant requires zero. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.IntervalSeconds">IntervalSeconds</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>
+                  </i>. Periodic intervalSeconds in seconds, rounded up to fixed ticks. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.MaxStacks">MaxStacks</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>
+                  </i>. Independent stacks from 1 through 16; other policies require 1. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.Name">Name</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
+                  </i>. Case-sensitive effect name. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.Operations">Operations</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[]</i>. Up to eight operations; retained in input order. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.Priority">Priority</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Higher priority wins HighestPriority; ties reject. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.Stacking">Stacking</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatStacking.html">CombatStacking</a>
+                  </i>. Stack admission policy; priority ties reject. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.StackKey">StackKey</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatEffectKey.html">CombatEffectKey</a>
+                  </i>. Optional existing effect key used as a shared stack group. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.TickOnApply">TickOnApply</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether a periodic effect mutates Current immediately as well as at due ticks. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatEffectDefinition.Timing">Timing</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatEffectTiming.html">CombatEffectTiming</a>
+                  </i>. Instant, Periodic or Modifier. Percentages use decimal fractions (0.10 = 10%).</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatEffectDefinition.Instant(System.String,Sansar.Simulation.CombatEffectOp[])">Instant</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <b>params</b> <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[])<nobr> : <a href="../Sansar.Simulation/CombatEffectDefinition.html">CombatEffectDefinition</a></nobr><blockquote>Creates a instant descriptor; modifiers derive Effective without changing Current. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatEffectDefinition.Modifier(System.String,System.Double,Sansar.Simulation.CombatEffectOp[])">Modifier</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <b>params</b> <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[])<nobr> : <a href="../Sansar.Simulation/CombatEffectDefinition.html">CombatEffectDefinition</a></nobr><blockquote>Creates a modifier descriptor; modifiers derive Effective without changing Current. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatEffectDefinition.Periodic(System.String,System.Double,System.Double,Sansar.Simulation.CombatEffectOp[])">Periodic</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <b>params</b> <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[])<nobr> : <a href="../Sansar.Simulation/CombatEffectDefinition.html">CombatEffectDefinition</a></nobr><blockquote>Creates a periodic descriptor; modifiers derive Effective without changing Current. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.CombatEffectDefinition:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="C:Sansar.Simulation.CombatEffectDefinition()">CombatEffectDefinition Constructor</h3>
+        <blockquote id="C:Sansar.Simulation.CombatEffectDefinition():member">
+          <div class="msummary">Creates a readable definition descriptor. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public  <b>CombatEffectDefinition</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="C:Sansar.Simulation.CombatEffectDefinition():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="C:Sansar.Simulation.CombatEffectDefinition():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.DurationSeconds">DurationSeconds Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.DurationSeconds:member">
+          <div class="msummary">Exclusive durationSeconds in seconds, rounded up to fixed ticks; at most 86400. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> <b>DurationSeconds</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.DurationSeconds:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.DurationSeconds:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.Flags">Flags Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.Flags:member">
+          <div class="msummary">Game-defined active status flags; Instant requires zero. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a> <b>Flags</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Flags:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Flags:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatEffectDefinition.Instant(System.String,Sansar.Simulation.CombatEffectOp[])">Instant Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatEffectDefinition.Instant(System.String,Sansar.Simulation.CombatEffectOp[]):member">
+          <div class="msummary">Creates a instant descriptor; modifiers derive Effective without changing Current. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatEffectDefinition.html">CombatEffectDefinition</a> <b>Instant</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> name, <b>params</b> <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[] operations)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Instant(System.String,Sansar.Simulation.CombatEffectOp[]):Parameters">
+            <dl>
+              <dt>
+                <i>name</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>operations</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Instant(System.String,Sansar.Simulation.CombatEffectOp[]):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Instant(System.String,Sansar.Simulation.CombatEffectOp[]):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Instant(System.String,Sansar.Simulation.CombatEffectOp[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.IntervalSeconds">IntervalSeconds Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.IntervalSeconds:member">
+          <div class="msummary">Periodic intervalSeconds in seconds, rounded up to fixed ticks. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> <b>IntervalSeconds</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.IntervalSeconds:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.IntervalSeconds:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.MaxStacks">MaxStacks Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.MaxStacks:member">
+          <div class="msummary">Independent stacks from 1 through 16; other policies require 1. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> <b>MaxStacks</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.MaxStacks:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.MaxStacks:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatEffectDefinition.Modifier(System.String,System.Double,Sansar.Simulation.CombatEffectOp[])">Modifier Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatEffectDefinition.Modifier(System.String,System.Double,Sansar.Simulation.CombatEffectOp[]):member">
+          <div class="msummary">Creates a modifier descriptor; modifiers derive Effective without changing Current. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatEffectDefinition.html">CombatEffectDefinition</a> <b>Modifier</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> name, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> durationSeconds, <b>params</b> <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[] operations)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Modifier(System.String,System.Double,Sansar.Simulation.CombatEffectOp[]):Parameters">
+            <dl>
+              <dt>
+                <i>name</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>durationSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>operations</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Modifier(System.String,System.Double,Sansar.Simulation.CombatEffectOp[]):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Modifier(System.String,System.Double,Sansar.Simulation.CombatEffectOp[]):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Modifier(System.String,System.Double,Sansar.Simulation.CombatEffectOp[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.Name">Name Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.Name:member">
+          <div class="msummary">Case-sensitive effect name. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>Name</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Name:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Name:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.Operations">Operations Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.Operations:member">
+          <div class="msummary">Up to eight operations; retained in input order. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[] <b>Operations</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Operations:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Operations:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatEffectDefinition.Periodic(System.String,System.Double,System.Double,Sansar.Simulation.CombatEffectOp[])">Periodic Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatEffectDefinition.Periodic(System.String,System.Double,System.Double,Sansar.Simulation.CombatEffectOp[]):member">
+          <div class="msummary">Creates a periodic descriptor; modifiers derive Effective without changing Current. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatEffectDefinition.html">CombatEffectDefinition</a> <b>Periodic</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> name, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> intervalSeconds, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> durationSeconds, <b>params</b> <a href="../Sansar.Simulation/CombatEffectOp.html">CombatEffectOp</a>[] operations)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Periodic(System.String,System.Double,System.Double,Sansar.Simulation.CombatEffectOp[]):Parameters">
+            <dl>
+              <dt>
+                <i>name</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>intervalSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>durationSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>operations</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Periodic(System.String,System.Double,System.Double,Sansar.Simulation.CombatEffectOp[]):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Periodic(System.String,System.Double,System.Double,Sansar.Simulation.CombatEffectOp[]):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatEffectDefinition.Periodic(System.String,System.Double,System.Double,Sansar.Simulation.CombatEffectOp[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.Priority">Priority Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.Priority:member">
+          <div class="msummary">Higher priority wins HighestPriority; ties reject. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Priority</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Priority:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Priority:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.Stacking">Stacking Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.Stacking:member">
+          <div class="msummary">Stack admission policy; priority ties reject. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatStacking.html">CombatStacking</a> <b>Stacking</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Stacking:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Stacking:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.StackKey">StackKey Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.StackKey:member">
+          <div class="msummary">Optional existing effect key used as a shared stack group. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatEffectKey.html">CombatEffectKey</a> <b>StackKey</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.StackKey:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.StackKey:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.TickOnApply">TickOnApply Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.TickOnApply:member">
+          <div class="msummary">Whether a periodic effect mutates Current immediately as well as at due ticks. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>TickOnApply</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.TickOnApply:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.TickOnApply:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatEffectDefinition.Timing">Timing Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatEffectDefinition.Timing:member">
+          <div class="msummary">Instant, Periodic or Modifier. Percentages use decimal fractions (0.10 = 10%).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatEffectTiming.html">CombatEffectTiming</a> <b>Timing</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Timing:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatEffectDefinition.Timing:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

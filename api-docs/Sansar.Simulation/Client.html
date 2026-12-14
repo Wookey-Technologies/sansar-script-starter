@@ -249,6 +249,18 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.Client.InputMode">InputMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/ClientInputMode.html">ClientInputMode</a>
+                  </i>. The actual headset presentation mode; Unknown until the viewer reports it.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.Client.InVrAndHandsActive">InVrAndHandsActive</a>
                   </b>
                 </td>
@@ -270,6 +282,30 @@
                   </i>. 
             Whether or not this interface is valid.
              (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsScriptCameraFollow">SupportsScriptCameraFollow</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this viewer supports complete local-player camera follow, including activation v2.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsScriptCameraPlayMode">SupportsScriptCameraPlayMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether the viewer supports the complete script-camera play mode.</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -441,6 +477,26 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions)">SetActiveCamera</a>
+                  </b>(<a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a>, <a href="../Sansar.Simulation/ScriptCameraControlMode.html">ScriptCameraControlMode</a>, <a href="../Sansar.Simulation/ScriptCameraOptions.html">ScriptCameraOptions</a>)<blockquote>Sets this player's script camera with temporary desktop cursor, lens and local-avatar follow options.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean)">SetCameraAutoCenter</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Enables or disables automatic yaw centering behind this player's forward direction in desktop third person.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.Client.ShakeCamera(Sansar.Simulation.CameraShakeSettings)">ShakeCamera</a>
                   </b>(<a href="../Sansar.Simulation/CameraShakeSettings.html">CameraShakeSettings</a>)<nobr> : <a href="../Sansar.Simulation/CameraShakeHandle.html">CameraShakeHandle</a></nobr><blockquote>Shakes this player's rendered camera, subject to player comfort settings.</blockquote></td>
               </tr>
@@ -521,6 +577,16 @@
                   <b>
                     <a href="#M:Sansar.Simulation.Client.SubscribeToCommand(System.String,Sansar.Simulation.CommandAction,System.Action{Sansar.Simulation.CommandData},System.Action{Sansar.Script.CancelData},System.Boolean)">SubscribeToCommand</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="../Sansar.Simulation/CommandAction.html">CommandAction</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;CommandData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.CancelData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to Command Events.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean)">SubscribeToInputModeChanged</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;InputModeChangedData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to InputModeChanged Events.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -821,6 +887,40 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.InputMode">InputMode Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.InputMode:member">
+          <div class="msummary">The actual headset presentation mode; Unknown until the viewer reports it.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/ClientInputMode.html">ClientInputMode</a> <b>InputMode</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.InputMode:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.InputMode:Remarks">Subscribe to InputModeChanged before reading. Desktop aiming does not imply VR.</div>
+          <h2 class="Section">Example</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.InputMode:Example:1">
+            <table class="CodeExampleTable">
+              <tr>
+                <td>
+                  <b>
+                    <font size="-1"> Example</font>
+                  </b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <pre class="">
+                  </pre>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.InputMode:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.Client.InVrAndHandsActive">InVrAndHandsActive Property</h3>
         <blockquote id="P:Sansar.Simulation.Client.InVrAndHandsActive:member">
           <div class="msummary">Retrieves whether or not this Client is using a VR headset and using hand tracking controllers currently.</div>
@@ -1011,6 +1111,284 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions)">SetActiveCamera Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):member">
+          <div class="msummary">Sets this player's script camera with temporary desktop cursor, lens and local-avatar follow options.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetActiveCamera</b> (<a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a> component, <a href="../Sansar.Simulation/ScriptCameraControlMode.html">ScriptCameraControlMode</a> controlMode, <a href="../Sansar.Simulation/ScriptCameraOptions.html">ScriptCameraOptions</a> options)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):Parameters">
+            <dl>
+              <dt>
+                <i>component</i>
+              </dt>
+              <dd>Camera to activate. Use ResetCamera to return to player view.</dd>
+              <dt>
+                <i>controlMode</i>
+              </dt>
+              <dd>Controls available while the camera is active.</dd>
+              <dt>
+                <i>options</i>
+              </dt>
+              <dd>Options copied atomically, including nested follow and bounds settings.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentNullException">ArgumentNullException</a>
+                </td>
+                <td>component or options is null.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>Unknown mode/mask, or cursor/follow outside AgentControlOnly.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentOutOfRangeException">ArgumentOutOfRangeException</a>
+                </td>
+                <td>Any supplied XYZ is nonfinite, or enabled bounds are inverted.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.NotSupportedException">NotSupportedException</a>
+                </td>
+                <td>Requested options lack complete negotiated viewer support.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):Remarks">Empty options use the released two-argument route. All validation precedes sending or selection changes.
+            Cursor/lens require SupportsScriptCameraPlayMode; follow additionally requires SupportsScriptCameraFollow.
+            Subscribe to InputModeChanged before reading InputMode and activate only in Desktop mode.
+            GetActiveCamera reports requested selection, not an acknowledgement. Identical canonical snapshots are idempotent.
+            <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
+ * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
+ */
+using System.Collections.Generic;
+using Sansar.Script;
+using Sansar.Simulation;
+
+public class ScriptCameraPlayModeExample : SceneObjectScript
+{
+    public CameraComponent SceneCamera;
+
+    private class PlayerView
+    {
+        public Client Client;
+        public IEventSubscription Subscription;
+        public bool PreferSceneView = true;
+        public bool RequestedSceneView;
+    }
+
+    private readonly Dictionary&lt;SessionId, PlayerView&gt; players =
+        new Dictionary&lt;SessionId, PlayerView&gt;();
+
+    public override void Init()
+    {
+        ScenePrivate.User.Subscribe(User.AddUser, data =&gt; Watch(ScenePrivate.FindAgent(data.User)));
+        ScenePrivate.User.Subscribe(User.RemoveUser, RemoveUser);
+        foreach (AgentPrivate agent in ScenePrivate.GetAgents()) Watch(agent);
+    }
+
+    private void Watch(AgentPrivate agent)
+    {
+        if (agent == null || players.ContainsKey(agent.AgentInfo.SessionId)) return;
+        var view = new PlayerView { Client = agent.Client };
+        players.Add(agent.AgentInfo.SessionId, view);
+        // Subscribe first, then read the property. Unknown is not Desktop.
+        view.Subscription = view.Client.SubscribeToInputModeChanged(change =&gt; UpdateCamera(view));
+        UpdateCamera(view);
+    }
+
+    // Connect this helper to your game's view menu. Keep one camera manager per
+    // player. A VR transition preserves the preference but returns to player view.
+    public void SetSceneViewPreference(SessionId session, bool enabled)
+    {
+        PlayerView view;
+        if (!players.TryGetValue(session, out view)) return;
+        view.PreferSceneView = enabled;
+        UpdateCamera(view);
+    }
+
+    private void UpdateCamera(PlayerView view)
+    {
+        bool useScene = view.PreferSceneView &amp;&amp; SceneCamera != null
+            &amp;&amp; view.Client.SupportsScriptCameraPlayMode
+            &amp;&amp; view.Client.InputMode == ClientInputMode.Desktop;
+        if (useScene &amp;&amp; !view.RequestedSceneView)
+        {
+            // Supporting viewers report SupportsScriptCameraPlayMode=true.
+            // Keep the capability check above for older viewers.
+            view.Client.SetActiveCamera(SceneCamera, ScriptCameraControlMode.AgentControlOnly,
+                new ScriptCameraOptions { FreeDesktopCursor = true, UseCameraFieldOfView = true });
+            view.RequestedSceneView = true;
+        }
+        else if (!useScene &amp;&amp; view.RequestedSceneView)
+        {
+            view.Client.ResetCamera();
+            view.RequestedSceneView = false;
+        }
+        // Re-entering Desktop applies this script's stored preference. The engine
+        // itself does not restore a previous script camera or maintain a stack.
+        // RequestedSceneView is our intent, not an acknowledgement of rendering.
+    }
+
+    private void RemoveUser(UserData data)
+    {
+        PlayerView view;
+        if (!players.TryGetValue(data.User, out view)) return;
+        view.Subscription.Unsubscribe();
+        players.Remove(data.User);
+    }
+}
+</pre></td></tr></table><table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">using System.Collections.Generic;
+using Sansar.Script;
+using Sansar.Simulation;
+
+public class LocalPlayerCameraFollow : SceneObjectScript
+{
+    public CameraComponent SceneCamera;
+
+    private class View
+    {
+        public Client Client;
+        public IEventSubscription ModeSubscription;
+        public bool AwaitInitialDesktop = true;
+        public bool Requested; // intent only; not an acknowledgement
+    }
+
+    private readonly Dictionary&lt;SessionId, View&gt; views =
+        new Dictionary&lt;SessionId, View&gt;();
+
+    public override void Init()
+    {
+        ScenePrivate.User.Subscribe(User.AddUser,
+            data =&gt; Watch(ScenePrivate.FindAgent(data.User)));
+        ScenePrivate.User.Subscribe(User.RemoveUser, data =&gt;
+        {
+            View view;
+            if (!views.TryGetValue(data.User, out view)) return;
+            view.ModeSubscription.Unsubscribe();
+            views.Remove(data.User);
+        });
+        foreach (AgentPrivate agent in ScenePrivate.GetAgents()) Watch(agent);
+    }
+
+    private void Watch(AgentPrivate agent)
+    {
+        if (agent == null || views.ContainsKey(agent.AgentInfo.SessionId)) return;
+        var view = new View { Client = agent.Client };
+        views.Add(agent.AgentInfo.SessionId, view);
+        view.ModeSubscription = view.Client.SubscribeToInputModeChanged(
+            change =&gt; ModeChanged(view)); // subscribe before reading InputMode
+        ModeChanged(view);
+    }
+
+    private void ModeChanged(View view)
+    {
+        if (view.Client.InputMode == ClientInputMode.Unknown) return;
+        if (view.Client.InputMode == ClientInputMode.VR)
+        {
+            view.AwaitInitialDesktop = false;
+            if (view.Requested) view.Client.ResetCamera();
+            view.Requested = false;
+            return;
+        }
+        if (view.AwaitInitialDesktop)
+        {
+            view.AwaitInitialDesktop = false;
+#if SCRIPT_CAMERA_TWO_AXIS
+            Activate(view, true); // two-axis example: horizontal and jump height
+#else
+            Activate(view, false); // side-scroller example: horizontal only
+#endif
+        }
+        // After VR/teleport/sit, a game button can call UseSideScroller or
+        // UseTwoAxisFollow explicitly. No per-frame reactivation/poll loop.
+    }
+
+    // Connect these to per-session game buttons/menu actions.
+    public void UseSideScroller(SessionId session) { Select(session, false); }
+    public void UseTwoAxisFollow(SessionId session) { Select(session, true); }
+
+    private void Select(SessionId session, bool followJumpHeight)
+    {
+        View view;
+        if (views.TryGetValue(session, out view)) Activate(view, followJumpHeight);
+    }
+
+    private void Activate(View view, bool followJumpHeight)
+    {
+        if (SceneCamera == null || !view.Client.SupportsScriptCameraFollow ||
+            view.Client.InputMode != ClientInputMode.Desktop) return;
+
+        var follow = new ScriptCameraFollowSettings
+        {
+            // X: horizontal follow, no vertical bob when the avatar jumps.
+            // X|Z: follow horizontal AND jump height; world Y stays fixed.
+            Axes = followJumpHeight
+                ? ScriptCameraFollowAxes.X | ScriptCameraFollowAxes.Z
+                : ScriptCameraFollowAxes.X,
+            UseActivationOffset = true,
+            DeadZone = new Sansar.Vector(0, 0, 0),
+            HalfLife = new Sansar.Vector(0, 0, 0),
+            WorldBounds = new ScriptCameraWorldBounds
+            {
+                Axes = ScriptCameraFollowAxes.X,
+                Min = new Sansar.Vector(-10, 0, 0),
+                Max = new Sansar.Vector(30, 0, 0)
+            }
+        };
+        view.Client.SetActiveCamera(SceneCamera,
+            ScriptCameraControlMode.AgentControlOnly,
+            new ScriptCameraOptions
+            {
+                FreeDesktopCursor = true,
+                UseCameraFieldOfView = true,
+                Follow = follow
+            });
+        view.Requested = true;
+    }
+}
+</pre></td></tr></table></div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean)">SetCameraAutoCenter Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean):member">
+          <div class="msummary">Enables or disables automatic yaw centering behind this player's forward direction in desktop third person.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetCameraAutoCenter</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> enabled)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>enabled</i>
+              </dt>
+              <dd>True to glide back after one second without camera input; false to keep yaw manual.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean):Remarks">Pitch stays manual. Repeating the current value does not restart the idle wait.
+            Leaving any sit point or leaving the world disables the mode. UI input, lost focus, disabled camera input,
+            scripted cameras and teleport aiming pause it and restart the wait; first person and VR ignore it.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1415,6 +1793,43 @@ public class CameraShakeExample : SceneObjectScript
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean)">SubscribeToInputModeChanged Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean):member">
+          <div class="msummary">Subscribes to InputModeChanged Events.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>SubscribeToInputModeChanged</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;InputModeChangedData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/InputModeChangedData.html">InputModeChangedData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback which is executed when the event completes.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional, set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.Client.SubscribeToTwitch(System.Action{Sansar.Simulation.TwitchData},System.Boolean)">SubscribeToTwitch Method</h3>
         <blockquote id="M:Sansar.Simulation.Client.SubscribeToTwitch(System.Action{Sansar.Simulation.TwitchData},System.Boolean):member">
           <div class="msummary">Subscribes to Twitch Events.</div>
@@ -1490,6 +1905,40 @@ public class CameraShakeExample : SceneObjectScript
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.SubscribeToTwitch(Sansar.Simulation.TwitchEventType,System.Action{Sansar.Simulation.TwitchData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow">SupportsScriptCameraFollow Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:member">
+          <div class="msummary">Whether this viewer supports complete local-player camera follow, including activation v2.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsScriptCameraFollow</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:Remarks">Requires complete play mode and follow runtimes. Wait for Desktop input mode before activation.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsScriptCameraPlayMode">SupportsScriptCameraPlayMode Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsScriptCameraPlayMode:member">
+          <div class="msummary">Whether the viewer supports the complete script-camera play mode.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsScriptCameraPlayMode</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraPlayMode:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraPlayMode:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraPlayMode:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

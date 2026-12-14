@@ -1,0 +1,2061 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.VehicleComponent</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleComponent">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleComponent:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleComponent:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleComponent:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.VehicleComponent">VehicleComponent  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.VehicleComponent:Summary">The VehicleComponent controls and inspects a native vehicle at runtime.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.VehicleComponent:Signature">[Sansar.Script.Interface]<br />public class  <b>VehicleComponent</b> : <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.VehicleComponent:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.VehicleComponent:Docs:Remarks">
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.VehicleComponent:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.
+							</p>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>static readonly </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.VehicleComponent.ComponentType">ComponentType</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/ComponentType.html">ComponentType</a>
+                  </i>. The <a href="../Sansar.Simulation/VehicleComponent.html#F:Sansar.Simulation.VehicleComponent.ComponentType">VehicleComponent.ComponentType</a> of this component.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.CentreOfMassOffset">CentreOfMassOffset</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Gets or sets the editable body-space centre-of-mass offset in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.ComponentId">ComponentId</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a>
+                  </i>. Retrieves the component id for this VehicleComponent.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.ContactCount">ContactCount</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Number of wheels or hover pad contacts on this vehicle.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Driver">Driver</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/AgentPrivate.html">AgentPrivate</a>
+                  </i>. The currently seated driver agent, or null if no driver is seated.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.DriveType">DriveType</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a>
+                  </i>. Current drive type of this vehicle.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.EngineRpm">EngineRpm</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Current engine RPM (0 for types without an engine).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Gear">Gear</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Current transmission gear (0 = neutral or no gearbox, negative = reverse).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.InputMode">InputMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/VehicleInputMode.html">VehicleInputMode</a>
+                  </i>. Current vehicle input routing mode.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.IsAirborne">IsAirborne</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. True when all vehicle contacts are off the ground and not on water.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.IsDrivable">IsDrivable</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether players may currently sit and drive this vehicle.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.IsOnWater">IsOnWater</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. True when the vehicle is currently in contact with water.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="../Sansar.Script/InstanceInterface.html#P:Sansar.Script.InstanceInterface.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. 
+            Whether or not this interface is valid.
+             (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Name">Name</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
+                  </i>. This VehicleComponent name, as specified in the editor.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.ShowStockHud">ShowStockHud</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether the stock driver HUD is shown while driving this vehicle. Set false to build a custom script HUD using Speed, Gear and EngineRpm.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.SideSpeed">SideSpeed</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Lateral sideways speed in metres per second.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Speed">Speed</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Forward speed in metres per second (server prediction while a client drives).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.WheelType">WheelType</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/VehicleWheelType.html">VehicleWheelType</a>
+                  </i>. Current wheel/contact type of this vehicle.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String)">ApplyFeel</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>)<blockquote>Applies a named handling preset (e.g. Sedan, Sports, Truck, Kart, Loader, Rover, LightTank, HeavyTank) and replicates every changed tunable, setting and COM offset.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String,System.Action{Sansar.Script.OperationCompleteEvent})">ApplyFeel</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Applies a named handling preset (e.g. Sedan, Sports, Truck, Kart, Loader, Rover, LightTank, HeavyTank) and replicates every changed tunable, setting and COM offset.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.EjectDriver()">EjectDriver</a>
+                  </b>()<blockquote>Stands up and ejects the currently seated driver, returning chassis authority to the server.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.EjectDriver(System.Action{Sansar.Script.OperationCompleteEvent})">EjectDriver</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Stands up and ejects the currently seated driver, returning chassis authority to the server.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable)">GetAxleTunable</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="../Sansar.Simulation/VehicleAxleTunable.html">VehicleAxleTunable</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a></nobr><blockquote>Gets a per-axle scalar tunable value.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetCentreOfMassOffset()">GetCentreOfMassOffset</a>
+                  </b>()<nobr> : <a href="../Sansar/Vector.html">Sansar.Vector</a></nobr><blockquote>Gets the editable body-space centre-of-mass offset in metres.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32)">GetContactState</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>)<nobr> : <a href="../Sansar.Simulation/VehicleContactState.html">VehicleContactState</a></nobr><blockquote>Gets the runtime contact state for a wheel or hover pad.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetDriverInput()">GetDriverInput</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/VehicleInput.html">VehicleInput</a></nobr><blockquote>Gets the driver's replicated analog input axes (available in both Native and Script input modes).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting)">GetSetting</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Gets a discrete vehicle setting as an integer.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32)">GetSetting</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Gets a discrete vehicle setting as an integer.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable)">GetTunable</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleTunable.html">VehicleTunable</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a></nobr><blockquote>Gets a global scalar tunable value.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion)">ResetTo</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>)<blockquote>Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent})">ResetTo</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single)">SetAxleTunable</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="../Sansar.Simulation/VehicleAxleTunable.html">VehicleAxleTunable</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Sets a per-axle scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetAxleTunable</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="../Sansar.Simulation/VehicleAxleTunable.html">VehicleAxleTunable</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets a per-axle scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector)">SetCentreOfMassOffset</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>)<blockquote>Sets the body-space centre-of-mass offset in metres, re-solving suspension loads and replicating to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">SetCentreOfMassOffset</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets the body-space centre-of-mass offset in metres, re-solving suspension loads and replicating to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean)">SetDrivable</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Enables or disables sitting and driving this vehicle and replicates to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetDrivable</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Enables or disables sitting and driving this vehicle and replicates to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean)">SetHudVisible</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Shows or hides the stock driver HUD and replicates to clients (equivalent to setting <a href="../Sansar.Simulation/VehicleComponent.html#P:Sansar.Simulation.VehicleComponent.ShowStockHud">VehicleComponent.ShowStockHud</a>).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetHudVisible</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Shows or hides the stock driver HUD and replicates to clients (equivalent to setting <a href="../Sansar.Simulation/VehicleComponent.html#P:Sansar.Simulation.VehicleComponent.ShowStockHud">VehicleComponent.ShowStockHud</a>).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode)">SetInputMode</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleInputMode.html">VehicleInputMode</a>)<blockquote>Switches between Native driver control and Script control.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetInputMode</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleInputMode.html">VehicleInputMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Switches between Native driver control and Script control.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput)">SetScriptInput</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleInput.html">VehicleInput</a>)<blockquote>Applies script-driven control axes (effective when InputMode is Script) and replicates to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput,System.Action{Sansar.Script.OperationCompleteEvent})">SetScriptInput</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleInput.html">VehicleInput</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Applies script-driven control axes (effective when InputMode is Script) and replicates to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32)">SetSetting</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>)<blockquote>Sets a discrete vehicle setting and replicates it to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">SetSetting</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets a discrete vehicle setting and replicates it to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32)">SetSetting</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>)<blockquote>Sets a discrete vehicle setting and replicates it to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">SetSetting</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets a discrete vehicle setting and replicates it to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single)">SetTunable</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleTunable.html">VehicleTunable</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Sets a global scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetTunable</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleTunable.html">VehicleTunable</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets a global scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType)">SetType</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a>)<blockquote>Switches the vehicle's drive type while keeping its current wheel type (or picking the unique wheel type required by the drive type).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType)">SetType</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a>, <a href="../Sansar.Simulation/VehicleWheelType.html">VehicleWheelType</a>)<blockquote>Switches the vehicle's drive and wheel type at runtime (rig-supported combinations only).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType,System.Action{Sansar.Script.OperationCompleteEvent})">SetType</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a>, <a href="../Sansar.Simulation/VehicleWheelType.html">VehicleWheelType</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Switches the vehicle's drive and wheel type at runtime (rig-supported combinations only).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean)">Subscribe</a>
+                  </b>(<a href="../Sansar.Simulation/VehicleEventType.html">VehicleEventType</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;VehicleEventData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to VehicleEvent Events.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote> A string representation of this object. </blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.VehicleComponent:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String)">ApplyFeel Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String):member">
+          <div class="msummary">Applies a named handling preset (e.g. Sedan, Sports, Truck, Kart, Loader, Rover, LightTank, HeavyTank) and replicates every changed tunable, setting and COM offset.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ApplyFeel</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> feelName)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String):Parameters">
+            <dl>
+              <dt>
+                <i>feelName</i>
+              </dt>
+              <dd>Name of the feel preset for the current vehicle type.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String,System.Action{Sansar.Script.OperationCompleteEvent})">ApplyFeel Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Applies a named handling preset (e.g. Sedan, Sports, Truck, Kart, Loader, Rover, LightTank, HeavyTank) and replicates every changed tunable, setting and COM offset.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ApplyFeel</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> feelName, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>feelName</i>
+              </dt>
+              <dd>Name of the feel preset for the current vehicle type.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.CentreOfMassOffset">CentreOfMassOffset Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.CentreOfMassOffset:member">
+          <div class="msummary">Gets or sets the editable body-space centre-of-mass offset in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>CentreOfMassOffset</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.CentreOfMassOffset:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.CentreOfMassOffset:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.CentreOfMassOffset:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.ComponentId">ComponentId Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.ComponentId:member">
+          <div class="msummary">Retrieves the component id for this VehicleComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a> <b>ComponentId</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.ComponentId:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.ComponentId:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.ComponentId:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.VehicleComponent.ComponentType">ComponentType Field</h3>
+        <blockquote id="F:Sansar.Simulation.VehicleComponent.ComponentType:member">
+          <div class="msummary">The <a href="../Sansar.Simulation/VehicleComponent.html#F:Sansar.Simulation.VehicleComponent.ComponentType">VehicleComponent.ComponentType</a> of this component.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">public static readonly <a href="../Sansar.Simulation/ComponentType.html">ComponentType</a> <b>ComponentType</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.VehicleComponent.ComponentType:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.VehicleComponent.ComponentType:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.ContactCount">ContactCount Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.ContactCount:member">
+          <div class="msummary">Number of wheels or hover pad contacts on this vehicle.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>ContactCount</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.ContactCount:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.ContactCount:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.ContactCount:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Driver">Driver Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Driver:member">
+          <div class="msummary">The currently seated driver agent, or null if no driver is seated.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/AgentPrivate.html">AgentPrivate</a> <b>Driver</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Driver:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Driver:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Driver:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.DriveType">DriveType Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.DriveType:member">
+          <div class="msummary">Current drive type of this vehicle.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a> <b>DriveType</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.DriveType:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.DriveType:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.DriveType:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.EjectDriver()">EjectDriver Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.EjectDriver():member">
+          <div class="msummary">Stands up and ejects the currently seated driver, returning chassis authority to the server.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>EjectDriver</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.EjectDriver():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.EjectDriver():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.EjectDriver(System.Action{Sansar.Script.OperationCompleteEvent})">EjectDriver Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.EjectDriver(System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Stands up and ejects the currently seated driver, returning chassis authority to the server.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>EjectDriver</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.EjectDriver(System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.EjectDriver(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.EjectDriver(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.EngineRpm">EngineRpm Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.EngineRpm:member">
+          <div class="msummary">Current engine RPM (0 for types without an engine).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>EngineRpm</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.EngineRpm:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.EngineRpm:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.EngineRpm:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Gear">Gear Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Gear:member">
+          <div class="msummary">Current transmission gear (0 = neutral or no gearbox, negative = reverse).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Gear</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Gear:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Gear:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Gear:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable)">GetAxleTunable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable):member">
+          <div class="msummary">Gets a per-axle scalar tunable value.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>GetAxleTunable</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> axle, <a href="../Sansar.Simulation/VehicleAxleTunable.html">VehicleAxleTunable</a> id)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable):Parameters">
+            <dl>
+              <dt>
+                <i>axle</i>
+              </dt>
+              <dd>Zero-based axle index (0 = front).</dd>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The axle tunable identifier.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetCentreOfMassOffset()">GetCentreOfMassOffset Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetCentreOfMassOffset():member">
+          <div class="msummary">Gets the editable body-space centre-of-mass offset in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>GetCentreOfMassOffset</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetCentreOfMassOffset():Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetCentreOfMassOffset():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetCentreOfMassOffset():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32)">GetContactState Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32):member">
+          <div class="msummary">Gets the runtime contact state for a wheel or hover pad.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/VehicleContactState.html">VehicleContactState</a> <b>GetContactState</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> index)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32):Parameters">
+            <dl>
+              <dt>
+                <i>index</i>
+              </dt>
+              <dd>Zero-based contact index.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetDriverInput()">GetDriverInput Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetDriverInput():member">
+          <div class="msummary">Gets the driver's replicated analog input axes (available in both Native and Script input modes).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/VehicleInput.html">VehicleInput</a> <b>GetDriverInput</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetDriverInput():Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetDriverInput():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetDriverInput():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting)">GetSetting Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting):member">
+          <div class="msummary">Gets a discrete vehicle setting as an integer.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>GetSetting</b> (<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a> id)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The setting identifier.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32)">GetSetting Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32):member">
+          <div class="msummary">Gets a discrete vehicle setting as an integer.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>GetSetting</b> (<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> axle)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The setting identifier.</dd>
+              <dt>
+                <i>axle</i>
+              </dt>
+              <dd>Zero-based axle index for per-axle settings (default 0).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable)">GetTunable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable):member">
+          <div class="msummary">Gets a global scalar tunable value.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>GetTunable</b> (<a href="../Sansar.Simulation/VehicleTunable.html">VehicleTunable</a> id)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The tunable identifier.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.InputMode">InputMode Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.InputMode:member">
+          <div class="msummary">Current vehicle input routing mode.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/VehicleInputMode.html">VehicleInputMode</a> <b>InputMode</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.InputMode:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.InputMode:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.InputMode:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.IsAirborne">IsAirborne Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.IsAirborne:member">
+          <div class="msummary">True when all vehicle contacts are off the ground and not on water.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsAirborne</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.IsAirborne:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsAirborne:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsAirborne:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.IsDrivable">IsDrivable Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.IsDrivable:member">
+          <div class="msummary">Whether players may currently sit and drive this vehicle.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsDrivable</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.IsDrivable:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsDrivable:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsDrivable:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.IsOnWater">IsOnWater Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.IsOnWater:member">
+          <div class="msummary">True when the vehicle is currently in contact with water.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsOnWater</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.IsOnWater:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsOnWater:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsOnWater:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Name">Name Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Name:member">
+          <div class="msummary">This VehicleComponent name, as specified in the editor.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>Name</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Name:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Name:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Name:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion)">ResetTo Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion):member">
+          <div class="msummary">Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ResetTo</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> orientation)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>Target world position in metres.</dd>
+              <dt>
+                <i>orientation</i>
+              </dt>
+              <dd>Target world orientation quaternion.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent})">ResetTo Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ResetTo</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> orientation, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>Target world position in metres.</dd>
+              <dt>
+                <i>orientation</i>
+              </dt>
+              <dd>Target world orientation quaternion.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single)">SetAxleTunable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single):member">
+          <div class="msummary">Sets a per-axle scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetAxleTunable</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> axle, <a href="../Sansar.Simulation/VehicleAxleTunable.html">VehicleAxleTunable</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> value)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>axle</i>
+              </dt>
+              <dd>Zero-based axle index (0 = front).</dd>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The axle tunable identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>The new tunable value.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetAxleTunable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Sets a per-axle scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetAxleTunable</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> axle, <a href="../Sansar.Simulation/VehicleAxleTunable.html">VehicleAxleTunable</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> value, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>axle</i>
+              </dt>
+              <dd>Zero-based axle index (0 = front).</dd>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The axle tunable identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>The new tunable value.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector)">SetCentreOfMassOffset Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector):member">
+          <div class="msummary">Sets the body-space centre-of-mass offset in metres, re-solving suspension loads and replicating to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetCentreOfMassOffset</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> offset)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>offset</i>
+              </dt>
+              <dd>Offset in body space (+X right, +Y forward, +Z up).</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">SetCentreOfMassOffset Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Sets the body-space centre-of-mass offset in metres, re-solving suspension loads and replicating to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetCentreOfMassOffset</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> offset, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>offset</i>
+              </dt>
+              <dd>Offset in body space (+X right, +Y forward, +Z up).</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean)">SetDrivable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean):member">
+          <div class="msummary">Enables or disables sitting and driving this vehicle and replicates to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetDrivable</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> enabled)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>enabled</i>
+              </dt>
+              <dd>True to allow driving, false to lock.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetDrivable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Enables or disables sitting and driving this vehicle and replicates to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetDrivable</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> enabled, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>enabled</i>
+              </dt>
+              <dd>True to allow driving, false to lock.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean)">SetHudVisible Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean):member">
+          <div class="msummary">Shows or hides the stock driver HUD and replicates to clients (equivalent to setting <a href="../Sansar.Simulation/VehicleComponent.html#P:Sansar.Simulation.VehicleComponent.ShowStockHud">VehicleComponent.ShowStockHud</a>).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetHudVisible</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> visible)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>visible</i>
+              </dt>
+              <dd>True to show the stock HUD, false to hide it.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetHudVisible Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Shows or hides the stock driver HUD and replicates to clients (equivalent to setting <a href="../Sansar.Simulation/VehicleComponent.html#P:Sansar.Simulation.VehicleComponent.ShowStockHud">VehicleComponent.ShowStockHud</a>).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetHudVisible</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> visible, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>visible</i>
+              </dt>
+              <dd>True to show the stock HUD, false to hide it.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode)">SetInputMode Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode):member">
+          <div class="msummary">Switches between Native driver control and Script control.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetInputMode</b> (<a href="../Sansar.Simulation/VehicleInputMode.html">VehicleInputMode</a> mode)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode):Parameters">
+            <dl>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/VehicleInputMode.html">Sansar.Simulation.VehicleInputMode</a>.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetInputMode Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Switches between Native driver control and Script control.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetInputMode</b> (<a href="../Sansar.Simulation/VehicleInputMode.html">VehicleInputMode</a> mode, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>mode</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/VehicleInputMode.html">Sansar.Simulation.VehicleInputMode</a>.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput)">SetScriptInput Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput):member">
+          <div class="msummary">Applies script-driven control axes (effective when InputMode is Script) and replicates to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetScriptInput</b> (<a href="../Sansar.Simulation/VehicleInput.html">VehicleInput</a> input)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput):Parameters">
+            <dl>
+              <dt>
+                <i>input</i>
+              </dt>
+              <dd>Control axes to apply.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput,System.Action{Sansar.Script.OperationCompleteEvent})">SetScriptInput Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Applies script-driven control axes (effective when InputMode is Script) and replicates to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetScriptInput</b> (<a href="../Sansar.Simulation/VehicleInput.html">VehicleInput</a> input, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>input</i>
+              </dt>
+              <dd>Control axes to apply.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32)">SetSetting Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32):member">
+          <div class="msummary">Sets a discrete vehicle setting and replicates it to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetSetting</b> (<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> value)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The setting identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>New integer/enum/boolean value.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">SetSetting Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Sets a discrete vehicle setting and replicates it to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetSetting</b> (<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> value, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The setting identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>New integer/enum/boolean value.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32)">SetSetting Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32):member">
+          <div class="msummary">Sets a discrete vehicle setting and replicates it to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetSetting</b> (<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> value, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> axle)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The setting identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>New integer/enum/boolean value.</dd>
+              <dt>
+                <i>axle</i>
+              </dt>
+              <dd>Zero-based axle index for per-axle settings (default 0).</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">SetSetting Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Sets a discrete vehicle setting and replicates it to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetSetting</b> (<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> value, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> axle, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The setting identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>New integer/enum/boolean value.</dd>
+              <dt>
+                <i>axle</i>
+              </dt>
+              <dd>Zero-based axle index for per-axle settings (default 0).</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single)">SetTunable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single):member">
+          <div class="msummary">Sets a global scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetTunable</b> (<a href="../Sansar.Simulation/VehicleTunable.html">VehicleTunable</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> value)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The tunable identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>The new tunable value.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetTunable Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Sets a global scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetTunable</b> (<a href="../Sansar.Simulation/VehicleTunable.html">VehicleTunable</a> id, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> value, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>id</i>
+              </dt>
+              <dd>The tunable identifier.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>The new tunable value.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetTunable(Sansar.Simulation.VehicleTunable,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType)">SetType Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType):member">
+          <div class="msummary">Switches the vehicle's drive type while keeping its current wheel type (or picking the unique wheel type required by the drive type).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetType</b> (<a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a> drive)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType):Parameters">
+            <dl>
+              <dt>
+                <i>drive</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/VehicleDriveType.html">Sansar.Simulation.VehicleDriveType</a>.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType)">SetType Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType):member">
+          <div class="msummary">Switches the vehicle's drive and wheel type at runtime (rig-supported combinations only).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetType</b> (<a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a> drive, <a href="../Sansar.Simulation/VehicleWheelType.html">VehicleWheelType</a> wheel)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType):Parameters">
+            <dl>
+              <dt>
+                <i>drive</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/VehicleDriveType.html">Sansar.Simulation.VehicleDriveType</a>.</dd>
+              <dt>
+                <i>wheel</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/VehicleWheelType.html">Sansar.Simulation.VehicleWheelType</a>.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType,System.Action{Sansar.Script.OperationCompleteEvent})">SetType Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Switches the vehicle's drive and wheel type at runtime (rig-supported combinations only).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetType</b> (<a href="../Sansar.Simulation/VehicleDriveType.html">VehicleDriveType</a> drive, <a href="../Sansar.Simulation/VehicleWheelType.html">VehicleWheelType</a> wheel, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>drive</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/VehicleDriveType.html">Sansar.Simulation.VehicleDriveType</a>.</dd>
+              <dt>
+                <i>wheel</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/VehicleWheelType.html">Sansar.Simulation.VehicleWheelType</a>.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.ShowStockHud">ShowStockHud Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.ShowStockHud:member">
+          <div class="msummary">Whether the stock driver HUD is shown while driving this vehicle. Set false to build a custom script HUD using Speed, Gear and EngineRpm.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>ShowStockHud</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.ShowStockHud:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.ShowStockHud:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.ShowStockHud:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.SideSpeed">SideSpeed Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.SideSpeed:member">
+          <div class="msummary">Lateral sideways speed in metres per second.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>SideSpeed</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.SideSpeed:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.SideSpeed:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.SideSpeed:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Speed">Speed Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Speed:member">
+          <div class="msummary">Forward speed in metres per second (server prediction while a client drives).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Speed</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Speed:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Speed:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Speed:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean)">Subscribe Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean):member">
+          <div class="msummary">Subscribes to VehicleEvent Events.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>Subscribe</b> (<a href="../Sansar.Simulation/VehicleEventType.html">VehicleEventType</a> EventType, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;VehicleEventData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/VehicleEventData.html">VehicleEventData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>EventType</i>
+              </dt>
+              <dd> The type of vehicle event that occurred.</dd>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback which is executed when the event completes.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional, set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ToString()">ToString Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ToString():member">
+          <div class="msummary"> A string representation of this object. </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public override <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>ToString</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ToString():Returns">A string representation of this object.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ToString():Remarks">The format of this string may change between releases.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ToString():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.WheelType">WheelType Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.WheelType:member">
+          <div class="msummary">Current wheel/contact type of this vehicle.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/VehicleWheelType.html">VehicleWheelType</a> <b>WheelType</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.WheelType:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.WheelType:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.WheelType:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

@@ -182,8 +182,21 @@ If StartEnabled is false then the script will not respond to events until an (->
             }
         }
 
+        private static float ClampLightValue(float value, float maximum)
+        {
+            return float.IsNaN(value) ? 0.0f : Math.Max(0.0f, Math.Min(value, maximum));
+        }
+
+        private static Sansar.Color ClampLightColor(Sansar.Color c)
+        {
+            return new Sansar.Color(ClampLightValue(c.R, 1.0f), ClampLightValue(c.G, 1.0f), ClampLightValue(c.B, 1.0f), c.A);
+        }
+
         private void SetColorAndIntensityOfAllLights(Sansar.Color c, float intensity)
         {
+            c = ClampLightColor(c);
+            intensity = ClampLightValue(intensity, 200.0f);
+
             foreach (var light in LightComponents)
             {
                 light.SetColorAndIntensity(c, intensity);
@@ -208,14 +221,14 @@ If StartEnabled is false then the script will not respond to events until an (->
                 {
                     interpolationTime = Math.Max(interpolationTime - deltaTime, 0.0f);
 
-                    float t = interpolationTime / interpolationDuration;
+                    float t = interpolationDuration > 0.0f ? interpolationTime / interpolationDuration : 0.0f;
 
                     Sansar.Color color = previousColor * t + targetColor * (1.0f - t);
                     float intensity = previousIntensity * t + targetIntensity * (1.0f - t);
 
                     SetColorAndIntensityOfAllLights(color, intensity);
 
-                    interpolationActive = (interpolationTime > 0.0f);
+                    interpolationActive = (interpolationTime > 0.0f && interpolationDuration > 0.0f);
                 }
             }
         }

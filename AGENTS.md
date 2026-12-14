@@ -54,7 +54,7 @@ in here — you do not need the Sansar client installed to write and validate sc
 | `docs/spawning-and-grid-guide.md` | `CreateCluster` spawning, grids, throttle-safe batch spawning. |
 | `api-docs/index.html` | Full generated API reference (per-class HTML). `api-docs/access.html` = allowed .NET API whitelist. |
 | `assemblies/` | `Sansar.Script.dll` + `Sansar.Simulation.dll` (+ IntelliSense XML). The authoritative API surface — when docs disagree with the XML, trust these. |
-| `examples/official/` | ~40 examples shipped with Sansar + the Scene Scripts Library source (`ScriptLibrary/`) and Quest library. |
+| `examples/official/` | ~70 examples shipped with Sansar + the Scene Scripts Library source (`ScriptLibrary/`) and Quest library. |
 | `examples/snippets/` | Small single-purpose scripts extracted from the scripting guide. |
 | `examples/community/` | Real-world community scripts (larger, messier, battle-tested patterns). |
 | `examples/games/minesweeper/` | Complete game with assets. For a large single-script game, also see the guides above. |
@@ -82,6 +82,19 @@ in here — you do not need the Sansar client installed to write and validate sc
 | Time of day | `examples/official/TimeOfDayExample.cs`, `api-docs/Sansar.Simulation/TimeOfDayMode.html` |
 | Color LUT / color grading | `examples/official/ColorLutExample.cs`, `api-docs/Sansar.Simulation/TextureResource.html` |
 | Camera shake | `examples/official/CameraShakeExample.cs`, `api-docs/Sansar.Simulation/CameraShakeSettings.html` |
+| Script HUD (buttons, sliders, text, layouts) | `examples/official/HudExample.cs`, `HudButtonsExample.cs`, `examples/official/ScriptLibrary/HudToolkitDemo.cs` and the other `Hud*Demo.cs` files (each needs `HudKits.cs` from the same folder in the script project), `api-docs/Sansar.Simulation/HudService.html` |
+| Physics joints | `examples/official/JointComponentExample.cs`, `JointRuntimeExample.cs`, `api-docs/Sansar.Simulation/JointComponent.html` |
+| Ropes, chains, tethers | `examples/official/RopeComponentExample.cs`, `api-docs/Sansar.Simulation/RopeComponent.html` |
+| Vehicles | `examples/official/VehicleComponentExample.cs`, `examples/official/ScriptLibrary/Scene/VehicleBoostPad.cs`, `api-docs/Sansar.Simulation/VehicleComponent.html` |
+| Water | `examples/official/WaterExample.cs`, `WaterLab.cs`, `WaterLookZoneExample.cs`, `api-docs/Sansar.Simulation/WaterProperties.html` |
+| Weather and atmosphere | `examples/official/AtmosphereExample.cs`, `PrecipitationExample.cs`, `LightningStrikeExample.cs`, `SurfaceWetnessExample.cs`, `WeatherSoundExample.cs` |
+| Combat (damage, projectiles) | `examples/official/CombatTurretExample.cs`, `api-docs/Sansar.Simulation/Combat.html` |
+| Attaching objects to objects or avatars | `examples/official/ObjectAttachmentExample.cs`, `AvatarAttachmentExample.cs`, `api-docs/Sansar.Simulation/AttachOptions.html` |
+| Script camera | `examples/official/ScriptCameraFollowExample.cs`, `ScriptCameraPlayModeExample.cs` |
+| Shared media playback | `examples/official/MediaPlayerExample.cs` |
+| VR or desktop input mode | `examples/official/ClientInputModeExample.cs` |
+| Mesh render scale and stretch | `examples/official/MeshRenderScaleExample.cs`, `MeshRenderStretchToHitExample.cs` |
+| Scrolling UVs | `examples/official/MaterialUvScrollExample.cs` |
 | Materials: tint, glow | `docs/material-api-guide.md`, `examples/community/binah/material-api/` |
 | Mesh visibility | `examples/official/MeshVisibilityExample.cs` |
 | Mirrors | `api-docs/Sansar.Simulation/MirrorComponent.html` |
@@ -90,7 +103,7 @@ in here — you do not need the Sansar client installed to write and validate sc
 | Scene library | `api-docs/Sansar.Simulation/ScenePrivate.html` (scene library methods) |
 | Chat + chat commands | `examples/snippets/LowGravityChatCommandScript.cs`, guide "How to implement chat commands" |
 | Dialogs / UI hints | guide "How to see text in world", `examples/community/GranddadGotMojo/Hint.cs` |
-| Scriptable on-screen menu (UIMenu) | `api-docs/Sansar.Simulation/UIMenu.html`, `api-docs/Sansar.Simulation/UI.html` |
+| Scriptable on-screen menu (UIMenu) | `examples/official/ScriptableMenuExample.cs`, `api-docs/Sansar.Simulation/UIMenu.html`, `api-docs/Sansar.Simulation/UI.html` |
 | Logging | `examples/official/LogExample.cs`, guide "How to use the debug console" |
 | Teleporting agents | `examples/official/TeleportHotkeys.cs` |
 | Coroutines & timing | `examples/official/CoroutineExample.cs`, `AdvancedCoroutineExample.cs` |

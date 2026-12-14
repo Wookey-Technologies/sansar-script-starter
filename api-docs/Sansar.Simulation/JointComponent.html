@@ -1,0 +1,1503 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.JointComponent</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.JointComponent">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.JointComponent:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.JointComponent:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.JointComponent:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.JointComponent">JointComponent  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.JointComponent:Summary">The JointComponent controls an authored or runtime-created physics connection on the child object.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.JointComponent:Signature">[Sansar.Script.Interface]<br />public class  <b>JointComponent</b> : <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.JointComponent:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.JointComponent:Docs:Remarks">
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.JointComponent:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.
+							</p>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>static readonly </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.JointComponent.ComponentType">ComponentType</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/ComponentType.html">ComponentType</a>
+                  </i>. The <a href="../Sansar.Simulation/JointComponent.html#F:Sansar.Simulation.JointComponent.ComponentType">JointComponent.ComponentType</a> of this component.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.ComponentId">ComponentId</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a>
+                  </i>. Retrieves the component id for this JointComponent.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.IsBroken">IsBroken</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this JointComponent has broken.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.IsEnabled">IsEnabled</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this JointComponent is currently enabled.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this <a href="../Sansar.Simulation/JointComponent.html">Sansar.Simulation.JointComponent</a> handle still refers to a live joint in the current world lifetime.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="../Sansar.Script/InstanceInterface.html#P:Sansar.Script.InstanceInterface.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. 
+            Whether or not this interface is valid.
+             (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.Name">Name</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
+                  </i>. This JointComponent name, as specified in the editor.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.TargetAgent">TargetAgent</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>
+                  </i>. The target avatar's SessionId when tied to an avatar, or SessionId.Invalid otherwise.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.TargetBody">TargetBody</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a>
+                  </i>. The target rigid body's ComponentId, or ComponentId.Invalid when tied to World, an avatar, or invalid.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.TargetBone">TargetBone</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>
+                  </i>. The target avatar bone when tied to an avatar, or AvatarBone.Invalid otherwise.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.JointComponent.Type">Type</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/JointType.html">JointType</a>
+                  </i>. The type of physics connection.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Break()">Break</a>
+                  </b>()<blockquote>Permanently breaks this JointComponent, raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Broken">JointEventType.Broken</a> and replicating the broken state to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent})">Break</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Permanently breaks this JointComponent, raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Broken">JointEventType.Broken</a> and replicating the broken state to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Destroy()">Destroy</a>
+                  </b>()<blockquote>Destroys this JointComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Destroyed">JointEventType.Destroyed</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent})">Destroy</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Destroys this JointComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Destroyed">JointEventType.Destroyed</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Finalize()">Finalize</a>
+                  </b>()<blockquote>Releases native wrapper resources when this handle is garbage collected.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.GetChildAnchor()">GetChildAnchor</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a></nobr><blockquote>Gets the child body-local anchor frame of this JointComponent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.GetPosition()">GetPosition</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a></nobr><blockquote>Gets the current position of this JointComponent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.GetSettings()">GetSettings</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/JointSettings.html">JointSettings</a></nobr><blockquote>Gets the current settings snapshot of this JointComponent in editor units.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.GetTargetAnchor()">GetTargetAnchor</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a></nobr><blockquote>Gets the target anchor frame of this JointComponent (target body-local, avatar bone-local, or world-space when targeting World).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame)">Retarget</a>
+                  </b>(<a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>)<blockquote>Retargets this JointComponent to another rigid body, or to World when targetBody is <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent})">Retarget</a>
+                  </b>(<a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Retargets this JointComponent to another rigid body, or to World when targetBody is <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame)">Retarget</a>
+                  </b>(<a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>)<blockquote>Retargets this JointComponent to a bone of a present avatar.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent})">Retarget</a>
+                  </b>(<a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Retargets this JointComponent to a bone of a present avatar.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame)">SetAnchors</a>
+                  </b>(<a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>)<blockquote>Updates the child and target anchor frames of this JointComponent and replicates the change to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent})">SetAnchors</a>
+                  </b>(<a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Updates the child and target anchor frames of this JointComponent and replicates the change to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean)">SetEnabled</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Enables or disables this JointComponent. Broken joints cannot be re-enabled.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetEnabled</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Enables or disables this JointComponent. Broken joints cannot be re-enabled.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetMotorOff()">SetMotorOff</a>
+                  </b>()<blockquote>Switches the motor off on a Hinge or Slider JointComponent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetMotorOff(System.Action{Sansar.Script.OperationCompleteEvent})">SetMotorOff</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Switches the motor off on a Hinge or Slider JointComponent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single)">SetMotorSpeed</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Drives a Hinge or Slider motor at a target speed.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetMotorSpeed</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Drives a Hinge or Slider motor at a target speed.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single)">SetMotorTarget</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Drives a Hinge or Slider motor toward a target position and holds it.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetMotorTarget</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Drives a Hinge or Slider motor toward a target position and holds it.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings)">SetSettings</a>
+                  </b>(<a href="../Sansar.Simulation/JointSettings.html">JointSettings</a>)<blockquote>Updates the settings of this JointComponent atomically and replicates the change to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings,System.Action{Sansar.Script.OperationCompleteEvent})">SetSettings</a>
+                  </b>(<a href="../Sansar.Simulation/JointSettings.html">JointSettings</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Updates the settings of this JointComponent atomically and replicates the change to clients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean)">Subscribe</a>
+                  </b>(<a href="../Sansar.Simulation/JointEventType.html">JointEventType</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;JointData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to Joint Events for this specific joint lifetime.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean)">SubscribeToJoint</a>
+                  </b>(<a href="../Sansar.Simulation/JointEventType.html">JointEventType</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;JointData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to Joint Events.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.JointComponent.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote> A string representation of this object. </blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.JointComponent:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.JointComponent.Break()">Break Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Break():member">
+          <div class="msummary">Permanently breaks this JointComponent, raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Broken">JointEventType.Broken</a> and replicating the broken state to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Break</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Break():Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Break():Remarks">This asynchronous method queues the break then returns.
+            To block until the break has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Break():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent})">Break Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Permanently breaks this JointComponent, raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Broken">JointEventType.Broken</a> and replicating the broken state to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Break</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">This asynchronous method queues the break then returns.
+            To block until the break has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.ComponentId">ComponentId Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.ComponentId:member">
+          <div class="msummary">Retrieves the component id for this JointComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a> <b>ComponentId</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.ComponentId:Value">The child body component id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.ComponentId:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.ComponentId:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.JointComponent.ComponentType">ComponentType Field</h3>
+        <blockquote id="F:Sansar.Simulation.JointComponent.ComponentType:member">
+          <div class="msummary">The <a href="../Sansar.Simulation/JointComponent.html#F:Sansar.Simulation.JointComponent.ComponentType">JointComponent.ComponentType</a> of this component.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">public static readonly <a href="../Sansar.Simulation/ComponentType.html">ComponentType</a> <b>ComponentType</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.JointComponent.ComponentType:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.JointComponent.ComponentType:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Destroy()">Destroy Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Destroy():member">
+          <div class="msummary">Destroys this JointComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Destroyed">JointEventType.Destroyed</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Destroy</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Destroy():Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Destroy():Remarks">Neither connected object is destroyed. After destruction, <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.IsValid">JointComponent.IsValid</a> becomes false and subsequent mutators fail cleanly.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Destroy():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent})">Destroy Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Destroys this JointComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Destroyed">JointEventType.Destroyed</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Destroy</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Neither connected object is destroyed. After destruction, <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.IsValid">JointComponent.IsValid</a> becomes false and subsequent mutators fail cleanly.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Finalize()">Finalize Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Finalize():member">
+          <div class="msummary">Releases native wrapper resources when this handle is garbage collected.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">
+            <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Finalize</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Finalize():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Finalize():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.GetChildAnchor()">GetChildAnchor Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.GetChildAnchor():member">
+          <div class="msummary">Gets the child body-local anchor frame of this JointComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> <b>GetChildAnchor</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.GetChildAnchor():Returns">The child anchor <a href="../Sansar.Simulation/JointFrame.html">Sansar.Simulation.JointFrame</a>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetChildAnchor():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetChildAnchor():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.GetPosition()">GetPosition Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.GetPosition():member">
+          <div class="msummary">Gets the current position of this JointComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>GetPosition</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.GetPosition():Returns">Hinge angle in degrees, slider travel in metres, spring/tether current length in metres, or 0 for Fixed and Ball.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetPosition():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetPosition():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.GetSettings()">GetSettings Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.GetSettings():member">
+          <div class="msummary">Gets the current settings snapshot of this JointComponent in editor units.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/JointSettings.html">JointSettings</a> <b>GetSettings</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.GetSettings():Returns">A <a href="../Sansar.Simulation/JointSettings.html">Sansar.Simulation.JointSettings</a> snapshot.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetSettings():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetSettings():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.GetTargetAnchor()">GetTargetAnchor Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.GetTargetAnchor():member">
+          <div class="msummary">Gets the target anchor frame of this JointComponent (target body-local, avatar bone-local, or world-space when targeting World).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> <b>GetTargetAnchor</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.GetTargetAnchor():Returns">The target anchor <a href="../Sansar.Simulation/JointFrame.html">Sansar.Simulation.JointFrame</a>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetTargetAnchor():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.GetTargetAnchor():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.IsBroken">IsBroken Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.IsBroken:member">
+          <div class="msummary">Whether this JointComponent has broken.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsBroken</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.IsBroken:Value">True if valid and broken.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.IsBroken:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.IsBroken:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.IsEnabled">IsEnabled Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.IsEnabled:member">
+          <div class="msummary">Whether this JointComponent is currently enabled.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsEnabled</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.IsEnabled:Value">True if valid, enabled, and not broken.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.IsEnabled:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.IsEnabled:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.IsValid">IsValid Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.IsValid:member">
+          <div class="msummary">Whether this <a href="../Sansar.Simulation/JointComponent.html">Sansar.Simulation.JointComponent</a> handle still refers to a live joint in the current world lifetime.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsValid</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.IsValid:Value">True if the joint exists and has not been destroyed or invalidated by a scene reset.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.IsValid:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.IsValid:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.Name">Name Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.Name:member">
+          <div class="msummary">This JointComponent name, as specified in the editor.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>Name</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.Name:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.Name:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.Name:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame)">Retarget Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame):member">
+          <div class="msummary">Retargets this JointComponent to another rigid body, or to World when targetBody is <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Retarget</b> (<a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a> targetBody, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> targetAnchor)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame):Parameters">
+            <dl>
+              <dt>
+                <i>targetBody</i>
+              </dt>
+              <dd>Target rigid body <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.ComponentId">JointComponent.ComponentId</a>, or <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a> for World.</dd>
+              <dt>
+                <i>targetAnchor</i>
+              </dt>
+              <dd>Anchor frame in the target body's local space, or in world space when targeting World.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame):Remarks">Queues the atomic retarget to the world thread. If admission fails, the existing joint remains intact.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent})">Retarget Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Retargets this JointComponent to another rigid body, or to World when targetBody is <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Retarget</b> (<a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a> targetBody, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> targetAnchor, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>targetBody</i>
+              </dt>
+              <dd>Target rigid body <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.ComponentId">JointComponent.ComponentId</a>, or <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a> for World.</dd>
+              <dt>
+                <i>targetAnchor</i>
+              </dt>
+              <dd>Anchor frame in the target body's local space, or in world space when targeting World.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the atomic retarget to the world thread. If admission fails, the existing joint remains intact.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.ComponentId,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame)">Retarget Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame):member">
+          <div class="msummary">Retargets this JointComponent to a bone of a present avatar.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Retarget</b> (<a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a> agent, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> bone, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> boneAnchor)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame):Parameters">
+            <dl>
+              <dt>
+                <i>agent</i>
+              </dt>
+              <dd>Target avatar's <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>.</dd>
+              <dt>
+                <i>bone</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/AvatarBone.html">Sansar.Simulation.AvatarBone</a>.</dd>
+              <dt>
+                <i>boneAnchor</i>
+              </dt>
+              <dd>Anchor frame in bone-local space.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame):Remarks">Queues the atomic retarget to the world thread. Follows the same policy as ObjectPrivate.AttachTo.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent})">Retarget Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Retargets this JointComponent to a bone of a present avatar.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Retarget</b> (<a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a> agent, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> bone, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> boneAnchor, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>agent</i>
+              </dt>
+              <dd>Target avatar's <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>.</dd>
+              <dt>
+                <i>bone</i>
+              </dt>
+              <dd>Target <a href="../Sansar.Simulation/AvatarBone.html">Sansar.Simulation.AvatarBone</a>.</dd>
+              <dt>
+                <i>boneAnchor</i>
+              </dt>
+              <dd>Anchor frame in bone-local space.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the atomic retarget to the world thread. Follows the same policy as ObjectPrivate.AttachTo.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Retarget(Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame)">SetAnchors Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame):member">
+          <div class="msummary">Updates the child and target anchor frames of this JointComponent and replicates the change to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetAnchors</b> (<a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> child, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> target)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame):Parameters">
+            <dl>
+              <dt>
+                <i>child</i>
+              </dt>
+              <dd>New child body-local anchor frame.</dd>
+              <dt>
+                <i>target</i>
+              </dt>
+              <dd>New target anchor frame (target body-local, bone-local, or world-space when targeting World).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame):Remarks">Queues the topology update to the world thread. If AutoLength is enabled, length is re-evaluated once.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent})">SetAnchors Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Updates the child and target anchor frames of this JointComponent and replicates the change to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetAnchors</b> (<a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> child, <a href="../Sansar.Simulation/JointFrame.html">JointFrame</a> target, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>child</i>
+              </dt>
+              <dd>New child body-local anchor frame.</dd>
+              <dt>
+                <i>target</i>
+              </dt>
+              <dd>New target anchor frame (target body-local, bone-local, or world-space when targeting World).</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the topology update to the world thread. If AutoLength is enabled, length is re-evaluated once.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetAnchors(Sansar.Simulation.JointFrame,Sansar.Simulation.JointFrame,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean)">SetEnabled Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean):member">
+          <div class="msummary">Enables or disables this JointComponent. Broken joints cannot be re-enabled.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetEnabled</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> enabled)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>enabled</i>
+              </dt>
+              <dd>True to enable, false to disable.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean):Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetEnabled Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Enables or disables this JointComponent. Broken joints cannot be re-enabled.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetEnabled</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> enabled, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>enabled</i>
+              </dt>
+              <dd>True to enable, false to disable.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetMotorOff()">SetMotorOff Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetMotorOff():member">
+          <div class="msummary">Switches the motor off on a Hinge or Slider JointComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetMotorOff</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorOff():Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorOff():Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorOff():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetMotorOff(System.Action{Sansar.Script.OperationCompleteEvent})">SetMotorOff Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetMotorOff(System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Switches the motor off on a Hinge or Slider JointComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetMotorOff</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorOff(System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorOff(System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorOff(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorOff(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single)">SetMotorSpeed Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single):member">
+          <div class="msummary">Drives a Hinge or Slider motor at a target speed.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetMotorSpeed</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> speed)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>speed</i>
+              </dt>
+              <dd>Target speed in degrees/s for a Hinge, or metres/s for a Slider.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single):Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetMotorSpeed Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Drives a Hinge or Slider motor at a target speed.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetMotorSpeed</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> speed, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>speed</i>
+              </dt>
+              <dd>Target speed in degrees/s for a Hinge, or metres/s for a Slider.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorSpeed(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single)">SetMotorTarget Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single):member">
+          <div class="msummary">Drives a Hinge or Slider motor toward a target position and holds it.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetMotorTarget</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> target)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>target</i>
+              </dt>
+              <dd>Target angle in degrees for a Hinge, or target distance in metres for a Slider.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single):Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetMotorTarget Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Drives a Hinge or Slider motor toward a target position and holds it.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetMotorTarget</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> target, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>target</i>
+              </dt>
+              <dd>Target angle in degrees for a Hinge, or target distance in metres for a Slider.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">This asynchronous method queues the write then returns and replicates the updated state to clients.
+            To block until the write has occurred, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetMotorTarget(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings)">SetSettings Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings):member">
+          <div class="msummary">Updates the settings of this JointComponent atomically and replicates the change to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetSettings</b> (<a href="../Sansar.Simulation/JointSettings.html">JointSettings</a> settings)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings):Parameters">
+            <dl>
+              <dt>
+                <i>settings</i>
+              </dt>
+              <dd>The new <a href="../Sansar.Simulation/JointSettings.html">Sansar.Simulation.JointSettings</a>. Only fields meaningful for <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.Type">JointComponent.Type</a> are validated.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings):Remarks">Queues the topology update to the world thread. Joint <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.Type">JointComponent.Type</a> is immutable.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings,System.Action{Sansar.Script.OperationCompleteEvent})">SetSettings Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Updates the settings of this JointComponent atomically and replicates the change to clients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetSettings</b> (<a href="../Sansar.Simulation/JointSettings.html">JointSettings</a> settings, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>settings</i>
+              </dt>
+              <dd>The new <a href="../Sansar.Simulation/JointSettings.html">Sansar.Simulation.JointSettings</a>. Only fields meaningful for <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.Type">JointComponent.Type</a> are validated.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the topology update to the world thread. Joint <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.Type">JointComponent.Type</a> is immutable.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SetSettings(Sansar.Simulation.JointSettings,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean)">Subscribe Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):member">
+          <div class="msummary">Subscribes to Joint Events for this specific joint lifetime.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>Subscribe</b> (<a href="../Sansar.Simulation/JointEventType.html">JointEventType</a> EventType, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;JointData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/JointData.html">JointData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>EventType</i>
+              </dt>
+              <dd>The type of joint event which occurred.</dd>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback which is executed when the event completes.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional, set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Remarks">Subscriptions are fenced to this joint's lifetime and persistent subscriptions are cancelled after its terminal <a href="../Sansar.Simulation/JointEventType.html#F:Sansar.Simulation.JointEventType.Destroyed">JointEventType.Destroyed</a> event is delivered.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.Subscribe(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean)">SubscribeToJoint Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):member">
+          <div class="msummary">Subscribes to Joint Events.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>SubscribeToJoint</b> (<a href="../Sansar.Simulation/JointEventType.html">JointEventType</a> EventType, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;JointData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/JointData.html">JointData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>EventType</i>
+              </dt>
+              <dd> The type of joint event which occurred.</dd>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback which is executed when the event completes.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional, set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.SubscribeToJoint(Sansar.Simulation.JointEventType,System.Action{Sansar.Simulation.JointData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.TargetAgent">TargetAgent Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.TargetAgent:member">
+          <div class="msummary">The target avatar's SessionId when tied to an avatar, or SessionId.Invalid otherwise.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a> <b>TargetAgent</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.TargetAgent:Value">The target agent <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>, or <a href="../Sansar.Script/SessionId.html#F:Sansar.Script.SessionId.Invalid">Sansar.Script.SessionId.Invalid</a>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.TargetAgent:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.TargetAgent:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.TargetBody">TargetBody Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.TargetBody:member">
+          <div class="msummary">The target rigid body's ComponentId, or ComponentId.Invalid when tied to World, an avatar, or invalid.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a> <b>TargetBody</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.TargetBody:Value">The target body <a href="../Sansar.Simulation/JointComponent.html#P:Sansar.Simulation.JointComponent.ComponentId">JointComponent.ComponentId</a>, or <a href="../Sansar.Script/ComponentId.html#F:Sansar.Script.ComponentId.Invalid">Sansar.Script.ComponentId.Invalid</a>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.TargetBody:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.TargetBody:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.TargetBone">TargetBone Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.TargetBone:member">
+          <div class="msummary">The target avatar bone when tied to an avatar, or AvatarBone.Invalid otherwise.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> <b>TargetBone</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.TargetBone:Value">The target <a href="../Sansar.Simulation/AvatarBone.html">Sansar.Simulation.AvatarBone</a>, or <a href="../Sansar.Simulation/AvatarBone.html#F:Sansar.Simulation.AvatarBone.Invalid">AvatarBone.Invalid</a>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.TargetBone:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.TargetBone:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.JointComponent.ToString()">ToString Method</h3>
+        <blockquote id="M:Sansar.Simulation.JointComponent.ToString():member">
+          <div class="msummary"> A string representation of this object. </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public override <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>ToString</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.JointComponent.ToString():Returns">A string representation of this object.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.ToString():Remarks">The format of this string may change between releases.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.JointComponent.ToString():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.JointComponent.Type">Type Property</h3>
+        <blockquote id="P:Sansar.Simulation.JointComponent.Type:member">
+          <div class="msummary">The type of physics connection.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/JointType.html">JointType</a> <b>Type</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.JointComponent.Type:Value">The <a href="../Sansar.Simulation/JointType.html">Sansar.Simulation.JointType</a> of this joint.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.Type:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.JointComponent.Type:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

@@ -1,0 +1,522 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.MediaOptions</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.MediaOptions">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MediaOptions:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MediaOptions:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MediaOptions:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.MediaOptions">MediaOptions  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.MediaOptions:Summary">Playback options for <a href="../Sansar.Simulation/ScenePrivate.html#M:Sansar.Simulation.ScenePrivate.PlayMedia(System.Int32,System.String,Sansar.Simulation.MediaOptions)">ScenePrivate.PlayMedia(int, string, MediaOptions)</a> and <a href="../Sansar.Simulation/AgentPrivate.html#M:Sansar.Simulation.AgentPrivate.PlayMedia(System.Int32,System.String,Sansar.Simulation.MediaOptions)">AgentPrivate.PlayMedia(int, string, MediaOptions)</a>.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.MediaOptions:Signature">[Sansar.Script.Interface]<br />public sealed class  <b>MediaOptions</b></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.MediaOptions:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MediaOptions:Docs:Remarks">Pass <tt>null</tt> for defaults: non-looping playback starting at 0 seconds while keeping the channel's existing dimensions.
+            <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
+ * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
+ */
+
+using System;
+using Sansar.Script;
+using Sansar.Simulation;
+
+/// &lt;summary&gt;Demonstrates controlling and observing shared and per-agent media channels with PlayMedia, StopMedia, GetMediaState, SubscribeToMediaChanged, and indexed overrides.&lt;/summary&gt;
+/// &lt;remarks&gt;Chat commands on the default channel:
+/// /play &amp;lt;channel&amp;gt; &amp;lt;url&amp;gt; — plays a looping URL for everyone on channels 1–4.
+/// /stop &amp;lt;channel&amp;gt; — stops and clears the channel for everyone.
+/// /state &amp;lt;channel&amp;gt; — logs the current shared state of the channel.
+/// /myplay &amp;lt;channel&amp;gt; &amp;lt;url&amp;gt; — plays a URL starting at 10 s for the sender only.
+/// /mystop &amp;lt;channel&amp;gt; — stops the channel for the sender only.
+/// /override &amp;lt;channel&amp;gt; &amp;lt;url&amp;gt; — sets an indexed channel using the no-callback legacy overload.&lt;/remarks&gt;
+public class MediaPlayerExample : SceneObjectScript
+{
+    public override void Init()
+    {
+        ScenePrivate.SubscribeToMediaChanged(OnMediaChanged);
+        ScenePrivate.Chat.Subscribe(Chat.DefaultChannel, OnChat, true);
+
+        MediaChannelState ch1 = ScenePrivate.GetMediaState(1);
+        Log.Write("Initial channel 1: hasUrl=" + !string.IsNullOrEmpty(ch1.Url) + " source=" + (ch1.Source.HasValue ? ch1.Source.Value.ToString() : "null") + " loop=" + ch1.Loop);
+    }
+
+    private void OnMediaChanged(MediaChangedData data)
+    {
+        Log.Write("MediaChanged ch=" + data.Channel
+            + " hasUrl=" + !string.IsNullOrEmpty(data.Url)
+            + " source=" + data.Source
+            + " setBy=" + data.SetBy
+            + " loop=" + data.Loop
+            + " start=" + data.StartSeconds);
+    }
+
+    private void OnChat(ChatData data)
+    {
+        if (data == null || string.IsNullOrEmpty(data.Message))
+        {
+            return;
+        }
+
+        string[] tokens = data.Message.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+        if (tokens.Length &lt; 2)
+        {
+            return;
+        }
+
+        int channel;
+        if (!int.TryParse(tokens[1], out channel) || channel &lt; 1 || channel &gt; 4)
+        {
+            return;
+        }
+
+        string cmd = tokens[0].ToLowerInvariant();
+        if (cmd == "/play" &amp;&amp; tokens.Length &gt;= 3)
+        {
+            MediaOptions options = new MediaOptions
+            {
+                Loop = true,
+                StartSeconds = 0.0f,
+                Width = 1280,
+                Height = 720
+            };
+            ScenePrivate.PlayMedia(channel, tokens[2], options, (opc) =&gt;
+            {
+                if (!opc.Success)
+                {
+                    Log.Write("Scene PlayMedia failed: " + opc.Message);
+                }
+            });
+        }
+        else if (cmd == "/stop")
+        {
+            ScenePrivate.StopMedia(channel);
+        }
+        else if (cmd == "/state")
+        {
+            MediaChannelState state = ScenePrivate.GetMediaState(channel);
+            Log.Write("Channel " + channel
+                + ": hasUrl=" + !string.IsNullOrEmpty(state.Url)
+                + " loop=" + state.Loop
+                + " start=" + state.StartSeconds
+                + " elapsed=" + state.ElapsedSeconds
+                + " source=" + (state.Source.HasValue ? state.Source.Value.ToString() : "null")
+                + " setBy=" + state.SetBy);
+        }
+        else if (cmd == "/myplay" &amp;&amp; tokens.Length &gt;= 3)
+        {
+            AgentPrivate agent = ScenePrivate.FindAgent(data.SourceId);
+            if (agent != null &amp;&amp; agent.IsValid)
+            {
+                agent.PlayMedia(channel, tokens[2], new MediaOptions
+                {
+                    Loop = false,
+                    StartSeconds = 10.0f
+                });
+            }
+        }
+        else if (cmd == "/mystop")
+        {
+            AgentPrivate agent = ScenePrivate.FindAgent(data.SourceId);
+            if (agent != null &amp;&amp; agent.IsValid)
+            {
+                agent.StopMedia(channel);
+            }
+        }
+        else if (cmd == "/override" &amp;&amp; tokens.Length &gt;= 3)
+        {
+            ScenePrivate.OverrideIndexedMediaSource(tokens[2], channel);
+        }
+    }
+}
+</pre></td></tr></table></div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MediaOptions:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>.
+							</p>
+        <h2 class="Section">Public Constructors</h2>
+        <div class="SectionBox" id="Public Constructors">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <div>
+                    <b>
+                      <a href="#C:Sansar.Simulation.MediaOptions()">MediaOptions</a>
+                    </b>()</div>
+                </td>
+                <td>Creates default media playback options.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaOptions.Height">Height</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Gets or sets the requested media surface height in pixels, or <tt>-1</tt> to keep the current height.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaOptions.Loop">Loop</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Gets or sets whether playback loops when it reaches the end.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaOptions.StartSeconds">StartSeconds</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Gets or sets the starting offset in seconds.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MediaOptions.Width">Width</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Gets or sets the requested media surface width in pixels, or <tt>-1</tt> to keep the current width.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.MediaOptions:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="C:Sansar.Simulation.MediaOptions()">MediaOptions Constructor</h3>
+        <blockquote id="C:Sansar.Simulation.MediaOptions():member">
+          <div class="msummary">Creates default media playback options.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public  <b>MediaOptions</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="C:Sansar.Simulation.MediaOptions():Remarks">Defaults to <a href="../Sansar.Simulation/MediaOptions.html#P:Sansar.Simulation.MediaOptions.Loop">MediaOptions.Loop</a> = <tt>false</tt>, <a href="../Sansar.Simulation/MediaOptions.html#P:Sansar.Simulation.MediaOptions.StartSeconds">MediaOptions.StartSeconds</a> = <tt>0</tt>, and <a href="../Sansar.Simulation/MediaOptions.html#P:Sansar.Simulation.MediaOptions.Width">MediaOptions.Width</a> = <a href="../Sansar.Simulation/MediaOptions.html#P:Sansar.Simulation.MediaOptions.Height">MediaOptions.Height</a> = <tt>-1</tt> (keep previous dimensions).</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="C:Sansar.Simulation.MediaOptions():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaOptions.Height">Height Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaOptions.Height:member">
+          <div class="msummary">Gets or sets the requested media surface height in pixels, or <tt>-1</tt> to keep the current height.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Height</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaOptions.Height:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.Height:Remarks">When specified (not <tt>-1</tt>), must be between 256 and 4096. Defaults to <tt>-1</tt>.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.Height:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaOptions.Loop">Loop Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaOptions.Loop:member">
+          <div class="msummary">Gets or sets whether playback loops when it reaches the end.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>Loop</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaOptions.Loop:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.Loop:Remarks">Defaults to <tt>false</tt>.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.Loop:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaOptions.StartSeconds">StartSeconds Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaOptions.StartSeconds:member">
+          <div class="msummary">Gets or sets the starting offset in seconds.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>StartSeconds</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaOptions.StartSeconds:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.StartSeconds:Remarks">Must be finite and non-negative (at most 31622400 seconds). Defaults to <tt>0</tt>. Ignored for live streams.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.StartSeconds:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MediaOptions.Width">Width Property</h3>
+        <blockquote id="P:Sansar.Simulation.MediaOptions.Width:member">
+          <div class="msummary">Gets or sets the requested media surface width in pixels, or <tt>-1</tt> to keep the current width.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Width</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MediaOptions.Width:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.Width:Remarks">When specified (not <tt>-1</tt>), must be between 256 and 4096. Defaults to <tt>-1</tt>.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MediaOptions.Width:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

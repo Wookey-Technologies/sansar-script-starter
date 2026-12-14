@@ -29,6 +29,14 @@ public class InteractionExample : SceneObjectScript
         // Save the initial prompt. It may have been changed at edit time, and will be changed more when interacted with.
         string basePrompt = MyInteraction.GetPrompt();
 
+        // Allow hits from 4 through 8 metres, measured from the avatar to the hit point.
+        MyInteraction.SetDistanceRange(4f, 8f);
+
+        // You can also change MinDistance and MaxDistance individually.
+        // Even though the default getter returns 3, assigning MaxDistance = 3f makes
+        // 3 metres a strict limit. Call MyInteraction.ResetDistanceRange() to
+        // restore the default reach, including large objects that overlap it.
+
         // Subscribe to interaction to receive the interaction events
         MyInteraction.Subscribe( (InteractionData idata) =>
         {

@@ -1,0 +1,357 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.VehicleSetting</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleSetting">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleSetting:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleSetting:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.VehicleSetting:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.VehicleSetting">VehicleSetting  Enum</h1>
+    <p class="Summary" id="T:Sansar.Simulation.VehicleSetting:Summary">Typed discrete settings for <a href="../Sansar.Simulation/VehicleComponent.html">Sansar.Simulation.VehicleComponent</a>.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.VehicleSetting:Signature">[Sansar.Script.Interface]<br />public enum <b>VehicleSetting</b></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.VehicleSetting:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.VehicleSetting:Docs:Remarks">
+      </div>
+      <h2 class="Section">Members</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.VehicleSetting:Docs:Members">
+        <table class="Enumeration">
+          <tr>
+            <th>Member Name</th>
+            <th>Description</th>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.AnimateTreads">
+              <b>AnimateTreads</b>
+            </td>
+            <td>Tank tread UV animation enabled (0/1).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.AxleDriven">
+              <b>AxleDriven</b>
+            </td>
+            <td>Per-axle driven flag when DriveLayout is PerAxle (0/1).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.AxleLayout">
+              <b>AxleLayout</b>
+            </td>
+            <td>Per-axle layout (<a href="../Sansar.Simulation/VehicleAxleLayout.html">Sansar.Simulation.VehicleAxleLayout</a>).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.AxleSteers">
+              <b>AxleSteers</b>
+            </td>
+            <td>Per-axle steering enabled flag (0/1).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.AxleSuspension">
+              <b>AxleSuspension</b>
+            </td>
+            <td>Per-axle suspension mode (<a href="../Sansar.Simulation/VehicleSuspensionMode.html">Sansar.Simulation.VehicleSuspensionMode</a>).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.Drivable">
+              <b>Drivable</b>
+            </td>
+            <td>Whether players may sit and drive (0 = locked, 1 = drivable).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.DriveLayout">
+              <b>DriveLayout</b>
+            </td>
+            <td>Driven axle layout (<a href="../Sansar.Simulation/VehicleDriveLayout.html">Sansar.Simulation.VehicleDriveLayout</a>).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.DriveType">
+              <b>DriveType</b>
+            </td>
+            <td>Drive type (<a href="../Sansar.Simulation/VehicleDriveType.html">Sansar.Simulation.VehicleDriveType</a>).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.Floats">
+              <b>Floats</b>
+            </td>
+            <td>Whether a land vehicle floats in water (0/1).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.GearCount">
+              <b>GearCount</b>
+            </td>
+            <td>Forward gear count (1..6).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.HudVisible">
+              <b>HudVisible</b>
+            </td>
+            <td>Stock driver HUD visibility (0 = hidden, 1 = shown).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.InputMode">
+              <b>InputMode</b>
+            </td>
+            <td>Input mode (<a href="../Sansar.Simulation/VehicleInputMode.html">Sansar.Simulation.VehicleInputMode</a>).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.ReverseTreadScroll">
+              <b>ReverseTreadScroll</b>
+            </td>
+            <td>Reverse tank tread UV scroll direction (0/1).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.RidesOnWater">
+              <b>RidesOnWater</b>
+            </td>
+            <td>Whether a hovercraft rides over water (0/1).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.RollerPattern">
+              <b>RollerPattern</b>
+            </td>
+            <td>Mecanum roller pattern (<a href="../Sansar.Simulation/VehicleRollerPattern.html">Sansar.Simulation.VehicleRollerPattern</a>).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.SpeedUnit">
+              <b>SpeedUnit</b>
+            </td>
+            <td>HUD speed unit (0 = km/h, 1 = mph).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.StandWhenParked">
+              <b>StandWhenParked</b>
+            </td>
+            <td>Whether a parked bike stands upright (0/1).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.TransmissionMode">
+              <b>TransmissionMode</b>
+            </td>
+            <td>Transmission mode (<a href="../Sansar.Simulation/VehicleTransmissionMode.html">Sansar.Simulation.VehicleTransmissionMode</a>).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleSetting.WheelType">
+              <b>WheelType</b>
+            </td>
+            <td>Wheel type (<a href="../Sansar.Simulation/VehicleWheelType.html">Sansar.Simulation.VehicleWheelType</a>).</td>
+          </tr>
+        </table>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.VehicleSetting:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.VehicleSetting:Members">
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

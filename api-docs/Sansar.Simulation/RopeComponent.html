@@ -1,0 +1,1313 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.RopeComponent</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.RopeComponent">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.RopeComponent:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.RopeComponent:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.RopeComponent:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.RopeComponent">RopeComponent  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.RopeComponent:Summary">The RopeComponent controls an authored or runtime-created rope, chain, cable, or invisible tether.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.RopeComponent:Signature">[Sansar.Script.Interface]<br />public class  <b>RopeComponent</b> : <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.RopeComponent:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.RopeComponent:Docs:Remarks">
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.RopeComponent:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.
+							</p>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>static readonly </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.RopeComponent.ComponentType">ComponentType</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/ComponentType.html">ComponentType</a>
+                  </i>. The <a href="../Sansar.Simulation/RopeComponent.html#F:Sansar.Simulation.RopeComponent.ComponentType">RopeComponent.ComponentType</a> of this component.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.RopeComponent.ComponentId">ComponentId</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a>
+                  </i>. Retrieves the unique component id for this RopeComponent.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.RopeComponent.IsBroken">IsBroken</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this RopeComponent has broken.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.RopeComponent.IsEnabled">IsEnabled</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this RopeComponent hold is currently enabled.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.RopeComponent.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this <a href="../Sansar.Simulation/RopeComponent.html">Sansar.Simulation.RopeComponent</a> handle still refers to a live rope in the current world lifetime.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="../Sansar.Script/InstanceInterface.html#P:Sansar.Script.InstanceInterface.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. 
+            Whether or not this interface is valid.
+             (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.RopeComponent.Length">Length</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. The current length of this RopeComponent in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.RopeComponent.Name">Name</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
+                  </i>. This RopeComponent name, as specified in the editor or creation settings.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector)">Attach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>)<blockquote>Attaches or retargets one end of this RopeComponent to a fixed world-space position.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector)">Attach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>, <a href="../Sansar.Simulation/RigidBodyComponent.html">RigidBodyComponent</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>)<blockquote>Attaches or retargets one end of this RopeComponent to a rigid body at a body-local position.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">Attach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Attaches or retargets one end of this RopeComponent to a fixed world-space position.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector)">Attach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>, <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>)<blockquote>Attaches or retargets one end of this RopeComponent to a named bone of a present avatar.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">Attach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>, <a href="../Sansar.Simulation/RigidBodyComponent.html">RigidBodyComponent</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Attaches or retargets one end of this RopeComponent to a rigid body at a body-local position.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">Attach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>, <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Attaches or retargets one end of this RopeComponent to a named bone of a present avatar.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Break()">Break</a>
+                  </b>()<blockquote>Permanently breaks this RopeComponent, detaching its End and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Broken">RopeEventType.Broken</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent})">Break</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Permanently breaks this RopeComponent, detaching its End and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Broken">RopeEventType.Broken</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Destroy()">Destroy</a>
+                  </b>()<blockquote>Destroys this RopeComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Destroyed">RopeEventType.Destroyed</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent})">Destroy</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Destroys this RopeComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Destroyed">RopeEventType.Destroyed</a>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd)">Detach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>)<blockquote>Detaches one end of this RopeComponent, making it Loose.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd,System.Action{Sansar.Script.OperationCompleteEvent})">Detach</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Detaches one end of this RopeComponent, making it Loose.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Finalize()">Finalize</a>
+                  </b>()<blockquote>Releases native wrapper resources when this handle is garbage collected.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.GetEnd(Sansar.Simulation.RopeEnd)">GetEnd</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a>)<nobr> : <a href="../Sansar.Simulation/RopeEndInfo.html">RopeEndInfo</a></nobr><blockquote>Gets a snapshot of the specified end of this RopeComponent.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.GetSpan()">GetSpan</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a></nobr><blockquote>Gets the straight-line distance in metres between Start and End.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.GetTension()">GetTension</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a></nobr><blockquote>Gets the retained post-step tension on this RopeComponent in Newtons.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean)">SetEnabled</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Enables or disables the physics hold on this RopeComponent. Broken ropes cannot be re-enabled.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetEnabled</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Enables or disables the physics hold on this RopeComponent. Broken ropes cannot be re-enabled.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.SetLength(System.Single)">SetLength</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Sets the length of this RopeComponent immediately, in metres.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetLength</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Sets the length of this RopeComponent immediately, in metres.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single)">SetLength</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Reels this RopeComponent toward a target length at a constant speed.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetLength</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Reels this RopeComponent toward a target length at a constant speed.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean)">Subscribe</a>
+                  </b>(<a href="../Sansar.Simulation/RopeEventType.html">RopeEventType</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;RopeData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to Rope Events.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.RopeComponent.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote> A string representation of this object. </blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.RopeComponent:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector)">Attach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector):member">
+          <div class="msummary">Attaches or retargets one end of this RopeComponent to a fixed world-space position.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Attach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end, <a href="../Sansar/Vector.html">Sansar.Vector</a> worldPosition)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to attach.</dd>
+              <dt>
+                <i>worldPosition</i>
+              </dt>
+              <dd>Attachment point in world space, in metres.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector):Remarks">Queues the topology update to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector)">Attach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector):member">
+          <div class="msummary">Attaches or retargets one end of this RopeComponent to a rigid body at a body-local position.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Attach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end, <a href="../Sansar.Simulation/RigidBodyComponent.html">RigidBodyComponent</a> body, <a href="../Sansar/Vector.html">Sansar.Vector</a> localPosition)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to attach.</dd>
+              <dt>
+                <i>body</i>
+              </dt>
+              <dd>The target <a href="../Sansar.Simulation/RigidBodyComponent.html">Sansar.Simulation.RigidBodyComponent</a>.</dd>
+              <dt>
+                <i>localPosition</i>
+              </dt>
+              <dd>Attachment point in the target body's local space, in metres.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector):Remarks">Queues the topology update to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">Attach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Attaches or retargets one end of this RopeComponent to a fixed world-space position.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Attach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end, <a href="../Sansar/Vector.html">Sansar.Vector</a> worldPosition, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to attach.</dd>
+              <dt>
+                <i>worldPosition</i>
+              </dt>
+              <dd>Attachment point in world space, in metres.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the topology update to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector)">Attach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector):member">
+          <div class="msummary">Attaches or retargets one end of this RopeComponent to a named bone of a present avatar.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Attach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end, <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a> agent, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> bone, <a href="../Sansar/Vector.html">Sansar.Vector</a> localPosition)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to attach.</dd>
+              <dt>
+                <i>agent</i>
+              </dt>
+              <dd>The target avatar's <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>.</dd>
+              <dt>
+                <i>bone</i>
+              </dt>
+              <dd>The target <a href="../Sansar.Simulation/AvatarBone.html">Sansar.Simulation.AvatarBone</a>.</dd>
+              <dt>
+                <i>localPosition</i>
+              </dt>
+              <dd>Bone-local offset in metres.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector):Remarks">Queues the topology update to the world thread. Until Stage H avatar endpoints land, completes with failure and leaves the rope unchanged.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">Attach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Attaches or retargets one end of this RopeComponent to a rigid body at a body-local position.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Attach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end, <a href="../Sansar.Simulation/RigidBodyComponent.html">RigidBodyComponent</a> body, <a href="../Sansar/Vector.html">Sansar.Vector</a> localPosition, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to attach.</dd>
+              <dt>
+                <i>body</i>
+              </dt>
+              <dd>The target <a href="../Sansar.Simulation/RigidBodyComponent.html">Sansar.Simulation.RigidBodyComponent</a>.</dd>
+              <dt>
+                <i>localPosition</i>
+              </dt>
+              <dd>Attachment point in the target body's local space, in metres.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the topology update to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Simulation.RigidBodyComponent,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">Attach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Attaches or retargets one end of this RopeComponent to a named bone of a present avatar.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Attach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end, <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a> agent, <a href="../Sansar.Simulation/AvatarBone.html">AvatarBone</a> bone, <a href="../Sansar/Vector.html">Sansar.Vector</a> localPosition, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to attach.</dd>
+              <dt>
+                <i>agent</i>
+              </dt>
+              <dd>The target avatar's <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>.</dd>
+              <dt>
+                <i>bone</i>
+              </dt>
+              <dd>The target <a href="../Sansar.Simulation/AvatarBone.html">Sansar.Simulation.AvatarBone</a>.</dd>
+              <dt>
+                <i>localPosition</i>
+              </dt>
+              <dd>Bone-local offset in metres.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the topology update to the world thread. Until Stage H avatar endpoints land, completes with failure and leaves the rope unchanged.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Attach(Sansar.Simulation.RopeEnd,Sansar.Script.SessionId,Sansar.Simulation.AvatarBone,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Break()">Break Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Break():member">
+          <div class="msummary">Permanently breaks this RopeComponent, detaching its End and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Broken">RopeEventType.Broken</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Break</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Break():Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Break():Remarks">Queues the break to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Break():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent})">Break Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Permanently breaks this RopeComponent, detaching its End and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Broken">RopeEventType.Broken</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Break</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the break to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Break(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.RopeComponent.ComponentId">ComponentId Property</h3>
+        <blockquote id="P:Sansar.Simulation.RopeComponent.ComponentId:member">
+          <div class="msummary">Retrieves the unique component id for this RopeComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Script/ComponentId.html">Sansar.Script.ComponentId</a> <b>ComponentId</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.RopeComponent.ComponentId:Value">The unique component id for this rope.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.ComponentId:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.ComponentId:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.RopeComponent.ComponentType">ComponentType Field</h3>
+        <blockquote id="F:Sansar.Simulation.RopeComponent.ComponentType:member">
+          <div class="msummary">The <a href="../Sansar.Simulation/RopeComponent.html#F:Sansar.Simulation.RopeComponent.ComponentType">RopeComponent.ComponentType</a> of this component.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">public static readonly <a href="../Sansar.Simulation/ComponentType.html">ComponentType</a> <b>ComponentType</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.RopeComponent.ComponentType:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.RopeComponent.ComponentType:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Destroy()">Destroy Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Destroy():member">
+          <div class="msummary">Destroys this RopeComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Destroyed">RopeEventType.Destroyed</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Destroy</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Destroy():Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Destroy():Remarks">After destruction, <a href="../Sansar.Simulation/RopeComponent.html#P:Sansar.Simulation.RopeComponent.IsValid">RopeComponent.IsValid</a> becomes false and subsequent mutator calls fail cleanly.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Destroy():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent})">Destroy Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Destroys this RopeComponent, tombstoning it for all clients and raising <a href="../Sansar.Simulation/RopeEventType.html#F:Sansar.Simulation.RopeEventType.Destroyed">RopeEventType.Destroyed</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Destroy</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">After destruction, <a href="../Sansar.Simulation/RopeComponent.html#P:Sansar.Simulation.RopeComponent.IsValid">RopeComponent.IsValid</a> becomes false and subsequent mutator calls fail cleanly.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Destroy(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd)">Detach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd):member">
+          <div class="msummary">Detaches one end of this RopeComponent, making it Loose.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Detach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to detach.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd):Remarks">Queues the topology update to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd,System.Action{Sansar.Script.OperationCompleteEvent})">Detach Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Detaches one end of this RopeComponent, making it Loose.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Detach</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end to detach.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the topology update to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Detach(Sansar.Simulation.RopeEnd,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Finalize()">Finalize Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Finalize():member">
+          <div class="msummary">Releases native wrapper resources when this handle is garbage collected.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">
+            <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Finalize</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Finalize():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Finalize():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.GetEnd(Sansar.Simulation.RopeEnd)">GetEnd Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.GetEnd(Sansar.Simulation.RopeEnd):member">
+          <div class="msummary">Gets a snapshot of the specified end of this RopeComponent.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/RopeEndInfo.html">RopeEndInfo</a> <b>GetEnd</b> (<a href="../Sansar.Simulation/RopeEnd.html">RopeEnd</a> end)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.GetEnd(Sansar.Simulation.RopeEnd):Parameters">
+            <dl>
+              <dt>
+                <i>end</i>
+              </dt>
+              <dd>Which end (<a href="../Sansar.Simulation/RopeEnd.html#F:Sansar.Simulation.RopeEnd.Start">RopeEnd.Start</a> or <a href="../Sansar.Simulation/RopeEnd.html#F:Sansar.Simulation.RopeEnd.End">RopeEnd.End</a>).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.GetEnd(Sansar.Simulation.RopeEnd):Returns">A <a href="../Sansar.Simulation/RopeEndInfo.html">Sansar.Simulation.RopeEndInfo</a> snapshot for that end.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.GetEnd(Sansar.Simulation.RopeEnd):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.GetEnd(Sansar.Simulation.RopeEnd):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.GetSpan()">GetSpan Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.GetSpan():member">
+          <div class="msummary">Gets the straight-line distance in metres between Start and End.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>GetSpan</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.GetSpan():Returns">Distance in metres, or 0 if either end has no world position or the handle is invalid.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.GetSpan():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.GetSpan():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.GetTension()">GetTension Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.GetTension():member">
+          <div class="msummary">Gets the retained post-step tension on this RopeComponent in Newtons.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>GetTension</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.GetTension():Returns">Tension in Newtons; 0 when slack, disabled, broken, decoration-only, or invalid.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.GetTension():Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.GetTension():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.RopeComponent.IsBroken">IsBroken Property</h3>
+        <blockquote id="P:Sansar.Simulation.RopeComponent.IsBroken:member">
+          <div class="msummary">Whether this RopeComponent has broken.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsBroken</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.RopeComponent.IsBroken:Value">True if valid and broken.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.IsBroken:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.IsBroken:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.RopeComponent.IsEnabled">IsEnabled Property</h3>
+        <blockquote id="P:Sansar.Simulation.RopeComponent.IsEnabled:member">
+          <div class="msummary">Whether this RopeComponent hold is currently enabled.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsEnabled</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.RopeComponent.IsEnabled:Value">True if valid, enabled, and not broken.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.IsEnabled:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.IsEnabled:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.RopeComponent.IsValid">IsValid Property</h3>
+        <blockquote id="P:Sansar.Simulation.RopeComponent.IsValid:member">
+          <div class="msummary">Whether this <a href="../Sansar.Simulation/RopeComponent.html">Sansar.Simulation.RopeComponent</a> handle still refers to a live rope in the current world lifetime.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsValid</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.RopeComponent.IsValid:Value">True if the rope exists and has not been destroyed or invalidated by a scene reset.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.IsValid:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.IsValid:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.RopeComponent.Length">Length Property</h3>
+        <blockquote id="P:Sansar.Simulation.RopeComponent.Length:member">
+          <div class="msummary">The current length of this RopeComponent in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Length</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.RopeComponent.Length:Value">Current length in metres, or 0 if invalid.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.Length:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.Length:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.RopeComponent.Name">Name Property</h3>
+        <blockquote id="P:Sansar.Simulation.RopeComponent.Name:member">
+          <div class="msummary">This RopeComponent name, as specified in the editor or creation settings.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>Name</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.RopeComponent.Name:Value">
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.Name:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.RopeComponent.Name:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean)">SetEnabled Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean):member">
+          <div class="msummary">Enables or disables the physics hold on this RopeComponent. Broken ropes cannot be re-enabled.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetEnabled</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> enabled)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>enabled</i>
+              </dt>
+              <dd>True to enable, false to disable.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean):Remarks">Queues the change to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">SetEnabled Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Enables or disables the physics hold on this RopeComponent. Broken ropes cannot be re-enabled.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetEnabled</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> enabled, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>enabled</i>
+              </dt>
+              <dd>True to enable, false to disable.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the change to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetEnabled(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single)">SetLength Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single):member">
+          <div class="msummary">Sets the length of this RopeComponent immediately, in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetLength</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> metres)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>metres</i>
+              </dt>
+              <dd>New length in metres (0.1 to 50).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single):Remarks">Queues the change to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetLength Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Sets the length of this RopeComponent immediately, in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetLength</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> metres, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>metres</i>
+              </dt>
+              <dd>New length in metres (0.1 to 50).</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the change to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single)">SetLength Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single):member">
+          <div class="msummary">Reels this RopeComponent toward a target length at a constant speed.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetLength</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> metres, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> speed)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>metres</i>
+              </dt>
+              <dd>Target length in metres (0.1 to 50).</dd>
+              <dt>
+                <i>speed</i>
+              </dt>
+              <dd>Reel speed in metres per second (0 for immediate).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single):Remarks">Queues the reel command to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single,System.Action{Sansar.Script.OperationCompleteEvent})">SetLength Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Reels this RopeComponent toward a target length at a constant speed.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetLength</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> metres, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> speed, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>metres</i>
+              </dt>
+              <dd>Target length in metres (0.1 to 50).</dd>
+              <dt>
+                <i>speed</i>
+              </dt>
+              <dd>Reel speed in metres per second (0 for immediate).</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Queues the reel command to the world thread and replicates it to all clients.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.SetLength(System.Single,System.Single,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean)">Subscribe Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean):member">
+          <div class="msummary">Subscribes to Rope Events.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>Subscribe</b> (<a href="../Sansar.Simulation/RopeEventType.html">RopeEventType</a> EventType, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;RopeData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/RopeData.html">RopeData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>EventType</i>
+              </dt>
+              <dd> The type of rope event which occurred.</dd>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback which is executed when the event completes.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional, set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.Subscribe(Sansar.Simulation.RopeEventType,System.Action{Sansar.Simulation.RopeData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.RopeComponent.ToString()">ToString Method</h3>
+        <blockquote id="M:Sansar.Simulation.RopeComponent.ToString():member">
+          <div class="msummary"> A string representation of this object. </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public override <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>ToString</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.RopeComponent.ToString():Returns">A string representation of this object.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.ToString():Remarks">The format of this string may change between releases.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.RopeComponent.ToString():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

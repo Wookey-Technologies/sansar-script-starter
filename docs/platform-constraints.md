@@ -141,6 +141,68 @@ tell you the current replacement. Known changes you may hit in older community c
 - `StreamChannel.AudioChannel1` — renamed to `StreamChannel.AudioChannel`.
 - `Vector.Up` (and friends) — obsolete in favor of `ObjectUp` etc.
 
+New since **47.10.0** (added in 47.11.0, 47.12.0 and 48.0.0):
+
+- Script HUDs: `ScenePrivate.Hud` (broadcast to all current players and late
+  joiners) and `Client.UI.Hud` (one player only) give a `HudService`. Build retained
+  `HudLayer`s from `HudPanel`, `HudStack`, `HudGrid`, `HudScroll`, `HudText`,
+  `HudImage`, `HudButton`, `HudSlider` and `HudProgress`, styled with `HudTheme`.
+  Player input arrives as requests through `SubscribeToHudClick`,
+  `SubscribeToHudDrag`, `SubscribeToHudValueChanged`,
+  `SubscribeToHudSelectionChanged` and `SubscribeToHudDismissed`; validate your
+  game rules before acting on one.
+- Physics joints: `JointComponent` (`ComponentType.JointComponent`) controls an
+  authored or runtime joint. `RigidBodyComponent.CreateJoint` creates one at runtime
+  to another rigid body, the world, or an avatar bone, using `JointType`,
+  `JointFrame` and `JointSettings`. `JointComponent.SubscribeToJoint` reports
+  `JointEventType` events with `JointData`.
+- Ropes: `RopeComponent` (`ComponentType.RopeComponent`) controls an authored or
+  runtime rope, chain, cable or invisible tether. Create one with
+  `ScenePrivate.CreateRope` (`RopeSettings` and two `RopeAttachment` ends) and find
+  one by name with `ScenePrivate.FindRope`.
+- Vehicles: `VehicleComponent` (`ComponentType.VehicleComponent`) controls and
+  inspects a native vehicle (`VehicleInput`, `VehicleSetting`, `VehicleTunable`,
+  `VehicleContactState`). `VehicleComponent.Subscribe` reports `VehicleEventType`
+  events with `VehicleEventData`.
+- Water and weather for the scene instance, as sparse patches with a transition
+  time: `SetWater`, `GetWaterAt`, `SetWaterLookZone` and `SetWaterDryVolumes`;
+  `SetAtmosphere` (also per agent on `AgentPrivate`); `SetClouds`;
+  `SetPrecipitation` and `SetPrecipitationExclusions`; `SetLightning` and
+  `AddLightningEvents`; `SetSurfaceWetness` and `SetSurfaceWetnessRegions`; and
+  `SetWeatherSound`. The property setters (`SetWater`, `SetWaterLookZone`,
+  `SetAtmosphere`, `SetClouds`, `SetPrecipitation`, `SetLightning`,
+  `SetSurfaceWetness`, `SetWeatherSound`) have a matching `Clear...` method, and
+  most have a `Get...Override`. The list setters have no `Clear...` method:
+  pass an empty array to `SetPrecipitationExclusions`, `SetSurfaceWetnessRegions`
+  or `SetWaterDryVolumes` to remove every box. `AddLightningEvents` queues
+  one-shot strikes, so there is nothing to clear.
+- Combat: `ScenePrivate.Combat` (scene scripts only) manages `CombatArena`s with
+  attributes, effects, statuses, hit volumes, queries and native projectiles.
+- Runtime attachments: `ObjectPrivate.AttachTo`, `Detach`, `GetAttachment` and
+  `GetAttachedObjects` with `AttachOptions`; `AgentPrivate.GetBoneTransform`,
+  `HasBone` and `GetAttachedObjects` with `AvatarBone`.
+- Shared media: `ScenePrivate.PlayMedia`, `StopMedia`, `GetMediaState` and
+  `SubscribeToMediaChanged` with `MediaOptions`, and personal playback with
+  `AgentPrivate.PlayMedia` and `StopMedia`. Both also add
+  `OverrideIndexedMediaSource` and `PerformIndexedMediaAction`.
+- Script cameras and input mode: a `Client.SetActiveCamera` overload taking
+  `ScriptCameraOptions` (follow settings and world bounds), `SetCameraAutoCenter`,
+  `SupportsScriptCameraFollow` and `SupportsScriptCameraPlayMode`.
+  `Client.InputMode` and `SubscribeToInputModeChanged` report the headset
+  presentation mode (`ClientInputMode`).
+- Mesh rendering: `MeshComponent.SetRenderScale` / `GetRenderScale` and
+  `SetRenderStretchToHit` / `ClearRenderStretchToHit`
+  (`RenderStretchToHitOptions`); scripted UV transform and scrolling on
+  `MaterialProperties` (`UvMode`, `UvScale`, `UvOffset`, `ScrollSpeed`).
+- Smaller additions: `Interaction.SetDistanceRange` and `ResetDistanceRange`
+  (`MinDistance`, `MaxDistance`); new `UIMenu.Show` and `ShowStyled` overloads; a
+  `ScenePrivate.SetMegaphone` overload with `MegaphoneFeedback`; and
+  `FoldComponent` (`ComponentType.FoldComponent`).
+- `assemblies/Sansar.Simulation.xml` and `api-docs/` also list seven example
+  classes, such as `JointComponentExample` and `VehicleComponentExample`, because
+  the client compiles its documentation examples. They are not script API, and the
+  shipped assembly leaves them out. Their sources are in `examples/official/`.
+
 New in **47.10.0**:
 
 - Time-of-day control on `ScenePrivate`: `GetTimeOfDay` / `SetTimeOfDay` (hours,

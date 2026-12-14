@@ -223,6 +223,9 @@
             The Movable From Script flag must be set to true in the editor to use the Mover.
             Additionally, player characters and rigid bodies with Static or Dynamic motion types cannot be moved using the Mover.
             Unlike the RigidBodyComponent movement functions, the Mover can be applied to objects that do not contain Volumes.
+            Commands applied while the object is held are dropped without throwing an exception; completion handlers receive Success=false.
+            Grabbing the object clears its move queue and completes pending commands with Success=false. Motion can be restarted after release.
+            Commands deferred across a grab are also dropped, even if the object is released before they are applied.
             </div>
       <h2 class="Section">Requirements</h2>
       <div class="SectionBox" id="T:Sansar.Simulation.Mover:Docs:Version Information">
@@ -273,7 +276,7 @@
                 <td>
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
-                  </i>. The number of move commands waiting to be excuted and currently executing for this Mover.</td>
+                  </i>. The number of move commands waiting to be executed and currently executing for this Mover.</td>
               </tr>
             </table>
           </div>
@@ -1614,14 +1617,14 @@
         </blockquote>
         <h3 id="P:Sansar.Simulation.Mover.MoveCount">MoveCount Property</h3>
         <blockquote id="P:Sansar.Simulation.Mover.MoveCount:member">
-          <div class="msummary">The number of move commands waiting to be excuted and currently executing for this Mover.</div>
+          <div class="msummary">The number of move commands waiting to be executed and currently executing for this Mover.</div>
           <h2>Syntax</h2>
           <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>MoveCount</b>  { get; }</div>
           <h4 class="Subsection">Value</h4>
           <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Mover.MoveCount:Value">The number of enqueued move commands. Includes the current active move and any pause commands.</blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="P:Sansar.Simulation.Mover.MoveCount:Remarks">
-          </div>
+          <div class="SectionBox" id="P:Sansar.Simulation.Mover.MoveCount:Remarks">The zero-duration stop issued by StopAndClear is counted until it is integrated.
+            Grabbing the object clears the queue; commands applied while held are dropped.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.Mover.MoveCount:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -1636,6 +1639,9 @@
           <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Mover.StopAndClear():Returns">The return value is an internal event id.</blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Mover.StopAndClear():Remarks">This method is not enqueued like other operations on the Mover.
+            It defers a zero-duration stop to the world queue; MoveCount includes that stop until it is integrated.
+            Commands applied while the object is held are dropped with Success=false, and grabbing the object clears its move queue.
+            A stop deferred across a grab fails even if the object has been released before the stop is applied.
             To block until the operation has executed, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Mover.StopAndClear():Version Information">
@@ -1660,6 +1666,9 @@
           <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Mover.StopAndClear(System.Action{Sansar.Script.OperationCompleteEvent}):Returns">The return value is an internal event id.</blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Mover.StopAndClear(System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">This method is not enqueued like other operations on the Mover.
+            It defers a zero-duration stop to the world queue; MoveCount includes that stop until it is integrated.
+            Commands applied while the object is held are dropped with Success=false, and grabbing the object clears its move queue.
+            A stop deferred across a grab fails even if the object has been released before the stop is applied.
             To block until the operation has executed, pass this method to <a href="../Sansar.Script/ScriptBase.html#M:Sansar.Script.ScriptBase.WaitFor">Sansar.Script.ScriptBase.WaitFor</a> while in a coroutine.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Mover.StopAndClear(System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">

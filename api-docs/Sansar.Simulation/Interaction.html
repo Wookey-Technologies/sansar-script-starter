@@ -249,6 +249,36 @@
             Whether or not this interface is valid.
              (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
               </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Interaction.MaxDistance">MaxDistance</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Maximum distance in metres from the avatar to the hit point, inclusive. Defaults to 3.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Interaction.MinDistance">MinDistance</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Minimum distance in metres from the avatar to the hit point, inclusive. Defaults to zero.</td>
+              </tr>
             </table>
           </div>
         </div>
@@ -275,6 +305,26 @@
                   <b>
                     <a href="#M:Sansar.Simulation.Interaction.GetPrompt()">GetPrompt</a>
                   </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote>Get the current Interaction prompt.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Interaction.ResetDistanceRange()">ResetDistanceRange</a>
+                  </b>()<blockquote>Restore a minimum of zero and the default 3 metre reach, including larger objects that overlap normal reach.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Interaction.SetDistanceRange(System.Single,System.Single)">SetDistanceRange</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Set both inclusive distance limits together for all users, measured from the avatar to the hit point.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -426,6 +476,15 @@
                     <a href="#M:Sansar.Simulation.Interaction.Subscribe(System.Action{Sansar.Simulation.InteractionData},System.Boolean)">Subscribe</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;InteractionData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to Interaction Events.</blockquote></td>
               </tr>
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Interaction.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote> A string representation of this object. </blockquote></td>
+              </tr>
             </table>
           </div>
         </div>
@@ -459,6 +518,122 @@
           <div class="SectionBox" id="M:Sansar.Simulation.Interaction.GetPrompt():Remarks">The prompt text shows when hovering over the object the script is on.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Interaction.GetPrompt():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Interaction.MaxDistance">MaxDistance Property</h3>
+        <blockquote id="P:Sansar.Simulation.Interaction.MaxDistance:member">
+          <div class="msummary">Maximum distance in metres from the avatar to the hit point, inclusive. Defaults to 3.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>MaxDistance</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Interaction.MaxDistance:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Interaction.MaxDistance:Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>The value is negative, non-finite or less than MinDistance.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Interaction.MaxDistance:Remarks">Use SetDistanceRange to change both limits together. The getter initially returns 3, but assigning MaxDistance = 3f makes 3 metres a strict limit, even on large objects that overlap normal reach. Call ResetDistanceRange() to restore the default.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Interaction.MaxDistance:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Interaction.MinDistance">MinDistance Property</h3>
+        <blockquote id="P:Sansar.Simulation.Interaction.MinDistance:member">
+          <div class="msummary">Minimum distance in metres from the avatar to the hit point, inclusive. Defaults to zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>MinDistance</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Interaction.MinDistance:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Interaction.MinDistance:Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>The value is negative, non-finite or greater than MaxDistance.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Interaction.MinDistance:Remarks">Use SetDistanceRange to change both limits together. Setting only MinDistance preserves the current upper reach rule.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Interaction.MinDistance:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Interaction.ResetDistanceRange()">ResetDistanceRange Method</h3>
+        <blockquote id="M:Sansar.Simulation.Interaction.ResetDistanceRange():member">
+          <div class="msummary">Restore a minimum of zero and the default 3 metre reach, including larger objects that overlap normal reach.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ResetDistanceRange</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Interaction.ResetDistanceRange():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Interaction.ResetDistanceRange():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Interaction.SetDistanceRange(System.Single,System.Single)">SetDistanceRange Method</h3>
+        <blockquote id="M:Sansar.Simulation.Interaction.SetDistanceRange(System.Single,System.Single):member">
+          <div class="msummary">Set both inclusive distance limits together for all users, measured from the avatar to the hit point.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetDistanceRange</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> min, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> max)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Interaction.SetDistanceRange(System.Single,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>min</i>
+              </dt>
+              <dd>Minimum distance in metres.</dd>
+              <dt>
+                <i>max</i>
+              </dt>
+              <dd>Strict maximum distance in metres.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Interaction.SetDistanceRange(System.Single,System.Single):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>Either limit is negative or non-finite, or min exceeds max. Neither limit changes.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Interaction.SetDistanceRange(System.Single,System.Single):Remarks">For example, SetDistanceRange(4f, 8f) enables hits from 4 through 8 metres. Outside the range, no prompt appears and clicks have no effect. Call ResetDistanceRange() to restore normal reach.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Interaction.SetDistanceRange(System.Single,System.Single):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -858,6 +1033,20 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Interaction.Subscribe(System.Action{Sansar.Simulation.InteractionData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Interaction.ToString()">ToString Method</h3>
+        <blockquote id="M:Sansar.Simulation.Interaction.ToString():member">
+          <div class="msummary"> A string representation of this object. </div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public override <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>ToString</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Interaction.ToString():Returns">A string representation of this object.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Interaction.ToString():Remarks">The format of this string may change between releases.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Interaction.ToString():Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

@@ -947,7 +947,7 @@
             Used by <see cref="T:Sansar.Script.Log"/> to filter messages.
             </summary>
             <remarks></remarks>
-            <sourceLocation>Common/Libraries\LLScript/InstanceInterface.h(52)</sourceLocation>
+            <sourceLocation>Common/Libraries\LLScript/InstanceInterface.h(53)</sourceLocation>
         </member>
         <member name="F:Sansar.Script.LogLevel.Debug">
             <summary>Debugging messages.</summary>
@@ -1366,13 +1366,13 @@
             <summary>
             Set the Maximum number of array values allowed.
             </summary>
-            <remarks>Defaults to 20, which is the system maximum.</remarks>
+            <remarks>Defaults to 64, which is the system maximum.</remarks>
         </member>
         <member name="M:Sansar.Script.MaxEntriesAttribute.#ctor(System.Int32)">
             <summary>
             Set the Maximum number of IList or IDictionary allowed.
             </summary>
-            <remarks>Defaults to 20, which is the system maximum.</remarks>
+            <remarks>Defaults to 64, which is the system maximum.</remarks>
             <param name="maxCount"></param>
             <example><code lang="C#">
             [MaxValues(1)]

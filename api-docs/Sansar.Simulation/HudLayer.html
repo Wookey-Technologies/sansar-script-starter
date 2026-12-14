@@ -1,0 +1,1144 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.HudLayer</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.HudLayer">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.HudLayer:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.HudLayer:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.HudLayer:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.HudLayer">HudLayer  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.HudLayer:Summary">Retained HUD layer, owned by the creating script.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.HudLayer:Signature">[Sansar.Script.Interface]<br />public class  <b>HudLayer</b> : <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>,	<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.IDisposable">IDisposable</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.HudLayer:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.HudLayer:Docs:Remarks">Private services address one player; broadcast services retain state for all current players and late joiners. Handles belong to their creating script and end on script stop or world teardown. Limits: 16 layers per owner/scope, 64 broadcast or 128 private counted elements per owner (private per player). Panel/Stack/Grid are free. A recipient allows 256 layers, 1024 counted elements and 2048 total records across scripts. Setters coalesce every 100 ms at most.</div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.HudLayer:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.
+							</p>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="../Sansar.Script/InstanceInterface.html#P:Sansar.Script.InstanceInterface.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. 
+            Whether or not this interface is valid.
+             (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.ClearTheme()">ClearTheme</a>
+                  </b>()<blockquote>Clears the layer override to inherit the script owner default.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateButton()">CreateButton</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/HudButton.html">HudButton</a></nobr><blockquote>Creates a hidden, empty, enabled, unselected Primary button.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudButtonVariant)">CreateButton</a>
+                  </b>(<a href="../Sansar.Simulation/HudButtonVariant.html">HudButtonVariant</a>)<nobr> : <a href="../Sansar.Simulation/HudButton.html">HudButton</a></nobr><blockquote>Creates a hidden native Default button or a fixed 76 by 76 Secondary Slot in PlatformSafe.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout)">CreateButton</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudButton.html">HudButton</a></nobr><blockquote>Creates a hidden button in this layer's scope with an explicit layout and AutoSize=false.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout,Sansar.Simulation.HudButtonVariant)">CreateButton</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>, <a href="../Sansar.Simulation/HudButtonVariant.html">HudButtonVariant</a>)<nobr> : <a href="../Sansar.Simulation/HudButton.html">HudButton</a></nobr><blockquote>Creates a hidden button in this layer's scope with explicit layout and native variant. Slot ignores label auto-width.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateGrid()">CreateGrid</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/HudGrid.html">HudGrid</a></nobr><blockquote>Creates a hidden grid with its default positive fallback layout; opacity one, root parent and child order zero.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateGrid(Sansar.Simulation.HudLayout)">CreateGrid</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudGrid.html">HudGrid</a></nobr><blockquote>Creates a hidden grid with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateImage()">CreateImage</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/HudImage.html">HudImage</a></nobr><blockquote>Creates a hidden image with its default positive fallback layout; opacity one, root parent and child order zero.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateImage(Sansar.Simulation.HudLayout)">CreateImage</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudImage.html">HudImage</a></nobr><blockquote>Creates a hidden image with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreatePanel()">CreatePanel</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/HudPanel.html">HudPanel</a></nobr><blockquote>Creates a hidden panel with its default positive fallback layout; opacity one, root parent and child order zero.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreatePanel(Sansar.Simulation.HudLayout)">CreatePanel</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudPanel.html">HudPanel</a></nobr><blockquote>Creates a hidden panel with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateProgress(Sansar.Simulation.HudLayout)">CreateProgress</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudProgress.html">HudProgress</a></nobr><blockquote>Creates a hidden progress in this layer's private or broadcast scope.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateScroll()">CreateScroll</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/HudScroll.html">HudScroll</a></nobr><blockquote>Creates a hidden scroll with its default positive fallback layout; opacity one, root parent and child order zero.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateScroll(Sansar.Simulation.HudLayout)">CreateScroll</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudScroll.html">HudScroll</a></nobr><blockquote>Creates a hidden scroll with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateSlider()">CreateSlider</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/HudSlider.html">HudSlider</a></nobr><blockquote>Creates a hidden slider with its default positive fallback layout; opacity one, root parent and child order zero.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateSlider(Sansar.Simulation.HudLayout)">CreateSlider</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudSlider.html">HudSlider</a></nobr><blockquote>Creates a hidden slider with an explicit finite layout, dimensions in 44..8192 and finite offsets.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateStack()">CreateStack</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/HudStack.html">HudStack</a></nobr><blockquote>Creates a hidden stack with its default positive fallback layout; opacity one, root parent and child order zero.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateStack(Sansar.Simulation.HudLayout)">CreateStack</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudStack.html">HudStack</a></nobr><blockquote>Creates a hidden stack with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.CreateText(Sansar.Simulation.HudLayout)">CreateText</a>
+                  </b>(<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a>)<nobr> : <a href="../Sansar.Simulation/HudText.html">HudText</a></nobr><blockquote>Creates a hidden text in this layer's private or broadcast scope.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.Dispose()">Dispose</a>
+                  </b>()<blockquote>Removes this layer and every element from its private player or all broadcast recipients.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.SetTheme(Sansar.Simulation.HudTheme)">SetTheme</a>
+                  </b>(<a href="../Sansar.Simulation/HudTheme.html">HudTheme</a>)<blockquote>Publishes a complete theme snapshot. Null throws ArgumentNullException; invalid tokens throw ArgumentException.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.SubscribeToDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean)">SubscribeToDismissed</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;HudDismissedData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to authenticated owner-layer dismissal requests. Validate game rules before acting.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean)">SubscribeToHudDismissed</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;HudDismissedData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to HudDismissed Events.</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.HudLayer:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.HudLayer.ClearTheme()">ClearTheme Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.ClearTheme():member">
+          <div class="msummary">Clears the layer override to inherit the script owner default.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearTheme</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.ClearTheme():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.ClearTheme():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateButton()">CreateButton Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateButton():member">
+          <div class="msummary">Creates a hidden, empty, enabled, unselected Primary button.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudButton.html">HudButton</a> <b>CreateButton</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton():Returns">A private script-owned button, opacity one and z-order zero.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton():Remarks">Defaults to 160 by 44 logical units, BottomRight anchor/pivot, offsets -24/-24 in PlatformSafe. Width auto-sizes with minimum 88.
+            Minimum physical target is 44 pixels on desktop; VR uses the native ray surface.
+            Broadcast requests identify the authenticated acting player; input never changes the shared definition.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudButtonVariant)">CreateButton Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudButtonVariant):member">
+          <div class="msummary">Creates a hidden native Default button or a fixed 76 by 76 Secondary Slot in PlatformSafe.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudButton.html">HudButton</a> <b>CreateButton</b> (<a href="../Sansar.Simulation/HudButtonVariant.html">HudButtonVariant</a> variant)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudButtonVariant):Parameters">
+            <dl>
+              <dt>
+                <i>variant</i>
+              </dt>
+              <dd>Default or Slot.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudButtonVariant):Returns">A Button in this layer's scope.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudButtonVariant):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudButtonVariant):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout)">CreateButton Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden button in this layer's scope with an explicit layout and AutoSize=false.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudButton.html">HudButton</a> <b>CreateButton</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Finite rectangle, width and height at least 44 logical units, anchors/pivots 0..8 and safe area 0..2.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout):Returns">The script-owned button.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout):Remarks">Null layout throws ArgumentNullException; invalid properties throw ArgumentException.
+            Stale/foreign handles or exhausted quotas throw InvalidOperationException.
+            Setters coalesce at most every 100 ms. Remove, dispose, stop, departure and world teardown end the handle and its subscriptions.
+            Clicks are requests: validate game rules before changing state. Standalone Selected is script-controlled; Single Stack selection changes are requests.
+            <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
+ * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
+ */
+using System.Collections.Generic;
+using Sansar.Script;
+using Sansar.Simulation;
+
+/// &lt;summary&gt;Private Ready/Leave and a script-controlled Selected vote with a shared count.&lt;/summary&gt;
+/// &lt;remarks&gt;Press F7 for the desktop cursor; VR uses the native ray surface. Clicks request an action; the script validates player and round state.
+/// ScriptLibrary.Hud.ButtonRow/ButtonMenu provide equal fixed-size groups; ForEveryPlayer manages private layers for all players.&lt;/remarks&gt;
+public class HudButtonsExample : SceneObjectScript
+{
+    private sealed class Player { internal HudLayer Layer; internal HudButton Ready, Leave, Vote; internal HudStack Actions; internal bool IsReady, Voted; }
+    private readonly Dictionary&lt;SessionId, Player&gt; players = new Dictionary&lt;SessionId, Player&gt;();
+    private int votes;
+    public override void Init()
+    {
+        ScenePrivate.Hud.SetTheme(HudTheme.Fantasy); // Also applies to future private layers.
+        ScenePrivate.User.Subscribe(User.AddUser, data =&gt; Add(ScenePrivate.FindAgent(data.User)));
+        ScenePrivate.User.Subscribe(User.RemoveUser, data =&gt; Remove(data.User));
+        foreach (AgentPrivate agent in ScenePrivate.GetAgents()) Add(agent);
+    }
+    private void Add(AgentPrivate agent)
+    {
+        if (agent == null || !agent.IsValid || players.ContainsKey(agent.AgentInfo.SessionId)) return;
+        SessionId session = agent.AgentInfo.SessionId;
+        var player = new Player { Layer=agent.Client.UI.Hud.CreateLayer("round-buttons") };
+        players.Add(session, player);
+        try
+        {
+            player.Actions = player.Layer.CreateStack(); player.Actions.Visible = true;
+            player.Ready = Create(player.Layer, player.Actions, "Ready", 0, HudButtonStyle.Primary);
+            player.Ready.Icon = "play"; player.Ready.Shortcut = HudShortcut.Action1;
+            player.Ready.Tooltip = "Mark yourself ready for the next round";
+            player.Leave = Create(player.Layer, player.Actions, "Leave", 1, HudButtonStyle.Caution);
+            player.Vote = Create(player.Layer, player.Actions, "Vote (" + votes + ")", 2, HudButtonStyle.Secondary);
+            player.Leave.Icon = "leave"; player.Leave.Shortcut = HudShortcut.Action2;
+            player.Vote.Icon = "hand"; player.Vote.Badge = votes.ToString();
+            HudGrid tokens=player.Layer.CreateGrid(new HudLayout { Width=162,Height=76,Anchor=HudAnchor.TopRight,
+                Pivot=HudAnchor.TopRight,OffsetX=-24,OffsetY=24,SafeArea=HudSafeArea.PlatformSafe });
+            tokens.Columns=2; tokens.Visible=true;
+            HudButton token=player.Layer.CreateButton(HudButtonVariant.Slot); token.Parent=tokens; token.Text="Round token";
+            token.Tooltip="An editable ordinary Button in a Grid"; token.Icon="shop"; token.Accent=Sansar.Color.Cyan; token.RarityPips=2; token.Cooldown(4); token.Visible=true;
+            HudButton empty=player.Layer.CreateButton(HudButtonVariant.Slot); empty.Parent=tokens; empty.ChildOrder=1; empty.Enabled=false; empty.Visible=true;
+            token.SubscribeToClick(data =&gt; { if (data.SessionId==session &amp;&amp; players.ContainsKey(session)) token.Selected=true; });
+            player.Ready.SubscribeToClick(data =&gt;
+            {
+                if (data.SessionId != session || !players.ContainsKey(session) || player.IsReady) return;
+                player.IsReady = true; player.Ready.Selected = true; player.Ready.Text = "Ready!";
+            });
+            player.Leave.SubscribeToClick(data =&gt;
+            {
+                if (data.SessionId != session || !players.ContainsKey(session)) return;
+                player.IsReady = false; player.Ready.Selected = false; player.Ready.Text = "Ready";
+            });
+            player.Vote.SubscribeToClick(data =&gt;
+            {
+                if (data.SessionId != session || !players.ContainsKey(session) || !player.IsReady) return;
+                player.Voted = !player.Voted; votes += player.Voted ? 1 : -1;
+                player.Vote.Selected = player.Voted; UpdateVotes();
+            });
+        }
+        catch { players.Remove(session); player.Layer.Dispose(); throw; }
+    }
+    private static HudButton Create(HudLayer layer, HudStack stack, string text, int order, HudButtonStyle style)
+    {
+        HudButton button = layer.CreateButton(new HudLayout { Width=160, Height=44, SafeArea=HudSafeArea.PlatformSafe });
+        button.Parent=stack; button.ChildOrder=order; button.Text=text; button.Style=style; button.Visible=true; return button;
+    }
+    private void UpdateVotes() { foreach (Player player in players.Values) if (player.Vote != null) { player.Vote.Text="Vote (" + votes + ")"; player.Vote.Badge=votes.ToString(); } }
+    private void Remove(SessionId session)
+    {
+        Player player; if (!players.TryGetValue(session, out player)) return;
+        players.Remove(session); if (player.Voted) --votes; UpdateVotes();
+        // Native private-layer and subscription cleanup accompanies departure.
+    }
+}
+
+#if HUD_KITS_EXAMPLE
+/// &lt;summary&gt;Themed inventory kit example. Define HUD_KITS_EXAMPLE and compile together with ScriptLibrary/HudKits.cs.&lt;/summary&gt;
+/// &lt;remarks&gt;Each player has independent records, filter, page and selection. The kit only emits requests;
+/// this example validates the trusted player and current count before replacing its own authoritative snapshots.&lt;/remarks&gt;
+public class HudInventoryExample : SceneObjectScript
+{
+    private sealed class Backpack
+    {
+        internal ScriptLibrary.Hud.InventoryGrid View;
+        internal readonly List&lt;ScriptLibrary.Hud.InventoryItem&gt; Items=new List&lt;ScriptLibrary.Hud.InventoryItem&gt;();
+    }
+    private readonly Dictionary&lt;SessionId,Backpack&gt; backpacks=new Dictionary&lt;SessionId,Backpack&gt;();
+    private ScriptLibrary.Hud.ForEveryPlayer players;
+    public override void Init()
+    {
+        if (players!=null) return;
+        ScenePrivate.Hud.SetTheme(HudTheme.Cozy); // Existing and future kit children inherit automatically.
+        ScenePrivate.User.Subscribe(User.RemoveUser,data =&gt;
+        {
+            Backpack pack; if (backpacks.TryGetValue(data.User,out pack)) { backpacks.Remove(data.User); pack.View.Dispose(); }
+        });
+        players=new ScriptLibrary.Hud.ForEveryPlayer(ScenePrivate,"native-backpack",(agent,layer) =&gt;
+        {
+            SessionId session=agent.AgentInfo.SessionId;
+            var pack=new Backpack { View=new ScriptLibrary.Hud.InventoryGrid(layer) };
+            try
+            {
+                string[] icons={"target","build","box","brush","play","eye","shop","hand","photo","leave"};
+                Sansar.Color[] colours={Sansar.Color.Gray,new Sansar.Color(.5f,.78f,.32f),new Sansar.Color(.35f,.65f,1),new Sansar.Color(.72f,.5f,1),new Sansar.Color(1,.77f,.22f)};
+                string[] categories={"Gear","Supplies","Quest"};
+                for (int i=0;i&lt;31;++i)
+                {
+                    bool lantern=i==5;
+                    pack.Items.Add(new ScriptLibrary.Hud.InventoryItem("item-"+i,lantern ? "Wisp Lantern" : "Adventure item "+(i+1),
+                        lantern ? "eye" : icons[i%icons.Length],i%4==0 ? i+2 : 1,colours[i%5],
+                        lantern ? "Reveals hidden paths while held.\nLight radius     12 m\nWeight           1.5\nValue            80 coins" : "A collected item.\nValidate game rules before using or dropping.",i%5,categories[i%3]));
+                }
+                backpacks.Add(session,pack);
+                pack.View.UseRequested+=(item,data) =&gt; Change(agent,session,pack,item,data,false);
+                pack.View.DropRequested+=(item,data) =&gt; Change(agent,session,pack,item,data,true);
+                Refresh(pack); pack.View.Show();
+                // The caller layer remains available for an ordinary reopen button.
+                HudButton reopen=layer.CreateButton(); reopen.Text="Backpack"; reopen.Icon="shop"; reopen.Shortcut=HudShortcut.Action1; reopen.Visible=true;
+                reopen.SubscribeToClick(data =&gt; { if (data.SessionId==session &amp;&amp; agent.IsValid &amp;&amp; backpacks.ContainsKey(session)) pack.View.Show(); });
+            }
+            catch { backpacks.Remove(session); pack.View.Dispose(); throw; }
+        });
+    }
+    private void Change(AgentPrivate agent,SessionId session,Backpack pack,ScriptLibrary.Hud.InventoryItem request,HudClickData data,bool drop)
+    {
+        Backpack current;
+        if (data.SessionId!=session || !agent.IsValid || !backpacks.TryGetValue(session,out current) || current!=pack) return;
+        for (int i=0;i&lt;pack.Items.Count;++i)
+        {
+            ScriptLibrary.Hud.InventoryItem item=pack.Items[i];
+            if (item.Id!=request.Id || item.Count&lt;1) continue;
+            // This is the example's authoritative game rule, outside the kit.
+            if (drop || item.Count==1) pack.Items.RemoveAt(i);
+            else pack.Items[i]=new ScriptLibrary.Hud.InventoryItem(item.Id,item.Name,item.Icon,item.Count-1,item.RarityColor,item.Description,item.RarityPips,item.Category);
+            Refresh(pack); return;
+        }
+    }
+    private static void Refresh(Backpack pack)
+    {
+        float weight=0; foreach (ScriptLibrary.Hud.InventoryItem item in pack.Items) weight+=item.Count*.25f;
+        pack.View.SetItems(pack.Items); pack.View.SetFooter("112 coins     3 gems",weight,50);
+    }
+}
+
+#endif
+</pre></td></tr></table></div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout,Sansar.Simulation.HudButtonVariant)">CreateButton Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout,Sansar.Simulation.HudButtonVariant):member">
+          <div class="msummary">Creates a hidden button in this layer's scope with explicit layout and native variant. Slot ignores label auto-width.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudButton.html">HudButton</a> <b>CreateButton</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout, <a href="../Sansar.Simulation/HudButtonVariant.html">HudButtonVariant</a> variant)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout,Sansar.Simulation.HudButtonVariant):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Non-null finite layout with dimensions at least 44.</dd>
+              <dt>
+                <i>variant</i>
+              </dt>
+              <dd>Default or Slot.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout,Sansar.Simulation.HudButtonVariant):Returns">An editable Button in this layer's scope. Invalid arguments reject before allocation.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout,Sansar.Simulation.HudButtonVariant):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateButton(Sansar.Simulation.HudLayout,Sansar.Simulation.HudButtonVariant):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateGrid()">CreateGrid Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateGrid():member">
+          <div class="msummary">Creates a hidden grid with its default positive fallback layout; opacity one, root parent and child order zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudGrid.html">HudGrid</a> <b>CreateGrid</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateGrid():Returns">A script-owned grid retained within the 2048-record recipient ceiling; containers cost no element quota.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateGrid():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateGrid():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateGrid(Sansar.Simulation.HudLayout)">CreateGrid Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateGrid(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden grid with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudGrid.html">HudGrid</a> <b>CreateGrid</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateGrid(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Non-null layout. Fixed containers require a positive content box after padding.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateGrid(Sansar.Simulation.HudLayout):Returns">The script-owned grid.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateGrid(Sansar.Simulation.HudLayout):Remarks">Null raises ArgumentNullException; invalid values raise ArgumentException; stale/foreign handles or quotas raise InvalidOperationException. Removal cascades.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateGrid(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateImage()">CreateImage Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateImage():member">
+          <div class="msummary">Creates a hidden image with its default positive fallback layout; opacity one, root parent and child order zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudImage.html">HudImage</a> <b>CreateImage</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateImage():Returns">A script-owned image counting toward the 64 broadcast / 128 private element quota.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateImage():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateImage():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateImage(Sansar.Simulation.HudLayout)">CreateImage Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateImage(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden image with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudImage.html">HudImage</a> <b>CreateImage</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateImage(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Non-null layout. Fixed containers require a positive content box after padding.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateImage(Sansar.Simulation.HudLayout):Returns">The script-owned image.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateImage(Sansar.Simulation.HudLayout):Remarks">Null raises ArgumentNullException; invalid values raise ArgumentException; stale/foreign handles or quotas raise InvalidOperationException. Removal cascades.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateImage(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreatePanel()">CreatePanel Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreatePanel():member">
+          <div class="msummary">Creates a hidden panel with its default positive fallback layout; opacity one, root parent and child order zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudPanel.html">HudPanel</a> <b>CreatePanel</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreatePanel():Returns">A script-owned panel retained within the 2048-record recipient ceiling; containers cost no element quota.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreatePanel():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreatePanel():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreatePanel(Sansar.Simulation.HudLayout)">CreatePanel Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreatePanel(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden panel with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudPanel.html">HudPanel</a> <b>CreatePanel</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreatePanel(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Non-null layout. Fixed containers require a positive content box after padding.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreatePanel(Sansar.Simulation.HudLayout):Returns">The script-owned panel.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreatePanel(Sansar.Simulation.HudLayout):Remarks">Null raises ArgumentNullException; invalid values raise ArgumentException; stale/foreign handles or quotas raise InvalidOperationException. Removal cascades.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreatePanel(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateProgress(Sansar.Simulation.HudLayout)">CreateProgress Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateProgress(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden progress in this layer's private or broadcast scope.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudProgress.html">HudProgress</a> <b>CreateProgress</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateProgress(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Finite layout with positive width and height, valid anchors and safe area.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateProgress(Sansar.Simulation.HudLayout):Returns">The script-owned element.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateProgress(Sansar.Simulation.HudLayout):Remarks">At most 64 broadcast or 128 private counted elements per script (private per player); containers are free. Invalid layout raises ArgumentException;
+            the element limit or a disposed/foreign layer raises InvalidOperationException.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateProgress(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateScroll()">CreateScroll Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateScroll():member">
+          <div class="msummary">Creates a hidden scroll with its default positive fallback layout; opacity one, root parent and child order zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudScroll.html">HudScroll</a> <b>CreateScroll</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateScroll():Returns">A script-owned grid retained within the 2048-record recipient ceiling; containers cost no element quota.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateScroll():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateScroll():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateScroll(Sansar.Simulation.HudLayout)">CreateScroll Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateScroll(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden scroll with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudScroll.html">HudScroll</a> <b>CreateScroll</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateScroll(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Non-null layout with a positive content box after padding.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateScroll(Sansar.Simulation.HudLayout):Returns">The script-owned grid.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateScroll(Sansar.Simulation.HudLayout):Remarks">Null raises ArgumentNullException; invalid values raise ArgumentException; stale/foreign handles or quotas raise InvalidOperationException. Removal cascades.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateScroll(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateSlider()">CreateSlider Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateSlider():member">
+          <div class="msummary">Creates a hidden slider with its default positive fallback layout; opacity one, root parent and child order zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudSlider.html">HudSlider</a> <b>CreateSlider</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateSlider():Returns">A script-owned grid retained within the 2048-record recipient ceiling; containers cost no element quota.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateSlider():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateSlider():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateSlider(Sansar.Simulation.HudLayout)">CreateSlider Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateSlider(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden slider with an explicit finite layout, dimensions in 44..8192 and finite offsets.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudSlider.html">HudSlider</a> <b>CreateSlider</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateSlider(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Non-null finite layout with width and height at least 44.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateSlider(Sansar.Simulation.HudLayout):Returns">The script-owned grid.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateSlider(Sansar.Simulation.HudLayout):Remarks">Null raises ArgumentNullException; invalid values raise ArgumentException; stale/foreign handles or quotas raise InvalidOperationException.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateSlider(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateStack()">CreateStack Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateStack():member">
+          <div class="msummary">Creates a hidden stack with its default positive fallback layout; opacity one, root parent and child order zero.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudStack.html">HudStack</a> <b>CreateStack</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateStack():Returns">A script-owned stack retained within the 2048-record recipient ceiling; containers cost no element quota.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateStack():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateStack():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateStack(Sansar.Simulation.HudLayout)">CreateStack Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateStack(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden stack with an explicit finite layout, dimensions greater than zero and at most 8192; offsets within +/-32768.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudStack.html">HudStack</a> <b>CreateStack</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateStack(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Non-null layout. Fixed containers require a positive content box after padding.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateStack(Sansar.Simulation.HudLayout):Returns">The script-owned stack.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateStack(Sansar.Simulation.HudLayout):Remarks">Null raises ArgumentNullException; invalid values raise ArgumentException; stale/foreign handles or quotas raise InvalidOperationException. Removal cascades.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateStack(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.CreateText(Sansar.Simulation.HudLayout)">CreateText Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.CreateText(Sansar.Simulation.HudLayout):member">
+          <div class="msummary">Creates a hidden text in this layer's private or broadcast scope.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudText.html">HudText</a> <b>CreateText</b> (<a href="../Sansar.Simulation/HudLayout.html">HudLayout</a> layout)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateText(Sansar.Simulation.HudLayout):Parameters">
+            <dl>
+              <dt>
+                <i>layout</i>
+              </dt>
+              <dd>Finite layout with positive width and height, valid anchors and safe area.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.CreateText(Sansar.Simulation.HudLayout):Returns">The script-owned element.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateText(Sansar.Simulation.HudLayout):Remarks">At most 64 broadcast or 128 private counted elements per script (private per player); containers are free. Invalid layout raises ArgumentException;
+            the element limit or a disposed/foreign layer raises InvalidOperationException.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.CreateText(Sansar.Simulation.HudLayout):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.Dispose()">Dispose Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.Dispose():member">
+          <div class="msummary">Removes this layer and every element from its private player or all broadcast recipients.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Dispose</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.Dispose():Remarks">Repeated disposal is harmless. Only the creating active script may dispose a layer.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.Dispose():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.SetTheme(Sansar.Simulation.HudTheme)">SetTheme Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.SetTheme(Sansar.Simulation.HudTheme):member">
+          <div class="msummary">Publishes a complete theme snapshot. Null throws ArgumentNullException; invalid tokens throw ArgumentException.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetTheme</b> (<a href="../Sansar.Simulation/HudTheme.html">HudTheme</a> theme)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.SetTheme(Sansar.Simulation.HudTheme):Parameters">
+            <dl>
+              <dt>
+                <i>theme</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.SetTheme(Sansar.Simulation.HudTheme):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.SetTheme(Sansar.Simulation.HudTheme):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.SubscribeToDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean)">SubscribeToDismissed Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.SubscribeToDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):member">
+          <div class="msummary">Subscribes to authenticated owner-layer dismissal requests. Validate game rules before acting.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>SubscribeToDismissed</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;HudDismissedData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Non-null callback.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>True by default; false receives one request.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Returns">A cancellable event subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Remarks">The mode-owning layer receives dismissal for the authenticated acting player, in either scope. Definitions and selection remain retained; dismissal is local, queued, shares input sequence, and never replays.
+            SessionId is trusted; AgentId aliases it. Remove/dispose/stop/leave cancels queued callbacks and subscriptions.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean)">SubscribeToHudDismissed Method</h3>
+        <blockquote id="M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):member">
+          <div class="msummary">Subscribes to HudDismissed Events.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>SubscribeToHudDismissed</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;HudDismissedData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/HudDismissedData.html">HudDismissedData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback which is executed when the event completes.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional, set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.SubscribeToHudDismissed(System.Action{Sansar.Simulation.HudDismissedData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>
