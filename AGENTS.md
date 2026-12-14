@@ -82,7 +82,7 @@ in here — you do not need the Sansar client installed to write and validate sc
 | Time of day | `examples/official/TimeOfDayExample.cs`, `api-docs/Sansar.Simulation/TimeOfDayMode.html` |
 | Color LUT / color grading | `examples/official/ColorLutExample.cs`, `api-docs/Sansar.Simulation/TextureResource.html` |
 | Camera shake | `examples/official/CameraShakeExample.cs`, `api-docs/Sansar.Simulation/CameraShakeSettings.html` |
-| Script HUD (buttons, sliders, text, layouts) | `examples/official/HudExample.cs`, `HudButtonsExample.cs`, `examples/official/ScriptLibrary/HudToolkitDemo.cs` and the other `Hud*Demo.cs` files, `api-docs/Sansar.Simulation/HudService.html` |
+| Script HUD (buttons, sliders, text, layouts) | `examples/official/HudExample.cs`, `HudButtonsExample.cs`, `examples/official/ScriptLibrary/HudToolkitDemo.cs` and the other `Hud*Demo.cs` files (each needs `HudKits.cs` from the same folder in the script project), `api-docs/Sansar.Simulation/HudService.html` |
 | Physics joints | `examples/official/JointComponentExample.cs`, `JointRuntimeExample.cs`, `api-docs/Sansar.Simulation/JointComponent.html` |
 | Ropes, chains, tethers | `examples/official/RopeComponentExample.cs`, `api-docs/Sansar.Simulation/RopeComponent.html` |
 | Vehicles | `examples/official/VehicleComponentExample.cs`, `examples/official/ScriptLibrary/Scene/VehicleBoostPad.cs`, `api-docs/Sansar.Simulation/VehicleComponent.html` |

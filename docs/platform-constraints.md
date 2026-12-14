@@ -169,8 +169,13 @@ New since **47.10.0** (added in 47.11.0, 47.12.0 and 48.0.0):
   `SetAtmosphere` (also per agent on `AgentPrivate`); `SetClouds`;
   `SetPrecipitation` and `SetPrecipitationExclusions`; `SetLightning` and
   `AddLightningEvents`; `SetSurfaceWetness` and `SetSurfaceWetnessRegions`; and
-  `SetWeatherSound`. Each has a matching `Clear...` method, and most have a
-  `Get...Override`.
+  `SetWeatherSound`. The property setters (`SetWater`, `SetWaterLookZone`,
+  `SetAtmosphere`, `SetClouds`, `SetPrecipitation`, `SetLightning`,
+  `SetSurfaceWetness`, `SetWeatherSound`) have a matching `Clear...` method, and
+  most have a `Get...Override`. The list setters have no `Clear...` method:
+  pass an empty array to `SetPrecipitationExclusions`, `SetSurfaceWetnessRegions`
+  or `SetWaterDryVolumes` to remove every box. `AddLightningEvents` queues
+  one-shot strikes, so there is nothing to clear.
 - Combat: `ScenePrivate.Combat` (scene scripts only) manages `CombatArena`s with
   attributes, effects, statuses, hit volumes, queries and native projectiles.
 - Runtime attachments: `ObjectPrivate.AttachTo`, `Detach`, `GetAttachment` and
