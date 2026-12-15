@@ -235,6 +235,18 @@
             <td>Body angular damping per second; reserved for later tuning.</td>
           </tr>
           <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.AssistMaxBank">
+              <b>AssistMaxBank</b>
+            </td>
+            <td>Maximum bank or sideways tilt in radians with Easy assist.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.AssistMaxPitch">
+              <b>AssistMaxPitch</b>
+            </td>
+            <td>Maximum climb, dive or tilt angle in radians with Easy assist.</td>
+          </tr>
+          <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.BrakeBias">
               <b>BrakeBias</b>
             </td>
@@ -269,6 +281,12 @@
               <b>ClutchStrength</b>
             </td>
             <td>Clutch coupling strength.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.ControlResponse">
+              <b>ControlResponse</b>
+            </td>
+            <td>Response to control inputs per second. Lower values feel heavier.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.CushionDamping">
@@ -317,6 +335,18 @@
               <b>FinalDrive</b>
             </td>
             <td>Differential final drive ratio; reserved until the adapter exposes it.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.FlightCeiling">
+              <b>FlightCeiling</b>
+            </td>
+            <td>Maximum world height in metres.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.FlightRadius">
+              <b>FlightRadius</b>
+            </td>
+            <td>Flight radius from the scene centre in metres. Zero allows the whole world.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.ForkRake">
@@ -421,10 +451,22 @@
             <td>MaxClimb tuning in SI units.</td>
           </tr>
           <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.MaxClimbRate">
+              <b>MaxClimbRate</b>
+            </td>
+            <td>Vertical speed in m/s at full input with Easy assist.</td>
+          </tr>
+          <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.MaxLeanAngle">
               <b>MaxLeanAngle</b>
             </td>
             <td>Maximum riding lean in radians (Bike).</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.MaxLift">
+              <b>MaxLift</b>
+            </td>
+            <td>Maximum rotor lift as a multiple of weight.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.MaxRPM">
@@ -463,6 +505,12 @@
             <td>Torque limit in Nm per mecanum wheel.</td>
           </tr>
           <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.PitchRate">
+              <b>PitchRate</b>
+            </td>
+            <td>Pitch rate in radians per second.</td>
+          </tr>
+          <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.ReverseRatio">
               <b>ReverseRatio</b>
             </td>
@@ -473,6 +521,12 @@
               <b>ReverseThrust</b>
             </td>
             <td>ReverseThrust tuning in SI units.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.RollRate">
+              <b>RollRate</b>
+            </td>
+            <td>Roll rate in radians per second.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.ShiftDownRPM">
@@ -517,10 +571,28 @@
             <td>Steering reduction at speed.</td>
           </tr>
           <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.SpinSpeed">
+              <b>SpinSpeed</b>
+            </td>
+            <td>Propeller or rotor revolutions per second at full power.</td>
+          </tr>
+          <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.SpotTurnPower">
               <b>SpotTurnPower</b>
             </td>
             <td>Power used for a stationary pivot turn.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.Stability">
+              <b>Stability</b>
+            </td>
+            <td>How strongly the nose follows the direction of flight.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.StallSpeed">
+              <b>StallSpeed</b>
+            </td>
+            <td>Slowest level flight speed in m/s.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleTunable.SteeringWheelTurns">
@@ -635,6 +707,12 @@
               <b>WaterTurn</b>
             </td>
             <td>Turning torque in Nm while afloat.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleTunable.YawRate">
+              <b>YawRate</b>
+            </td>
+            <td>Yaw rate in radians per second.</td>
           </tr>
         </table>
       </div>

@@ -9047,422 +9047,503 @@
         <member name="F:Sansar.Simulation.VehicleDriveType.Hover">
             <summary>Air-cushion hover drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(27)</sourceLocation>
         </member>
+        <member name="F:Sansar.Simulation.VehicleDriveType.FixedWing">
+            <summary>Fixed-wing aircraft.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(27)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleDriveType.Rotor">
+            <summary>Rotor aircraft.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(27)</sourceLocation>
+        </member>
         <member name="T:Sansar.Simulation.VehicleWheelType">
-            <summary>What contacts the ground on a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(42)</sourceLocation><remarks/>
+            <summary>What contacts the ground on a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(46)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleWheelType.Wheel">
-            <summary>Standard wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(42)</sourceLocation>
+            <summary>Standard wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(46)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleWheelType.Track">
-            <summary>Tracked road wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(42)</sourceLocation>
+            <summary>Tracked road wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(46)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleWheelType.Mecanum">
-            <summary>Mecanum roller wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(42)</sourceLocation>
+            <summary>Mecanum roller wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(46)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleWheelType.HoverPad">
-            <summary>Hover pads.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(42)</sourceLocation>
+            <summary>Hover pads.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(46)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleWheelType.Airframe">
+            <summary>Aircraft with or without landing gear.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(46)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleInputMode">
-            <summary>Control input routing mode for a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(55)</sourceLocation><remarks/>
+            <summary>Control input routing mode for a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(61)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleInputMode.Native">
-            <summary>Built-in client-authoritative driver controls.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(55)</sourceLocation>
+            <summary>Built-in client-authoritative driver controls.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(61)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleInputMode.Script">
-            <summary>Server-authoritative vehicle driven by scripts via SetScriptInput.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(55)</sourceLocation>
+            <summary>Server-authoritative vehicle driven by scripts via SetScriptInput.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(61)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleDriveLayout">
-            <summary>Driven axle layout for steered vehicles.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(64)</sourceLocation><remarks/>
+            <summary>Driven axle layout for steered vehicles.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(70)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleDriveLayout.PerAxle">
-            <summary>Use each axle's Driven setting.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(64)</sourceLocation>
+            <summary>Use each axle's Driven setting.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(70)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleDriveLayout.Front">
-            <summary>Front-wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(64)</sourceLocation>
+            <summary>Front-wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(70)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleDriveLayout.Rear">
-            <summary>Rear-wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(64)</sourceLocation>
+            <summary>Rear-wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(70)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleDriveLayout.All">
-            <summary>All-wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(64)</sourceLocation>
+            <summary>All-wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(70)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleTransmissionMode">
-            <summary>Gearbox shifting mode.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(77)</sourceLocation><remarks/>
+            <summary>Gearbox shifting mode.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(83)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleTransmissionMode.Automatic">
-            <summary>Automatic shifting.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(77)</sourceLocation>
+            <summary>Automatic shifting.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(83)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTransmissionMode.Manual">
-            <summary>Manual shifting.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(77)</sourceLocation>
+            <summary>Manual shifting.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(83)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleRollerPattern">
-            <summary>Mecanum roller pattern.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(86)</sourceLocation><remarks/>
+            <summary>Mecanum roller pattern.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(92)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleRollerPattern.Standard">
-            <summary>Standard X-pattern.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(86)</sourceLocation>
+            <summary>Standard X-pattern.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(92)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleRollerPattern.Inverted">
-            <summary>Inverted O-pattern.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(86)</sourceLocation>
+            <summary>Inverted O-pattern.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(92)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleSuspensionMode">
-            <summary>Per-axle suspension mode.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(95)</sourceLocation><remarks/>
+            <summary>Per-axle suspension mode.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(101)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleSuspensionMode.Sprung">
-            <summary>Spring and damper suspension.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(95)</sourceLocation>
+            <summary>Spring and damper suspension.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(101)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSuspensionMode.Rigid">
-            <summary>Rigid suspension with no spring travel.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(95)</sourceLocation>
+            <summary>Rigid suspension with no spring travel.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(101)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleAxleLayout">
-            <summary>Per-axle visual layout.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(104)</sourceLocation><remarks/>
+            <summary>Per-axle visual layout.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(110)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleLayout.Independent">
-            <summary>Independent left and right wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(104)</sourceLocation>
+            <summary>Independent left and right wheels.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(110)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleLayout.SolidAxle">
-            <summary>Solid beam axle visual articulation.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(104)</sourceLocation>
+            <summary>Solid beam axle visual articulation.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(110)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleTunable">
-            <summary>Global scalar physics, handling and audio tunables for <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation><remarks/>
+            <summary>Global scalar physics, handling and audio tunables for <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.Mass">
-            <summary>Chassis mass in kilograms.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Chassis mass in kilograms.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TopSpeedLimit">
-            <summary>Metres per second; zero disables the limit.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Metres per second; zero disables the limit.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MaxTorque">
-            <summary>Peak engine torque in Nm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Peak engine torque in Nm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.IdleRPM">
-            <summary>Engine idle speed.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Engine idle speed.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MaxRPM">
-            <summary>Engine redline.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Engine redline.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.EngineInertia">
-            <summary>Rotational inertia in kg m squared.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Rotational inertia in kg m squared.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.EngineDamping">
-            <summary>Engine angular damping.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Engine angular damping.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.FrontRearSplit">
-            <summary>Fraction of torque sent to the front axle with all wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Fraction of torque sent to the front axle with all wheel drive.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.GearRatio1">
-            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.GearRatio2">
-            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.GearRatio3">
-            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.GearRatio4">
-            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.GearRatio5">
-            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.GearRatio6">
-            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Forward gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ReverseRatio">
-            <summary>Magnitude of reverse gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Magnitude of reverse gear ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.FinalDrive">
-            <summary>Differential final drive ratio; reserved until the adapter exposes it.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Differential final drive ratio; reserved until the adapter exposes it.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ShiftUpRPM">
-            <summary>Automatic upshift threshold; reserved for transmission stage.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Automatic upshift threshold; reserved for transmission stage.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ShiftDownRPM">
-            <summary>Automatic downshift threshold; reserved for transmission stage.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Automatic downshift threshold; reserved for transmission stage.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ShiftTime">
-            <summary>Seconds per shift.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Seconds per shift.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ClutchStrength">
-            <summary>Clutch coupling strength.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Clutch coupling strength.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.LimitedSlip">
-            <summary>Differential slip limit; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Differential slip limit; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.SteerSpeed">
-            <summary>Keyboard steering response per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Keyboard steering response per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.SpeedSensitivity">
-            <summary>Steering reduction at speed.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Steering reduction at speed.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.SteeringWheelTurns">
-            <summary>Total visual lock-to-lock turns.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Total visual lock-to-lock turns.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TurnRate">
-            <summary>Inner track torque ratio at full turn.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Inner track torque ratio at full turn.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.SpotTurnPower">
-            <summary>Power used for a stationary pivot turn.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Power used for a stationary pivot turn.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TurnResponse">
-            <summary>Keyboard turn response per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Keyboard turn response per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TrackGripForward">
-            <summary>Longitudinal track friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Longitudinal track friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TrackGripSideways">
-            <summary>Lateral track friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Lateral track friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TrackInertia">
-            <summary>Track rotational inertia in kg m squared.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Track rotational inertia in kg m squared.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TrackFinalDrive">
-            <summary>Final drive per track.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Final drive per track.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TreadRepeatLength">
-            <summary>Metres of tread per texture repeat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Metres of tread per texture repeat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.BrakeBias">
-            <summary>Front brake fraction; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Front brake fraction; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.WadeDepth">
-            <summary>Zero uses wheel top; measured from wheel bottom.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Zero uses wheel top; measured from wheel bottom.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.WaterDrag">
-            <summary>Drag while submerged.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Drag while submerged.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.Buoyancy">
-            <summary>Hull buoyancy when Floats is enabled.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Hull buoyancy when Floats is enabled.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.WaterThrust">
-            <summary>Thrust in newtons while afloat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Thrust in newtons while afloat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.WaterTurn">
-            <summary>Turning torque in Nm while afloat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Turning torque in Nm while afloat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.LinearDamping">
-            <summary>Body linear damping per second; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Body linear damping per second; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.AngularDamping">
-            <summary>Body angular damping per second; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Body angular damping per second; reserved for later tuning.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MaxTiltAngle">
-            <summary>Radians; zero disables the pitch/roll limit.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Radians; zero disables the pitch/roll limit.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ChaseDistance">
-            <summary>Zero selects distance from the rig size.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Zero selects distance from the rig size.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ChaseHeight">
-            <summary>Zero selects height from the rig size.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Zero selects height from the rig size.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ChaseStiffness">
-            <summary>Chase camera follow stiffness.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Chase camera follow stiffness.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.EnginePitchMin">
-            <summary>Engine loop pitch multiplier at idle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Engine loop pitch multiplier at idle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.EnginePitchMax">
-            <summary>Engine loop pitch multiplier at redline.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Engine loop pitch multiplier at redline.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.EngineVolume">
-            <summary>Engine loop gain; zero mutes the engine.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Engine loop gain; zero mutes the engine.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.SkidThreshold">
-            <summary>Contact slip at which the skid loop starts.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Contact slip at which the skid loop starts.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MaxLeanAngle">
-            <summary>Maximum riding lean in radians (Bike).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Maximum riding lean in radians (Bike).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.LeanStiffness">
-            <summary>Bike lean controller spring strength.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Bike lean controller spring strength.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.LeanDamping">
-            <summary>Bike lean controller damping.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Bike lean controller damping.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ForkRake">
-            <summary>Fallback fork rake in radians when the rig has no front hub marker.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Fallback fork rake in radians when the rig has no front hub marker.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.HoverHeight">
-            <summary>HoverHeight tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>HoverHeight tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.CushionStiffness">
-            <summary>CushionStiffness tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>CushionStiffness tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.CushionDamping">
-            <summary>CushionDamping tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>CushionDamping tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MaxClimb">
-            <summary>MaxClimb tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>MaxClimb tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.GroundGrip">
-            <summary>GroundGrip tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>GroundGrip tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.SideSlipDamping">
-            <summary>SideSlipDamping tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>SideSlipDamping tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MaxThrust">
-            <summary>MaxThrust tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>MaxThrust tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ReverseThrust">
-            <summary>ReverseThrust tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>ReverseThrust tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.TurnTorque">
-            <summary>TurnTorque tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>TurnTorque tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.SideThrust">
-            <summary>SideThrust tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>SideThrust tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.ThrustResponse">
-            <summary>ThrustResponse tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>ThrustResponse tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.WaterGrip">
-            <summary>WaterGrip tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>WaterGrip tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.WaterAngularDrag">
-            <summary>WaterAngularDrag tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>WaterAngularDrag tuning in SI units.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MaxWheelSpeed">
-            <summary>Maximum mecanum wheel speed in rpm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Maximum mecanum wheel speed in rpm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.MotorTorque">
-            <summary>Torque limit in Nm per mecanum wheel.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Torque limit in Nm per mecanum wheel.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleTunable.StrafeSpeedScale">
-            <summary>Sideways speed as a fraction of forward speed.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(113)</sourceLocation>
+            <summary>Sideways speed as a fraction of forward speed.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.StallSpeed">
+            <summary>Slowest level flight speed in m/s.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.PitchRate">
+            <summary>Pitch rate in radians per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.RollRate">
+            <summary>Roll rate in radians per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.YawRate">
+            <summary>Yaw rate in radians per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.ControlResponse">
+            <summary>Response to control inputs per second. Lower values feel heavier.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.Stability">
+            <summary>How strongly the nose follows the direction of flight.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.MaxLift">
+            <summary>Maximum rotor lift as a multiple of weight.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.FlightCeiling">
+            <summary>Maximum world height in metres.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.FlightRadius">
+            <summary>Flight radius from the scene centre in metres. Zero allows the whole world.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.SpinSpeed">
+            <summary>Propeller or rotor revolutions per second at full power.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.AssistMaxBank">
+            <summary>Maximum bank or sideways tilt in radians with Easy assist.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.AssistMaxPitch">
+            <summary>Maximum climb, dive or tilt angle in radians with Easy assist.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleTunable.MaxClimbRate">
+            <summary>Vertical speed in m/s at full input with Easy assist.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(119)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleAxleTunable">
-            <summary>Per-axle scalar physics tunables for <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation><remarks/>
+            <summary>Per-axle scalar physics tunables for <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.MaxSteerAngle">
-            <summary>Steering lock in radians; Steers selects participating axles.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Steering lock in radians; Steers selects participating axles.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.SpringFrequency">
-            <summary>Suspension frequency in Hz.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Suspension frequency in Hz.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.Damping">
-            <summary>Suspension damping ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Suspension damping ratio.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.TravelUp">
-            <summary>Compression travel in metres.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Compression travel in metres.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.TravelDown">
-            <summary>Droop in metres, limited by static spring sag.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Droop in metres, limited by static spring sag.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.AntiRoll">
-            <summary>Axle anti-roll stiffness in N/m; solid axles default to zero.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Axle anti-roll stiffness in N/m; solid axles default to zero.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.TorqueShare">
-            <summary>Relative differential torque share among driven axles.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Relative differential torque share among driven axles.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.GripForward">
-            <summary>Longitudinal tyre friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Longitudinal tyre friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.GripSideways">
-            <summary>Lateral tyre friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Lateral tyre friction scale.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.WheelRadius">
-            <summary>Zero uses the radius measured from the rig.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Zero uses the radius measured from the rig.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.WheelWidth">
-            <summary>Zero uses the width measured from the rig.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Zero uses the width measured from the rig.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.BrakeTorque">
-            <summary>Service brake torque per wheel in Nm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Service brake torque per wheel in Nm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleAxleTunable.HandbrakeTorque">
-            <summary>Parking brake torque per wheel in Nm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(268)</sourceLocation>
+            <summary>Parking brake torque per wheel in Nm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(300)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleSetting">
-            <summary>Typed discrete settings for <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation><remarks/>
+            <summary>Typed discrete settings for <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.DriveType">
-            <summary>Drive type (<see cref='T:Sansar.Simulation.VehicleDriveType'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Drive type (<see cref='T:Sansar.Simulation.VehicleDriveType'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.WheelType">
-            <summary>Wheel type (<see cref='T:Sansar.Simulation.VehicleWheelType'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Wheel type (<see cref='T:Sansar.Simulation.VehicleWheelType'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.InputMode">
-            <summary>Input mode (<see cref='T:Sansar.Simulation.VehicleInputMode'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Input mode (<see cref='T:Sansar.Simulation.VehicleInputMode'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.HudVisible">
-            <summary>Stock driver HUD visibility (0 = hidden, 1 = shown).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Stock driver HUD visibility (0 = hidden, 1 = shown).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.Drivable">
-            <summary>Whether players may sit and drive (0 = locked, 1 = drivable).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Whether players may sit and drive (0 = locked, 1 = drivable).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.DriveLayout">
-            <summary>Driven axle layout (<see cref='T:Sansar.Simulation.VehicleDriveLayout'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Driven axle layout (<see cref='T:Sansar.Simulation.VehicleDriveLayout'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.TransmissionMode">
-            <summary>Transmission mode (<see cref='T:Sansar.Simulation.VehicleTransmissionMode'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Transmission mode (<see cref='T:Sansar.Simulation.VehicleTransmissionMode'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.RollerPattern">
-            <summary>Mecanum roller pattern (<see cref='T:Sansar.Simulation.VehicleRollerPattern'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Mecanum roller pattern (<see cref='T:Sansar.Simulation.VehicleRollerPattern'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.StandWhenParked">
-            <summary>Whether a parked bike stands upright (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Whether a parked bike stands upright (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.RidesOnWater">
-            <summary>Whether a hovercraft rides over water (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Whether a hovercraft rides over water (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.Floats">
-            <summary>Whether a land vehicle floats in water (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Whether a land vehicle floats in water (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.AxleSteers">
-            <summary>Per-axle steering enabled flag (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Per-axle steering enabled flag (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.AxleDriven">
-            <summary>Per-axle driven flag when DriveLayout is PerAxle (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Per-axle driven flag when DriveLayout is PerAxle (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.AxleSuspension">
-            <summary>Per-axle suspension mode (<see cref='T:Sansar.Simulation.VehicleSuspensionMode'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Per-axle suspension mode (<see cref='T:Sansar.Simulation.VehicleSuspensionMode'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.AxleLayout">
-            <summary>Per-axle layout (<see cref='T:Sansar.Simulation.VehicleAxleLayout'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Per-axle layout (<see cref='T:Sansar.Simulation.VehicleAxleLayout'/>).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.GearCount">
-            <summary>Forward gear count (1..6).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Forward gear count (1..6).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.AnimateTreads">
-            <summary>Tank tread UV animation enabled (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Tank tread UV animation enabled (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.ReverseTreadScroll">
-            <summary>Reverse tank tread UV scroll direction (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>Reverse tank tread UV scroll direction (0/1).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleSetting.SpeedUnit">
-            <summary>HUD speed unit (0 = km/h, 1 = mph).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(299)</sourceLocation>
+            <summary>HUD speed unit (0 = km/h, 1 = mph).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleSetting.FlightAssist">
+            <summary>Flight assist (0 = Easy, 1 = Standard).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(331)</sourceLocation>
+        </member>
+        <member name="T:Sansar.Simulation.VehicleSupport">
+            <summary>Aircraft support at the last simulation step.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(376)</sourceLocation><remarks/>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleSupport.Flying">
+            <summary>No supporting surface.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(376)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleSupport.Supported">
+            <summary>Upright on the gear or hull.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(376)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleSupport.Resting">
+            <summary>Stopped against a surface without upright support.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(376)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleSupport.Flooded">
+            <summary>Water exceeds wading depth.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(376)</sourceLocation>
+        </member>
+        <member name="T:Sansar.Simulation.VehicleFlightAssist">
+            <summary>Aircraft flight controls.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(389)</sourceLocation><remarks/>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleFlightAssist.Easy">
+            <summary>Coordinated turns and automatic levelling.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(389)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleFlightAssist.Standard">
+            <summary>Angular rate controls.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(389)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.VehicleEventType">
-            <summary>Event types raised by <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation><remarks/>
+            <summary>Event types raised by <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.DriverEntered">
-            <summary>A driver seated into the driver seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>A driver seated into the driver seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.DriverExited">
-            <summary>The driver exited or was ejected from the driver seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>The driver exited or was ejected from the driver seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.GearChanged">
-            <summary>The transmission shifted gears.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>The transmission shifted gears.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.Airborne">
-            <summary>All vehicle contacts left the ground.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>All contacts left the ground or the aircraft flew for half a second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.Landed">
-            <summary>At least one contact returned to the ground after being airborne.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>Contact returned after flight or the aircraft sustained support for half a second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.EnteredWater">
-            <summary>The vehicle entered water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>The vehicle entered water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.LeftWater">
-            <summary>The vehicle left water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>The vehicle left water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.PassengerEntered">
-            <summary>A passenger seated into a passenger seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>A passenger seated into a passenger seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.PassengerExited">
-            <summary>A passenger exited a passenger seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>A passenger exited a passenger seat.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleEventType.Stalled">
+            <summary>The aircraft stalled.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
+        </member>
+        <member name="F:Sansar.Simulation.VehicleEventType.StallRecovered">
+            <summary>The aircraft recovered from a stall.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="F:Sansar.Simulation.VehicleEventType.All">
-            <summary>All vehicle event types.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(342)</sourceLocation>
+            <summary>All vehicle event types.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(398)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.PlaySettings">
             <summary>
@@ -14985,57 +15066,87 @@
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="T:Sansar.Simulation.VehicleComponent">
-            <summary>The VehicleComponent controls and inspects a native vehicle at runtime.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(401)</sourceLocation><remarks/>
+            <summary>The VehicleComponent controls and inspects a native vehicle at runtime.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(461)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleComponent.ComponentType">
             <summary>The <see cref='F:Sansar.Simulation.VehicleComponent.ComponentType' /> of this component.</summary>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(407)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(467)</sourceLocation>
             <remarks></remarks>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.ComponentId">
-            <summary>Retrieves the component id for this VehicleComponent.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(418)</sourceLocation><remarks/>
+            <summary>Retrieves the component id for this VehicleComponent.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(478)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.Name">
-            <summary>This VehicleComponent name, as specified in the editor.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(421)</sourceLocation><remarks/>
+            <summary>This VehicleComponent name, as specified in the editor.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(481)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.DriveType">
-            <summary>Current drive type of this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(424)</sourceLocation><remarks/>
+            <summary>Current drive type of this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(484)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.WheelType">
-            <summary>Current wheel/contact type of this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(427)</sourceLocation><remarks/>
+            <summary>Current wheel/contact type of this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(487)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.ShowStockHud">
-            <summary>Whether the stock driver HUD is shown while driving this vehicle. Set false to build a custom script HUD using Speed, Gear and EngineRpm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(486)</sourceLocation><remarks/>
+            <summary>Whether the stock driver HUD is shown while driving this vehicle. Set false to build a custom script HUD using Speed, Gear and EngineRpm.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(546)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.InputMode">
-            <summary>Current vehicle input routing mode.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(492)</sourceLocation><remarks/>
+            <summary>Current vehicle input routing mode.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(552)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.IsDrivable">
-            <summary>Whether players may currently sit and drive this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(495)</sourceLocation><remarks/>
+            <summary>Whether players may currently sit and drive this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(555)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.Speed">
-            <summary>Forward speed in metres per second (server prediction while a client drives).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(498)</sourceLocation><remarks/>
+            <summary>Forward speed in metres per second (server prediction while a client drives).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(558)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.SideSpeed">
-            <summary>Lateral sideways speed in metres per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(501)</sourceLocation><remarks/>
+            <summary>Lateral sideways speed in metres per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(589)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.Airspeed">
+            <summary>Air-relative speed in metres per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(561)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.Altitude">
+            <summary>Body origin height in world metres.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(564)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.VerticalSpeed">
+            <summary>World vertical speed in metres per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(567)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.Throttle">
+            <summary>Signed, spooled thrust as a fraction of full power.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(570)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.HeightAboveGround">
+            <summary>Clearance below the rest plane in metres, or -1 beyond probe range.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(573)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.EffectiveTopSpeed">
+            <summary>Solved level top speed in metres per second.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(576)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.IsStalled">
+            <summary>True when the aircraft is stalled.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(579)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.Support">
+            <summary>Aircraft support at the last simulation step.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(582)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.FlightAssist">
+            <summary>Aircraft flight assist mode.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(585)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.EngineRpm">
-            <summary>Current engine RPM (0 for types without an engine).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(504)</sourceLocation><remarks/>
+            <summary>Current engine RPM (0 for types without an engine).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(592)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.Gear">
-            <summary>Current transmission gear (0 = neutral or no gearbox, negative = reverse).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(507)</sourceLocation><remarks/>
+            <summary>Current transmission gear (0 = neutral or no gearbox, negative = reverse).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(595)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.ContactCount">
-            <summary>Number of wheels or hover pad contacts on this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(510)</sourceLocation><remarks/>
+            <summary>Number of wheels or hover pad contacts on this vehicle.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(598)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.IsAirborne">
-            <summary>True when all vehicle contacts are off the ground and not on water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(518)</sourceLocation><remarks/>
+            <summary>True for a flying aircraft or an unsupported Land vehicle out of water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(606)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.IsOnWater">
-            <summary>True when the vehicle is currently in contact with water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(521)</sourceLocation><remarks/>
+            <summary>True when the vehicle is currently in contact with water.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(609)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleComponent.Driver">
-            <summary>The currently seated driver agent, or null if no driver is seated.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(537)</sourceLocation><remarks/>
+            <summary>The currently seated driver agent, or null if no driver is seated.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(625)</sourceLocation><remarks/>
+        </member>
+        <member name="P:Sansar.Simulation.VehicleComponent.SeatCount">
+            <summary>Number of seats, including driver seat 0.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(628)</sourceLocation><remarks/>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.Subscribe(Sansar.Simulation.VehicleEventType,System.Action{Sansar.Simulation.VehicleEventData},System.Boolean)">
             <summary>Subscribes to VehicleEvent Events.</summary><sourceLocation>DistributeEvent::writeSubscribe line 180</sourceLocation><remarks /><returns>An <see cref='T:Sansar.Script.IEventSubscription' /> that can be used to cancel the subscription.</returns><seealso cref='T:Sansar.Simulation.VehicleEventData'/><seealso cref='T:Sansar.Script.IEventSubscription'/>
@@ -15043,28 +15154,34 @@
             <param name='callback'>Callback which is executed when the event completes.</param>
             <param name='persistent'>Optional, set to false to unsubscribe after one event.</param>
         </member>
+        <member name="M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32)">
+            <summary>Gets the occupant of a seat, or null for an empty or invalid seat.</summary>
+            
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(633)</sourceLocation><remarks/>
+            <param name='seatIndex'>Zero for the driver, 1..SeatCount-1 for passengers.</param>
+        </member>
         <member name="M:Sansar.Simulation.VehicleComponent.GetTunable(Sansar.Simulation.VehicleTunable)">
             <summary>Gets a global scalar tunable value.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(438)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(498)</sourceLocation><remarks/>
             <param name='id'>The tunable identifier.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.GetAxleTunable(System.Int32,Sansar.Simulation.VehicleAxleTunable)">
             <summary>Gets a per-axle scalar tunable value.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(450)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(510)</sourceLocation><remarks/>
             <param name='axle'>Zero-based axle index (0 = front).</param>
             <param name='id'>The axle tunable identifier.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.GetCentreOfMassOffset">
-            <summary>Gets the editable body-space centre-of-mass offset in metres.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(465)</sourceLocation><remarks/>
+            <summary>Gets the editable body-space centre-of-mass offset in metres.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(525)</sourceLocation><remarks/>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting,System.Int32)">
             <summary>Gets a discrete vehicle setting as an integer.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(476)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(536)</sourceLocation><remarks/>
             <param name='id'>The setting identifier.</param>
             <param name='axle'>Zero-based axle index for per-axle settings (default 0).</param>
         </member>
@@ -15072,23 +15189,23 @@
             <summary>Gets a discrete vehicle setting as an integer.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(476)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(536)</sourceLocation><remarks/>
             <param name='id'>The setting identifier.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.GetContactState(System.Int32)">
             <summary>Gets the runtime contact state for a wheel or hover pad.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(515)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(603)</sourceLocation><remarks/>
             <param name='index'>Zero-based contact index.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.GetDriverInput">
-            <summary>Gets the driver's replicated analog input axes (available in both Native and Script input modes).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(524)</sourceLocation><remarks/>
+            <summary>Gets the driver's replicated analog input axes (available in both Native and Script input modes).</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(612)</sourceLocation><remarks/>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType,Sansar.Simulation.VehicleWheelType,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Switches the vehicle's drive and wheel type at runtime (rig-supported combinations only).</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(433)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(493)</sourceLocation><remarks/>
             <param name='drive'>Target <see cref='T:Sansar.Simulation.VehicleDriveType'/>.</param>
             <param name='wheel'>Target <see cref='T:Sansar.Simulation.VehicleWheelType'/>.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
@@ -15097,7 +15214,7 @@
             <summary>Switches the vehicle's drive and wheel type at runtime (rig-supported combinations only).</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(433)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(493)</sourceLocation><remarks/>
             <param name='drive'>Target <see cref='T:Sansar.Simulation.VehicleDriveType'/>.</param>
             <param name='wheel'>Target <see cref='T:Sansar.Simulation.VehicleWheelType'/>.</param>
         </member>
@@ -15105,7 +15222,7 @@
             <summary>Sets a global scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(444)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(504)</sourceLocation><remarks/>
             <param name='id'>The tunable identifier.</param>
             <param name='value'>The new tunable value.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
@@ -15114,7 +15231,7 @@
             <summary>Sets a global scalar tunable value and replicates it to clients. Writes to tunables that do not apply to the current vehicle type are ignored with one warning.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(444)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(504)</sourceLocation><remarks/>
             <param name='id'>The tunable identifier.</param>
             <param name='value'>The new tunable value.</param>
         </member>
@@ -15123,7 +15240,7 @@
             
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(457)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(517)</sourceLocation><remarks/>
             <param name='axle'>Zero-based axle index (0 = front).</param>
             <param name='id'>The axle tunable identifier.</param>
             <param name='value'>The new tunable value.</param>
@@ -15134,7 +15251,7 @@
             
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(457)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(517)</sourceLocation><remarks/>
             <param name='axle'>Zero-based axle index (0 = front).</param>
             <param name='id'>The axle tunable identifier.</param>
             <param name='value'>The new tunable value.</param>
@@ -15142,27 +15259,27 @@
         <member name="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Applies a named handling preset (e.g. Sedan, Sports, Truck, Kart, Loader, Rover, LightTank, HeavyTank) and replicates every changed tunable, setting and COM offset.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(462)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(522)</sourceLocation><remarks/>
             <param name='feelName'>Name of the feel preset for the current vehicle type.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String)">
             <summary>Applies a named handling preset (e.g. Sedan, Sports, Truck, Kart, Loader, Rover, LightTank, HeavyTank) and replicates every changed tunable, setting and COM offset.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(462)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(522)</sourceLocation><remarks/>
             <param name='feelName'>Name of the feel preset for the current vehicle type.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Sets the body-space centre-of-mass offset in metres, re-solving suspension loads and replicating to clients.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(470)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(530)</sourceLocation><remarks/>
             <param name='offset'>Offset in body space (+X right, +Y forward, +Z up).</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetCentreOfMassOffset(Sansar.Vector)">
             <summary>Sets the body-space centre-of-mass offset in metres, re-solving suspension loads and replicating to clients.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(470)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(530)</sourceLocation><remarks/>
             <param name='offset'>Offset in body space (+X right, +Y forward, +Z up).</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetSetting(Sansar.Simulation.VehicleSetting,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">
@@ -15170,7 +15287,7 @@
             
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(483)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(543)</sourceLocation><remarks/>
             <param name='id'>The setting identifier.</param>
             <param name='value'>New integer/enum/boolean value.</param>
             <param name='axle'>Zero-based axle index for per-axle settings (default 0).</param>
@@ -15181,7 +15298,7 @@
             
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(483)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(543)</sourceLocation><remarks/>
             <param name='id'>The setting identifier.</param>
             <param name='value'>New integer/enum/boolean value.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
@@ -15191,7 +15308,7 @@
             
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(483)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(543)</sourceLocation><remarks/>
             <param name='id'>The setting identifier.</param>
             <param name='value'>New integer/enum/boolean value.</param>
         </member>
@@ -15200,7 +15317,7 @@
             
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(483)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(543)</sourceLocation><remarks/>
             <param name='id'>The setting identifier.</param>
             <param name='value'>New integer/enum/boolean value.</param>
             <param name='axle'>Zero-based axle index for per-axle settings (default 0).</param>
@@ -15208,54 +15325,54 @@
         <member name="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Switches between Native driver control and Script control.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(529)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(617)</sourceLocation><remarks/>
             <param name='mode'>Target <see cref='T:Sansar.Simulation.VehicleInputMode'/>.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetInputMode(Sansar.Simulation.VehicleInputMode)">
             <summary>Switches between Native driver control and Script control.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(529)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(617)</sourceLocation><remarks/>
             <param name='mode'>Target <see cref='T:Sansar.Simulation.VehicleInputMode'/>.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Applies script-driven control axes (effective when InputMode is Script) and replicates to clients.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(534)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(622)</sourceLocation><remarks/>
             <param name='input'>Control axes to apply.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetScriptInput(Sansar.Simulation.VehicleInput)">
             <summary>Applies script-driven control axes (effective when InputMode is Script) and replicates to clients.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(534)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(622)</sourceLocation><remarks/>
             <param name='input'>Control axes to apply.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Enables or disables sitting and driving this vehicle and replicates to clients.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(542)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(638)</sourceLocation><remarks/>
             <param name='enabled'>True to allow driving, false to lock.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetDrivable(System.Boolean)">
             <summary>Enables or disables sitting and driving this vehicle and replicates to clients.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(542)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(638)</sourceLocation><remarks/>
             <param name='enabled'>True to allow driving, false to lock.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.EjectDriver(System.Action{Sansar.Script.OperationCompleteEvent})">
-            <summary>Stands up and ejects the currently seated driver, returning chassis authority to the server.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(545)</sourceLocation><remarks/>
+            <summary>Stands up and ejects the currently seated driver, returning chassis authority to the server.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(641)</sourceLocation><remarks/>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.EjectDriver">
-            <summary>Stands up and ejects the currently seated driver, returning chassis authority to the server.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(545)</sourceLocation><remarks/>
+            <summary>Stands up and ejects the currently seated driver, returning chassis authority to the server.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(641)</sourceLocation><remarks/>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(551)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(647)</sourceLocation><remarks/>
             <param name='position'>Target world position in metres.</param>
             <param name='orientation'>Target world orientation quaternion.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
@@ -15264,21 +15381,42 @@
             <summary>Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(551)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(647)</sourceLocation><remarks/>
             <param name='position'>Target world position in metres.</param>
             <param name='orientation'>Target world orientation quaternion.</param>
+        </member>
+        <member name="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">
+            <summary>Resets pose and world velocity in one server step.</summary>
+            
+            
+            
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(654)</sourceLocation><remarks/>
+            <param name='position'>Target world position in metres.</param>
+            <param name='orientation'>Target world orientation quaternion.</param>
+            <param name='velocity'>World velocity in metres per second.</param>
+            <param name='handler'>Handler to be called when the event completes.</param>
+        </member>
+        <member name="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector)">
+            <summary>Resets pose and world velocity in one server step.</summary>
+            
+            
+            
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(654)</sourceLocation><remarks/>
+            <param name='position'>Target world position in metres.</param>
+            <param name='orientation'>Target world orientation quaternion.</param>
+            <param name='velocity'>World velocity in metres per second.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>Shows or hides the stock driver HUD and replicates to clients (equivalent to setting <see cref='P:Sansar.Simulation.VehicleComponent.ShowStockHud'/>).</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(556)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(659)</sourceLocation><remarks/>
             <param name='visible'>True to show the stock HUD, false to hide it.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetHudVisible(System.Boolean)">
             <summary>Shows or hides the stock driver HUD and replicates to clients (equivalent to setting <see cref='P:Sansar.Simulation.VehicleComponent.ShowStockHud'/>).</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(556)</sourceLocation><remarks/>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(659)</sourceLocation><remarks/>
             <param name='visible'>True to show the stock HUD, false to hide it.</param>
         </member>
         <member name="M:Sansar.Simulation.VehicleComponent.ToString">
@@ -15287,12 +15425,18 @@
         <member name="P:Sansar.Simulation.VehicleComponent.CentreOfMassOffset">
             <summary>Gets or sets the editable body-space centre-of-mass offset in metres.</summary>
         </member>
+        <member name="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector)">
+            <summary>Resets the vehicle to a world pose with a velocity in metres per second.</summary>
+        </member>
+        <member name="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">
+            <summary>Resets pose and velocity and reports completion on the server.</summary>
+        </member>
         <member name="M:Sansar.Simulation.VehicleComponent.SetType(Sansar.Simulation.VehicleDriveType)">
             <summary>Switches the vehicle's drive type while keeping its current wheel type (or picking the unique wheel type required by the drive type).</summary>
             <param name='drive'>Target <see cref='T:Sansar.Simulation.VehicleDriveType'/>.</param>
         </member>
         <member name="T:Sansar.Simulation.VehicleEventData">
-            <summary>Handler for vehicle events.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(559)</sourceLocation><remarks/>
+            <summary>Handler for vehicle events.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(662)</sourceLocation><remarks/>
         </member>
         <member name="P:Sansar.Simulation.VehicleEventData.EventType">
             <summary> The type of vehicle event that occurred.</summary><value/><remarks/>
@@ -15312,11 +15456,14 @@
         <member name="P:Sansar.Simulation.VehicleEventData.Speed">
             <summary> The vehicle's forward speed in m/s at the time of the event.</summary><value/><remarks/>
         </member>
+        <member name="P:Sansar.Simulation.VehicleEventData.SeatIndex">
+            <summary> Seat index for seat events: 0 for driver, 1..SeatCount-1 for passengers.</summary><value/><remarks/>
+        </member>
         <member name="M:Sansar.Simulation.VehicleEventData.ToString">
             <summary> A string representation of this object. </summary> <returns>A string representation of this object.</returns> <remarks>The format of this string may change between releases.</remarks>
         </member>
         <member name="T:Sansar.Simulation.VehicleContactState">
-            <summary>Per-contact (wheel or hover pad) state snapshot for a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(367)</sourceLocation><remarks/>
+            <summary>Per-contact (wheel or hover pad) state snapshot for a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(427)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleContactState.InContact">
             <summary>Whether the contact is touching a surface.</summary>
@@ -15337,7 +15484,7 @@
             <summary>Combined contact slip magnitude.</summary>
         </member>
         <member name="T:Sansar.Simulation.VehicleInput">
-            <summary>Generic driver or script control axes for a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(384)</sourceLocation><remarks/>
+            <summary>Generic driver or script control axes for a <see cref='T:Sansar.Simulation.VehicleComponent'/>.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsVehicleComponent.h(444)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.VehicleInput.Drive">
             <summary>Forward/reverse or thrust axis in [-1, 1].</summary>

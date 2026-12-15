@@ -232,7 +232,7 @@
             <td id="F:Sansar.Simulation.VehicleEventType.Airborne">
               <b>Airborne</b>
             </td>
-            <td>All vehicle contacts left the ground.</td>
+            <td>All contacts left the ground or the aircraft flew for half a second.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleEventType.All">
@@ -268,7 +268,7 @@
             <td id="F:Sansar.Simulation.VehicleEventType.Landed">
               <b>Landed</b>
             </td>
-            <td>At least one contact returned to the ground after being airborne.</td>
+            <td>Contact returned after flight or the aircraft sustained support for half a second.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.VehicleEventType.LeftWater">
@@ -287,6 +287,18 @@
               <b>PassengerExited</b>
             </td>
             <td>A passenger exited a passenger seat.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleEventType.Stalled">
+              <b>Stalled</b>
+            </td>
+            <td>The aircraft stalled.</td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.VehicleEventType.StallRecovered">
+              <b>StallRecovered</b>
+            </td>
+            <td>The aircraft recovered from a stall.</td>
           </tr>
         </table>
       </div>

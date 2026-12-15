@@ -141,6 +141,25 @@ tell you the current replacement. Known changes you may hit in older community c
 - `StreamChannel.AudioChannel1` — renamed to `StreamChannel.AudioChannel`.
 - `Vector.Up` (and friends) — obsolete in favor of `ObjectUp` etc.
 
+New in **48.1.0**:
+
+- Vehicle passengers: `VehicleComponent.SeatCount` (driver seat 0 included) and
+  `GetOccupant(seat)`, which returns null for an empty or invalid seat. Seat events
+  carry `VehicleEventData.SeatIndex`: 0 for the driver, 1 to `SeatCount - 1` for
+  passengers.
+- `VehicleComponent.ResetTo` overloads taking a world velocity, and
+  `ResetToWithVelocity`, which sets pose and velocity in one server step.
+- `VehicleComponent.EffectiveTopSpeed`: the solved level top speed in metres per
+  second.
+- Aircraft members: the `FixedWing` and `Rotor` drive types, the `Airframe` wheel
+  type, flight tunables (`StallSpeed`, `PitchRate`, `MaxLift` and others),
+  `VehicleSetting.FlightAssist` with `VehicleFlightAssist`, the `Stalled` and
+  `StallRecovered` events, and flight readouts (`Airspeed`, `Altitude`,
+  `VerticalSpeed`, `Throttle`, `HeightAboveGround`, `IsStalled`, `Support` with
+  `VehicleSupport`). Aircraft can't be authored or imported yet, and a vehicle
+  without an aircraft rig refuses the aircraft drive types, so treat these as
+  not yet usable.
+
 New since **47.10.0** (added in 47.11.0, 47.12.0 and 48.0.0):
 
 - Script HUDs: `ScenePrivate.Hud` (broadcast to all current players and late
