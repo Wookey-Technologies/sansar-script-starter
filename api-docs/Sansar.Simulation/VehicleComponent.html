@@ -256,6 +256,30 @@
           <div class="SubsectionBox">
             <table class="TypeMembers">
               <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Airspeed">Airspeed</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Air-relative speed in metres per second.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Altitude">Altitude</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Body origin height in world metres.</td>
+              </tr>
+              <tr valign="top">
                 <td>
                   <div>
                   </div>
@@ -322,6 +346,18 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.EffectiveTopSpeed">EffectiveTopSpeed</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Solved level top speed in metres per second.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.VehicleComponent.EngineRpm">EngineRpm</a>
                   </b>
                 </td>
@@ -329,6 +365,21 @@
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
                   </i>. Current engine RPM (0 for types without an engine).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.FlightAssist">FlightAssist</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/VehicleFlightAssist.html">VehicleFlightAssist</a>
+                  </i>. Aircraft flight assist mode.</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -341,6 +392,18 @@
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
                   </i>. Current transmission gear (0 = neutral or no gearbox, negative = reverse).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.HeightAboveGround">HeightAboveGround</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Clearance below the rest plane in metres, or -1 beyond probe range.</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -364,7 +427,7 @@
                 <td>
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
-                  </i>. True when all vehicle contacts are off the ground and not on water.</td>
+                  </i>. True for a flying aircraft or an unsupported Land vehicle out of water.</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -394,6 +457,18 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.IsStalled">IsStalled</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. True when the aircraft is stalled.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="../Sansar.Script/InstanceInterface.html#P:Sansar.Script.InstanceInterface.IsValid">IsValid</a>
                   </b>
                 </td>
@@ -415,6 +490,18 @@
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>
                   </i>. This VehicleComponent name, as specified in the editor.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.SeatCount">SeatCount</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Number of seats, including driver seat 0.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -454,6 +541,42 @@
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
                   </i>. Forward speed in metres per second (server prediction while a client drives).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Support">Support</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/VehicleSupport.html">VehicleSupport</a>
+                  </i>. Aircraft support at the last simulation step.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.Throttle">Throttle</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Signed, spooled thrust as a fraction of full power.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.VehicleComponent.VerticalSpeed">VerticalSpeed</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. World vertical speed in metres per second.</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -561,6 +684,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32)">GetOccupant</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>)<nobr> : <a href="../Sansar.Simulation/AgentPrivate.html">AgentPrivate</a></nobr><blockquote>Gets the occupant of a seat, or null for an empty or invalid seat.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting)">GetSetting</a>
                   </b>(<a href="../Sansar.Simulation/VehicleSetting.html">VehicleSetting</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Gets a discrete vehicle setting as an integer.</blockquote></td>
               </tr>
@@ -601,8 +734,48 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector)">ResetTo</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>)<blockquote>Resets the vehicle to a world pose with a velocity in metres per second.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent})">ResetTo</a>
                   </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">ResetTo</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Resets pose and velocity and reports completion on the server.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector)">ResetToWithVelocity</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>)<blockquote>Resets pose and world velocity in one server step.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">ResetToWithVelocity</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Resets pose and world velocity in one server step.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -841,6 +1014,40 @@
     <div class="Members" id="T:Sansar.Simulation.VehicleComponent:Members">
       <h2 class="Section" id="MemberDetails">Member Details</h2>
       <div class="SectionBox" id="_MemberDetails">
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Airspeed">Airspeed Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Airspeed:member">
+          <div class="msummary">Air-relative speed in metres per second.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Airspeed</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Airspeed:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Airspeed:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Airspeed:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Altitude">Altitude Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Altitude:member">
+          <div class="msummary">Body origin height in world metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Altitude</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Altitude:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Altitude:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Altitude:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String)">ApplyFeel Method</h3>
         <blockquote id="M:Sansar.Simulation.VehicleComponent.ApplyFeel(System.String):member">
           <div class="msummary">Applies a named handling preset (e.g. Sedan, Sports, Truck, Kart, Loader, Rover, LightTank, HeavyTank) and replicates every changed tunable, setting and COM offset.</div>
@@ -988,6 +1195,23 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.EffectiveTopSpeed">EffectiveTopSpeed Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.EffectiveTopSpeed:member">
+          <div class="msummary">Solved level top speed in metres per second.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>EffectiveTopSpeed</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.EffectiveTopSpeed:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.EffectiveTopSpeed:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.EffectiveTopSpeed:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.VehicleComponent.EjectDriver()">EjectDriver Method</h3>
         <blockquote id="M:Sansar.Simulation.VehicleComponent.EjectDriver():member">
           <div class="msummary">Stands up and ejects the currently seated driver, returning chassis authority to the server.</div>
@@ -1037,6 +1261,23 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.EngineRpm:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.FlightAssist">FlightAssist Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.FlightAssist:member">
+          <div class="msummary">Aircraft flight assist mode.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/VehicleFlightAssist.html">VehicleFlightAssist</a> <b>FlightAssist</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.FlightAssist:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.FlightAssist:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.FlightAssist:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1147,6 +1388,32 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32)">GetOccupant Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32):member">
+          <div class="msummary">Gets the occupant of a seat, or null for an empty or invalid seat.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/AgentPrivate.html">AgentPrivate</a> <b>GetOccupant</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> seatIndex)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32):Parameters">
+            <dl>
+              <dt>
+                <i>seatIndex</i>
+              </dt>
+              <dd>Zero for the driver, 1..SeatCount-1 for passengers.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.GetOccupant(System.Int32):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting)">GetSetting Method</h3>
         <blockquote id="M:Sansar.Simulation.VehicleComponent.GetSetting(Sansar.Simulation.VehicleSetting):member">
           <div class="msummary">Gets a discrete vehicle setting as an integer.</div>
@@ -1229,6 +1496,23 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.HeightAboveGround">HeightAboveGround Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.HeightAboveGround:member">
+          <div class="msummary">Clearance below the rest plane in metres, or -1 beyond probe range.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>HeightAboveGround</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.HeightAboveGround:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.HeightAboveGround:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.HeightAboveGround:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.VehicleComponent.InputMode">InputMode Property</h3>
         <blockquote id="P:Sansar.Simulation.VehicleComponent.InputMode:member">
           <div class="msummary">Current vehicle input routing mode.</div>
@@ -1248,7 +1532,7 @@
         </blockquote>
         <h3 id="P:Sansar.Simulation.VehicleComponent.IsAirborne">IsAirborne Property</h3>
         <blockquote id="P:Sansar.Simulation.VehicleComponent.IsAirborne:member">
-          <div class="msummary">True when all vehicle contacts are off the ground and not on water.</div>
+          <div class="msummary">True for a flying aircraft or an unsupported Land vehicle out of water.</div>
           <h2>Syntax</h2>
           <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsAirborne</b>  { get; }</div>
           <h4 class="Subsection">Value</h4>
@@ -1297,6 +1581,23 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.IsStalled">IsStalled Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.IsStalled:member">
+          <div class="msummary">True when the aircraft is stalled.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsStalled</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.IsStalled:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsStalled:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.IsStalled:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.VehicleComponent.Name">Name Property</h3>
         <blockquote id="P:Sansar.Simulation.VehicleComponent.Name:member">
           <div class="msummary">This VehicleComponent name, as specified in the editor.</div>
@@ -1340,6 +1641,43 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector)">ResetTo Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):member">
+          <div class="msummary">Resets the vehicle to a world pose with a velocity in metres per second.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ResetTo</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> orientation, <a href="../Sansar/Vector.html">Sansar.Vector</a> velocity)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>orientation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>velocity</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent})">ResetTo Method</h3>
         <blockquote id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent}):member">
           <div class="msummary">Reclaims server authority, zeros velocity, and teleports the vehicle to the specified world pose.</div>
@@ -1367,6 +1705,130 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">ResetTo Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Resets pose and velocity and reports completion on the server.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ResetTo</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> orientation, <a href="../Sansar/Vector.html">Sansar.Vector</a> velocity, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>orientation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>velocity</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetTo(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector)">ResetToWithVelocity Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):member">
+          <div class="msummary">Resets pose and world velocity in one server step.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ResetToWithVelocity</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> orientation, <a href="../Sansar/Vector.html">Sansar.Vector</a> velocity)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>Target world position in metres.</dd>
+              <dt>
+                <i>orientation</i>
+              </dt>
+              <dd>Target world orientation quaternion.</dd>
+              <dt>
+                <i>velocity</i>
+              </dt>
+              <dd>World velocity in metres per second.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent})">ResetToWithVelocity Method</h3>
+        <blockquote id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):member">
+          <div class="msummary">Resets pose and world velocity in one server step.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ResetToWithVelocity</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> orientation, <a href="../Sansar/Vector.html">Sansar.Vector</a> velocity, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>Target world position in metres.</dd>
+              <dt>
+                <i>orientation</i>
+              </dt>
+              <dd>Target world orientation quaternion.</dd>
+              <dt>
+                <i>velocity</i>
+              </dt>
+              <dd>World velocity in metres per second.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Handler to be called when the event completes.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ResetToWithVelocity(Sansar.Vector,Sansar.Quaternion,Sansar.Vector,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.SeatCount">SeatCount Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.SeatCount:member">
+          <div class="msummary">Number of seats, including driver seat 0.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>SeatCount</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.SeatCount:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.SeatCount:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.SeatCount:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -2021,6 +2483,40 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Support">Support Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Support:member">
+          <div class="msummary">Aircraft support at the last simulation step.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/VehicleSupport.html">VehicleSupport</a> <b>Support</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Support:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Support:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Support:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.Throttle">Throttle Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.Throttle:member">
+          <div class="msummary">Signed, spooled thrust as a fraction of full power.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Throttle</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.Throttle:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Throttle:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.Throttle:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.VehicleComponent.ToString()">ToString Method</h3>
         <blockquote id="M:Sansar.Simulation.VehicleComponent.ToString():member">
           <div class="msummary"> A string representation of this object. </div>
@@ -2032,6 +2528,23 @@
           <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ToString():Remarks">The format of this string may change between releases.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.VehicleComponent.ToString():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.VehicleComponent.VerticalSpeed">VerticalSpeed Property</h3>
+        <blockquote id="P:Sansar.Simulation.VehicleComponent.VerticalSpeed:member">
+          <div class="msummary">World vertical speed in metres per second.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>VerticalSpeed</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.VehicleComponent.VerticalSpeed:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.VerticalSpeed:Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.VehicleComponent.VerticalSpeed:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
