@@ -4428,20 +4428,22 @@
             <param name='persistent'>Optional, set to false to unsubscribe after one event.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions)">
-            <summary>Sets this player's script camera with temporary desktop cursor, lens and local-avatar follow options.</summary>
+            <summary>Sets this player's script camera with temporary desktop cursor, lens, local-avatar follow and heading-lock options.</summary>
             <param name="component">Camera to activate. Use ResetCamera to return to player view.</param>
             <param name="controlMode">Controls available while the camera is active.</param>
-            <param name="options">Options copied atomically, including nested follow and bounds settings.</param>
+            <param name="options">Options copied atomically, including nested follow, bounds and heading settings.</param>
             <exception cref="T:System.ArgumentNullException">component or options is null.</exception>
-            <exception cref="T:System.ArgumentException">Unknown mode/mask, or cursor/follow outside AgentControlOnly.</exception>
-            <exception cref="T:System.ArgumentOutOfRangeException">Any supplied XYZ is nonfinite, or enabled bounds are inverted.</exception>
+            <exception cref="T:System.ArgumentException">Unknown mode/mask, cursor/follow outside AgentControlOnly, or heading lock outside AgentControlOnly/FullControl.</exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">Any supplied XYZ is nonfinite, enabled bounds are inverted, or Fixed heading has zero horizontal length.</exception>
             <exception cref="T:System.NotSupportedException">Requested options lack complete negotiated viewer support.</exception>
             <remarks>Empty options use the released two-argument route. All validation precedes sending or selection changes.
-            Cursor/lens require SupportsScriptCameraPlayMode; follow additionally requires SupportsScriptCameraFollow.
-            Subscribe to InputModeChanged before reading InputMode and activate only in Desktop mode.
+            Cursor/lens require SupportsScriptCameraPlayMode; follow additionally requires SupportsScriptCameraFollow;
+            heading lock additionally requires SupportsScriptCameraHeading.
+            Subscribe to InputModeChanged before reading InputMode and activate desktop-only options (cursor/follow) only in Desktop mode.
             GetActiveCamera reports requested selection, not an acknowledgement. Identical canonical snapshots are idempotent.
             <code lang="C#" src="examples/ScriptCameraPlayModeExample.cs"/>
-            <code lang="C#" src="examples/ScriptCameraFollowExample.cs"/></remarks>
+            <code lang="C#" src="examples/ScriptCameraFollowExample.cs"/>
+            <code lang="C#" src="examples/ScriptCameraHeadingExample.cs"/></remarks>
         </member>
         <member name="P:Sansar.Simulation.Client.InVrAndHandsActive">
             <summary>Retrieves whether or not this Client is using a VR headset and using hand tracking controllers currently.</summary>
@@ -4456,6 +4458,11 @@
             <remarks>Requires complete play mode and follow runtimes. Wait for Desktop input mode before activation.</remarks>
             <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(131)</sourceLocation>
         </member>
+        <member name="P:Sansar.Simulation.Client.SupportsScriptCameraHeading">
+            <summary>Whether this viewer supports script-camera avatar heading lock, including activation v3.</summary>
+            <remarks>Requires complete play mode and heading runtimes.</remarks>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(132)</sourceLocation>
+        </member>
         <member name="P:Sansar.Simulation.Client.InputMode">
             <summary>The actual headset presentation mode; Unknown until the viewer reports it.</summary>
             <remarks>Subscribe to InputModeChanged before reading. Desktop aiming does not imply VR.</remarks>
@@ -4465,13 +4472,13 @@
             <summary> Returns the <see cref='T:Sansar.Simulation.UI' /> for this instance. </summary>
             <returns>The <see cref='T:Sansar.Simulation.UI' /> for this instance</returns>
             <remarks>The <see cref='T:Sansar.Simulation.UI' /> for this instance.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(156)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(157)</sourceLocation>
         </member>
         <member name="P:Sansar.Simulation.Client.AgentInfo">
             <summary> Returns the <see cref='T:Sansar.Simulation.AgentInfo' /> for this instance. </summary>
             <returns>The <see cref='T:Sansar.Simulation.AgentInfo' /> for this instance</returns>
             <remarks>The <see cref='T:Sansar.Simulation.AgentInfo' /> holds information about an agent. </remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(145)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(146)</sourceLocation>
         </member>
         <member name="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean)">
             <summary>Subscribes to InputModeChanged Events.</summary><sourceLocation>DistributeEvent::writeSubscribe line 180</sourceLocation><remarks /><returns>An <see cref='T:Sansar.Script.IEventSubscription' /> that can be used to cancel the subscription.</returns><seealso cref='T:Sansar.Simulation.InputModeChangedData'/><seealso cref='T:Sansar.Script.IEventSubscription'/>
@@ -4506,7 +4513,7 @@
             
             
             <remarks>The agent will be set to the specified position facing the given forward direction. Note that avatars always remain upright so the Z component of the forward vector will be ignored.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(146)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(147)</sourceLocation>
             <param name='position'>The teleport destination position.</param>
             <param name='forward'>The teleport destination forward direction.</param>
         </member>
@@ -4516,7 +4523,7 @@
             </summary>
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(147)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(148)</sourceLocation>
             <param name='spawnPointName'>The name of the target spawn point in the destination.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.TeleportToUri(System.String)">
@@ -4525,7 +4532,7 @@
             </summary>
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(152)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(153)</sourceLocation>
             <param name='sansarUri'>The URI to teleport to.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.TeleportToLocation(System.String,System.String)">
@@ -4535,7 +4542,7 @@
             
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(148)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(149)</sourceLocation>
             <param name='avatarId'>The <see cref='P:Sansar.Simulation.SceneInfo.AvatarId'/> of the destination creator.</param>
             <param name='locationHandle'>The <see cref='P:Sansar.Simulation.SceneInfo.LocationHandle'/> of the destination.</param>
         </member>
@@ -4547,7 +4554,7 @@
             
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(149)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(150)</sourceLocation>
             <param name='avatarId'>The <see cref='P:Sansar.Simulation.SceneInfo.AvatarId'/> of the destination creator.</param>
             <param name='locationHandle'>The <see cref='P:Sansar.Simulation.SceneInfo.LocationHandle'/> of the destination.</param>
             <param name='spawnPointName'>The name of the target spawn point in the destination.</param>
@@ -4558,7 +4565,7 @@
             </summary>
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(150)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(151)</sourceLocation>
             <param name='returnSpawnPointName'>When returning to the world from the lookbook, this spawn point will be used</param>
         </member>
         <member name="M:Sansar.Simulation.Client.TeleportToLookbook">
@@ -4567,7 +4574,7 @@
             </summary>
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(150)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(151)</sourceLocation>
         </member>
         <member name="M:Sansar.Simulation.Client.TeleportToCharacterEditor(System.String)">
             <summary>
@@ -4575,7 +4582,7 @@
             </summary>
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(151)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(152)</sourceLocation>
             <param name='returnSpawnPointName'>When returning to the world from the character editor, this spawn point will be used</param>
         </member>
         <member name="M:Sansar.Simulation.Client.TeleportToCharacterEditor">
@@ -4584,14 +4591,14 @@
             </summary>
             
             <remarks>Teleports may be throttled.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(151)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(152)</sourceLocation>
         </member>
         <member name="M:Sansar.Simulation.Client.OpenStoreListing(System.Guid)">
             <summary>
             Opens the product's Store page.
             </summary>
             <remarks />
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(153)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(154)</sourceLocation>
             <param name='productId'>A product ID from a Sansar store listing.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.OpenUserStore(System.String)">
@@ -4599,7 +4606,7 @@
             Opens the user's Store page.
             </summary>
             <remarks />
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(154)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(155)</sourceLocation>
             <param name='creatorHandle'>Creator handle: Creator's handle Sansar store.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.OpenQuestCharacterDialog(Sansar.Simulation.QuestCharacter)">
@@ -4607,7 +4614,7 @@
             Opens the quest dialog for a character.
             </summary>
             <remarks />
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(155)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(156)</sourceLocation>
             <param name='character'>The character to open the quest dialog for.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.VibrationPulse(Sansar.Simulation.ControlPointType,System.Single,System.Single)">
@@ -4636,29 +4643,29 @@
         <member name="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent)">
             <summary>Sets the active camera for this Client.</summary>
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(176)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(177)</sourceLocation>
             <param name='component'>The camera component to set </param>
         </member>
         <member name="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode)">
             <summary>Sets the active camera for this Client.</summary>
             
             
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(177)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(178)</sourceLocation>
             <param name='component'>The camera component to set </param>
             <param name='controlMode'>The script camera control mode to set </param>
         </member>
         <member name="M:Sansar.Simulation.Client.GetActiveCamera">
             <summary> Returns the active camera for this instance. </summary>
             <returns>The active camera for this instance</returns>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(182)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(184)</sourceLocation>
         </member>
         <member name="M:Sansar.Simulation.Client.ResetCamera">
             <summary>Resets the active camera for this Client to the system default</summary>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(183)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(185)</sourceLocation>
         </member>
         <member name="M:Sansar.Simulation.Client.CaptureImage(Sansar.Simulation.CameraComponent)">
             <summary>Take a image from the camera point of view</summary>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(184)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(186)</sourceLocation>
         </member>
         <member name="M:Sansar.Simulation.Client.ShowTutorialHint(Sansar.Simulation.TutorialHint,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>
@@ -4666,7 +4673,7 @@
             </summary>
             
             <remarks></remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(189)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(191)</sourceLocation>
             <param name='hint'>The hint to show.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
@@ -4676,7 +4683,7 @@
             </summary>
             
             <remarks></remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(189)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(191)</sourceLocation>
             <param name='hint'>The hint to show.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.ShowTutorialHint(Sansar.Simulation.TutorialHint,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">
@@ -4686,7 +4693,7 @@
             
             
             <remarks></remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(190)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(192)</sourceLocation>
             <param name='hint'>The hint to show.</param>
             <param name='variant'>Optional variant of the hint to show.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
@@ -4698,7 +4705,7 @@
             
             
             <remarks></remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(190)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(192)</sourceLocation>
             <param name='hint'>The hint to show.</param>
             <param name='variant'>Optional variant of the hint to show.</param>
         </member>
@@ -4707,7 +4714,7 @@
             Clears any scripted tutorial hint being shown to the player
             </summary>
             <remarks></remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(191)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(193)</sourceLocation>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.ClearTutorialHint">
@@ -4715,7 +4722,7 @@
             Clears any scripted tutorial hint being shown to the player
             </summary>
             <remarks></remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(191)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(193)</sourceLocation>
         </member>
         <member name="M:Sansar.Simulation.Client.EnableAutomaticTutorialHints(System.Boolean,System.Action{Sansar.Script.OperationCompleteEvent})">
             <summary>
@@ -4723,7 +4730,7 @@
             </summary>
             
             <remarks> If the user has disabled hints in the settings menu, enabling them from script will have no effect.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(194)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(196)</sourceLocation>
             <param name='enabled'>Enabled state of automatic hints.</param>
             <param name='handler'>Handler to be called when the event completes.</param>
         </member>
@@ -4733,7 +4740,7 @@
             </summary>
             
             <remarks> If the user has disabled hints in the settings menu, enabling them from script will have no effect.</remarks>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(194)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(196)</sourceLocation>
             <param name='enabled'>Enabled state of automatic hints.</param>
         </member>
         <member name="M:Sansar.Simulation.Client.ToString">
@@ -4765,11 +4772,23 @@
         <member name="F:Sansar.Simulation.ScriptCameraFollowAxes.All">
             <summary>All three world axes.</summary>
         </member>
+        <member name="T:Sansar.Simulation.ScriptCameraAgentHeadingMode">
+            <summary>How the local avatar's horizontal heading is controlled while a script camera is active.</summary>
+        </member>
+        <member name="F:Sansar.Simulation.ScriptCameraAgentHeadingMode.Free">
+            <summary>Preserves the user's normal facing setting (default).</summary>
+        </member>
+        <member name="F:Sansar.Simulation.ScriptCameraAgentHeadingMode.FaceCamera">
+            <summary>Avatar stays upright and faces the script camera's horizontal forward; movement strafes relative to the camera.</summary>
+        </member>
+        <member name="F:Sansar.Simulation.ScriptCameraAgentHeadingMode.Fixed">
+            <summary>Avatar stays upright and faces a fixed horizontal world-space forward direction; movement strafes relative to the camera.</summary>
+        </member>
         <member name="T:Sansar.Simulation.ScriptCameraOptions">
-            <summary>Temporary per-player desktop camera options, snapshotted on activation.</summary>
+            <summary>Temporary per-player script camera options, snapshotted on activation.</summary>
         </member>
         <member name="M:Sansar.Simulation.ScriptCameraOptions.#ctor">
-            <summary>Creates options with cursor, lens and follow disabled.</summary>
+            <summary>Creates options with cursor, lens, follow and heading lock disabled.</summary>
         </member>
         <member name="P:Sansar.Simulation.ScriptCameraOptions.FreeDesktopCursor">
             <summary>Gets or sets free desktop cursor and held-hand aiming; default false. Requires AgentControlOnly.</summary>
@@ -4779,6 +4798,24 @@
         </member>
         <member name="P:Sansar.Simulation.ScriptCameraOptions.Follow">
             <summary>Gets or sets local-avatar world-axis follow; null or Axes None disables it. Default null.</summary>
+        </member>
+        <member name="P:Sansar.Simulation.ScriptCameraOptions.AgentHeading">
+            <summary>Gets or sets local-avatar yaw-only heading lock; null or Mode Free preserves the user's normal facing setting. Default null.</summary>
+        </member>
+        <member name="T:Sansar.Simulation.ScriptCameraAgentHeadingSettings">
+            <summary>Local-avatar yaw-only heading lock settings while a script camera is active.</summary>
+            <remarks>Avatars stay upright (Z and W of Forward are ignored). Values are copied at activation;
+            changing this object later has no effect. FaceCamera and Fixed require AgentControlOnly or FullControl.
+            In VR, only body/locomotion yaw is locked; HMD head tracking and room-scale view keep working.</remarks>
+        </member>
+        <member name="M:Sansar.Simulation.ScriptCameraAgentHeadingSettings.#ctor">
+            <summary>Creates unlocked heading settings (Mode Free, Forward zero).</summary>
+        </member>
+        <member name="P:Sansar.Simulation.ScriptCameraAgentHeadingSettings.Mode">
+            <summary>Gets or sets the heading mode; default Free. FaceCamera and Fixed require AgentControlOnly or FullControl.</summary>
+        </member>
+        <member name="P:Sansar.Simulation.ScriptCameraAgentHeadingSettings.Forward">
+            <summary>Gets or sets the world-space forward direction used when Mode is Fixed; Z and W are ignored. Finite XYZ are required; when Mode is Fixed, horizontal (XY) length must be nonzero.</summary>
         </member>
         <member name="T:Sansar.Simulation.ScriptCameraFollowSettings">
             <summary>Local-player follow settings in world meters, independent of avatar rotation and scale.</summary>
@@ -8056,7 +8093,7 @@
             <summary>An invalid control point.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/QuestApis/../CsAgent.h(58)</sourceLocation>
         </member>
         <member name="T:Sansar.Simulation.MediaAction">
-            <summary>Special actions to perform on media surfaces with SetMediaAction</summary><sourceLocation>App/Libraries\RegionCommon/ScriptInterfaces.h(65)</sourceLocation><remarks/>
+            <summary>Special actions to perform on media surfaces with SetMediaAction</summary><sourceLocation>App/Libraries\RegionCommon/ScriptInterfaces.h(76)</sourceLocation><remarks/>
         </member>
         <member name="F:Sansar.Simulation.MediaAction.Invalid">
             <summary>Invalid action.</summary>
@@ -8151,7 +8188,17 @@
             <summary> Fired when the command is released. </summary>
         </member>
         <member name="F:Sansar.Simulation.CommandAction.All">
-            <summary> A combination of all other values. </summary>
+            <summary> A combination of Pressed and Released. Does not include Held. </summary>
+        </member>
+        <member name="F:Sansar.Simulation.CommandAction.Held">
+            <summary> Opt-in desktop cursor targeting updates while the command is held.
+            Emits one initial update per desktop hold (subject to the 20 Hz / 50 ms per-client rate limit)
+            and subsequent updates only when the desktop target or miss ray direction changes.
+            When no collider is hit (TargetingComponent == ComponentId.Invalid), TargetingNormal is Vector.Zero,
+            TargetingOrigin is the ray origin, and TargetingPosition is a point 1000 m along the ray direction
+            (Pressed and Released retain their zero-position miss convention).
+            Stops on release, focus loss, subscription cancellation, or player leave.
+            VR and gamepad inputs are unchanged and do not emit Held updates. </summary>
         </member>
         <member name="T:Sansar.Simulation.CameraControlMode">
             <summary>Type of camera mode a user is in.</summary><sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(41)</sourceLocation><remarks/>
@@ -11409,7 +11456,7 @@
         </member>
         <member name="T:Sansar.Simulation.TwitchData">
             <summary>Twitch events are generated in response to twitch stream interaction.</summary>
-            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(227)</sourceLocation>
+            <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(229)</sourceLocation>
             <remarks/>
         </member>
         <member name="P:Sansar.Simulation.TwitchData.EventType">
@@ -11425,7 +11472,7 @@
             <summary> A string representation of this object. </summary> <returns>A string representation of this object.</returns> <remarks>The format of this string may change between releases.</remarks>
         </member>
         <member name="T:Sansar.Simulation.CommandData">
-            <summary>Command events are generated by the client when input events occur.</summary> <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(280)</sourceLocation>
+            <summary>Command events are generated by the client when input events occur.</summary> <sourceLocation>C:\localDev\sansar\Code\App\Libraries\SimulationScriptApi/CsClient.h(295)</sourceLocation>
             <remarks>
             <list type="table"><listheader><term>Command</term><description>Default Key Binding</description></listheader>
             <item><term>Trigger</term><description>Left Mouse Button</description></item>
@@ -11449,6 +11496,19 @@
             axes generate digital press/release events at half deflection, not continuous analog values.
             Sources holding the same keypad command are combined: the first source sends Pressed and the
             last source to release sends Released, retaining the first source's ControlPoint.</para>
+            <para>Subscribe with <see cref="F:Sansar.Simulation.CommandAction.Held"/> (for example, <c>CommandAction.All | CommandAction.Held</c>)
+            to receive desktop cursor targeting updates while the command is held. Each desktop hold emits one initial
+            <see cref="F:Sansar.Simulation.CommandAction.Held"/> update (subject to the 20 Hz / 50 ms per-client rate limit) and subsequent
+            updates only when the desktop target or ray direction changes, carrying no hand smoothing. When the cursor
+            ray hits no collider (<c>TargetingComponent == ComponentId.Invalid</c>), <see cref="F:Sansar.Simulation.CommandAction.Held"/>
+            reports <c>TargetingNormal == Vector.Zero</c>, <c>TargetingOrigin</c> at the ray origin, and
+            <c>TargetingPosition</c> at a point 1000 m along the ray direction so
+            <c>(TargetingPosition - TargetingOrigin).Normalized()</c> gives the aim direction;
+            <see cref="F:Sansar.Simulation.CommandAction.Pressed"/> and <see cref="F:Sansar.Simulation.CommandAction.Released"/> retain their existing miss
+            convention (<c>TargetingPosition == Vector.Zero</c>). Updates stop on release, focus loss, subscription
+            cancellation, or player leave. <see cref="F:Sansar.Simulation.CommandAction.All"/> continues to mean
+            <see cref="F:Sansar.Simulation.CommandAction.Pressed"/> and <see cref="F:Sansar.Simulation.CommandAction.Released"/> only. VR and gamepad
+            behaviour is unchanged and does not emit <see cref="F:Sansar.Simulation.CommandAction.Held"/> updates.</para>
             <para>An example script for handling client commands:</para>
             <example>
             <code lang="C#" src="examples/CommandExample.cs"/>

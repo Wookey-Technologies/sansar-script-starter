@@ -299,6 +299,18 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsScriptCameraHeading">SupportsScriptCameraHeading</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this viewer supports script-camera avatar heading lock, including activation v3.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.Client.SupportsScriptCameraPlayMode">SupportsScriptCameraPlayMode</a>
                   </b>
                 </td>
@@ -478,7 +490,7 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions)">SetActiveCamera</a>
-                  </b>(<a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a>, <a href="../Sansar.Simulation/ScriptCameraControlMode.html">ScriptCameraControlMode</a>, <a href="../Sansar.Simulation/ScriptCameraOptions.html">ScriptCameraOptions</a>)<blockquote>Sets this player's script camera with temporary desktop cursor, lens and local-avatar follow options.</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a>, <a href="../Sansar.Simulation/ScriptCameraControlMode.html">ScriptCameraControlMode</a>, <a href="../Sansar.Simulation/ScriptCameraOptions.html">ScriptCameraOptions</a>)<blockquote>Sets this player's script camera with temporary desktop cursor, lens, local-avatar follow and heading-lock options.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1116,7 +1128,7 @@
         </blockquote>
         <h3 id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions)">SetActiveCamera Method</h3>
         <blockquote id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):member">
-          <div class="msummary">Sets this player's script camera with temporary desktop cursor, lens and local-avatar follow options.</div>
+          <div class="msummary">Sets this player's script camera with temporary desktop cursor, lens, local-avatar follow and heading-lock options.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetActiveCamera</b> (<a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a> component, <a href="../Sansar.Simulation/ScriptCameraControlMode.html">ScriptCameraControlMode</a> controlMode, <a href="../Sansar.Simulation/ScriptCameraOptions.html">ScriptCameraOptions</a> options)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -1133,7 +1145,7 @@
               <dt>
                 <i>options</i>
               </dt>
-              <dd>Options copied atomically, including nested follow and bounds settings.</dd>
+              <dd>Options copied atomically, including nested follow, bounds and heading settings.</dd>
             </dl>
           </blockquote>
           <h4 class="Subsection">Exceptions</h4>
@@ -1153,13 +1165,13 @@
                 <td>
                   <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
                 </td>
-                <td>Unknown mode/mask, or cursor/follow outside AgentControlOnly.</td>
+                <td>Unknown mode/mask, cursor/follow outside AgentControlOnly, or heading lock outside AgentControlOnly/FullControl.</td>
               </tr>
               <tr valign="top">
                 <td>
                   <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentOutOfRangeException">ArgumentOutOfRangeException</a>
                 </td>
-                <td>Any supplied XYZ is nonfinite, or enabled bounds are inverted.</td>
+                <td>Any supplied XYZ is nonfinite, enabled bounds are inverted, or Fixed heading has zero horizontal length.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1171,8 +1183,9 @@
           </blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):Remarks">Empty options use the released two-argument route. All validation precedes sending or selection changes.
-            Cursor/lens require SupportsScriptCameraPlayMode; follow additionally requires SupportsScriptCameraFollow.
-            Subscribe to InputModeChanged before reading InputMode and activate only in Desktop mode.
+            Cursor/lens require SupportsScriptCameraPlayMode; follow additionally requires SupportsScriptCameraFollow;
+            heading lock additionally requires SupportsScriptCameraHeading.
+            Subscribe to InputModeChanged before reading InputMode and activate desktop-only options (cursor/follow) only in Desktop mode.
             GetActiveCamera reports requested selection, not an acknowledgement. Identical canonical snapshots are idempotent.
             <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
  * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
@@ -1361,6 +1374,49 @@ public class LocalPlayerCameraFollow : SceneObjectScript
                 Follow = follow
             });
         view.Requested = true;
+    }
+}
+</pre></td></tr></table><table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
+ * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
+ */
+using Sansar;
+using Sansar.Script;
+using Sansar.Simulation;
+
+public class ScriptCameraHeadingExample : SceneObjectScript
+{
+    public CameraComponent StationCamera;
+
+    public override void Init()
+    {
+        ScenePrivate.User.Subscribe(User.AddUser, data =&gt; ApplyHeadingLock(ScenePrivate.FindAgent(data.User)));
+        foreach (AgentPrivate agent in ScenePrivate.GetAgents()) ApplyHeadingLock(agent);
+    }
+
+    private void ApplyHeadingLock(AgentPrivate agent)
+    {
+        if (agent == null || StationCamera == null || !agent.Client.SupportsScriptCameraHeading) return;
+
+#if SCRIPT_CAMERA_FIXED_HEADING
+        // Lock avatar heading to a fixed world-space forward (+X for a side-scroller).
+        var heading = new ScriptCameraAgentHeadingSettings
+        {
+            Mode = ScriptCameraAgentHeadingMode.Fixed,
+            Forward = new Vector(1, 0, 0)
+        };
+#else
+        // Keep the avatar upright and facing the script camera's horizontal forward;
+        // back walks backwards and left/right strafe without turning.
+        var heading = new ScriptCameraAgentHeadingSettings
+        {
+            Mode = ScriptCameraAgentHeadingMode.FaceCamera
+        };
+#endif
+        agent.Client.SetActiveCamera(StationCamera, ScriptCameraControlMode.AgentControlOnly,
+            new ScriptCameraOptions
+            {
+                AgentHeading = heading
+            });
     }
 }
 </pre></td></tr></table></div>
@@ -1921,6 +1977,22 @@ public class CameraShakeExample : SceneObjectScript
           <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:Remarks">Requires complete play mode and follow runtimes. Wait for Desktop input mode before activation.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsScriptCameraHeading">SupportsScriptCameraHeading Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsScriptCameraHeading:member">
+          <div class="msummary">Whether this viewer supports script-camera avatar heading lock, including activation v3.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsScriptCameraHeading</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraHeading:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraHeading:Remarks">Requires complete play mode and heading runtimes.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraHeading:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

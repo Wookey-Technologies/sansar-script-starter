@@ -69,7 +69,7 @@ in here — you do not need the Sansar client installed to write and validate sc
 | Hello world / first script | `examples/official/MyScripts/HelloWorld.cs`, `examples/official/SimpleScriptExample.cs`, guide "Getting started" |
 | Editor-configurable properties | `examples/snippets/PropertiesExampleScript.cs` (limit: 20 per script) |
 | Click interactions | `examples/official/InteractionExample.cs`, `examples/snippets/AddInteractionScript.cs` |
-| Keyboard/controller input | `examples/official/CommandExample.cs`, `examples/snippets/AllAgentsCommandScript.cs` |
+| Keyboard/controller input | `examples/official/CommandExample.cs`, `examples/snippets/AllAgentsCommandScript.cs`, `examples/official/CommandHeldExample.cs` (desktop cursor ray while held) |
 | Vehicle / seated driving input | guide "Vehicle / seated driving input", `api-docs/Sansar.Simulation/CommandData.html` |
 | Held-object input (guns, flashlights) | `examples/snippets/FlashlightScript.cs`, `examples/official/PewPewExample.cs` |
 | Moving objects (non-physics) | `examples/official/MoverExample1.cs`, `MoverExample2.cs`, `MoverExample3.cs`, `MoverExample4.cs` (separate translation/rotation easing), `examples/snippets/PatrolMoverScript.cs` |
@@ -85,12 +85,12 @@ in here — you do not need the Sansar client installed to write and validate sc
 | Script HUD (buttons, sliders, text, layouts) | `examples/official/HudExample.cs`, `HudButtonsExample.cs`, `examples/official/ScriptLibrary/HudToolkitDemo.cs` and the other `Hud*Demo.cs` files (each needs `HudKits.cs` from the same folder in the script project), `api-docs/Sansar.Simulation/HudService.html` |
 | Physics joints | `examples/official/JointComponentExample.cs`, `JointRuntimeExample.cs`, `api-docs/Sansar.Simulation/JointComponent.html` |
 | Ropes, chains, tethers | `examples/official/RopeComponentExample.cs`, `api-docs/Sansar.Simulation/RopeComponent.html` |
-| Vehicles | `examples/official/VehicleComponentExample.cs`, `examples/official/ScriptLibrary/Scene/VehicleBoostPad.cs`, `api-docs/Sansar.Simulation/VehicleComponent.html` |
+| Vehicles | `examples/official/VehicleComponentExample.cs`, `examples/official/ScriptLibrary/Scene/VehicleBoostPad.cs`, `ScriptLibrary/Scene/AirRaceGate.cs` (aircraft lap timer), `api-docs/Sansar.Simulation/VehicleComponent.html` |
 | Water | `examples/official/WaterExample.cs`, `WaterLab.cs`, `WaterLookZoneExample.cs`, `api-docs/Sansar.Simulation/WaterProperties.html` |
 | Weather and atmosphere | `examples/official/AtmosphereExample.cs`, `PrecipitationExample.cs`, `LightningStrikeExample.cs`, `SurfaceWetnessExample.cs`, `WeatherSoundExample.cs` |
 | Combat (damage, projectiles) | `examples/official/CombatTurretExample.cs`, `api-docs/Sansar.Simulation/Combat.html` |
 | Attaching objects to objects or avatars | `examples/official/ObjectAttachmentExample.cs`, `AvatarAttachmentExample.cs`, `api-docs/Sansar.Simulation/AttachOptions.html` |
-| Script camera | `examples/official/ScriptCameraFollowExample.cs`, `ScriptCameraPlayModeExample.cs` |
+| Script camera | `examples/official/ScriptCameraFollowExample.cs`, `ScriptCameraPlayModeExample.cs`, `ScriptCameraHeadingExample.cs` (avatar heading lock) |
 | Shared media playback | `examples/official/MediaPlayerExample.cs` |
 | VR or desktop input mode | `examples/official/ClientInputModeExample.cs` |
 | Mesh render scale and stretch | `examples/official/MeshRenderScaleExample.cs`, `MeshRenderStretchToHitExample.cs` |
