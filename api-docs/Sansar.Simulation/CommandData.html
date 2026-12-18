@@ -285,6 +285,19 @@
             axes generate digital press/release events at half deflection, not continuous analog values.
             Sources holding the same keypad command are combined: the first source sends Pressed and the
             last source to release sends Released, retaining the first source's ControlPoint.</p>
+        <p>Subscribe with <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Held">CommandAction.Held</a> (for example, <tt>CommandAction.All | CommandAction.Held</tt>)
+            to receive desktop cursor targeting updates while the command is held. Each desktop hold emits one initial
+            <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Held">CommandAction.Held</a> update (subject to the 20 Hz / 50 ms per-client rate limit) and subsequent
+            updates only when the desktop target or ray direction changes, carrying no hand smoothing. When the cursor
+            ray hits no collider (<tt>TargetingComponent == ComponentId.Invalid</tt>), <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Held">CommandAction.Held</a>
+            reports <tt>TargetingNormal == Vector.Zero</tt>, <tt>TargetingOrigin</tt> at the ray origin, and
+            <tt>TargetingPosition</tt> at a point 1000 m along the ray direction so
+            <tt>(TargetingPosition - TargetingOrigin).Normalized()</tt> gives the aim direction;
+            <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Pressed">CommandAction.Pressed</a> and <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Released">CommandAction.Released</a> retain their existing miss
+            convention (<tt>TargetingPosition == Vector.Zero</tt>). Updates stop on release, focus loss, subscription
+            cancellation, or player leave. <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.All">CommandAction.All</a> continues to mean
+            <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Pressed">CommandAction.Pressed</a> and <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Released">CommandAction.Released</a> only. VR and gamepad
+            behaviour is unchanged and does not emit <a href="../Sansar.Simulation/CommandAction.html#F:Sansar.Simulation.CommandAction.Held">CommandAction.Held</a> updates.</p>
         <p>An example script for handling client commands:</p>
         <table class="CodeExampleTable">
           <tr>

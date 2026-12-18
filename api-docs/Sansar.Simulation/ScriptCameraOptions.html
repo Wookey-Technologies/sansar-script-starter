@@ -212,7 +212,7 @@
       </p>
     </div>
     <h1 class="PageTitle" id="T:Sansar.Simulation.ScriptCameraOptions">ScriptCameraOptions  Class</h1>
-    <p class="Summary" id="T:Sansar.Simulation.ScriptCameraOptions:Summary">Temporary per-player desktop camera options, snapshotted on activation.</p>
+    <p class="Summary" id="T:Sansar.Simulation.ScriptCameraOptions:Summary">Temporary per-player script camera options, snapshotted on activation.</p>
     <div>
       <h2>Syntax</h2>
       <div class="Signature" id="T:Sansar.Simulation.ScriptCameraOptions:Signature">[Sansar.Script.Interface]<br />public sealed class  <b>ScriptCameraOptions</b></div>
@@ -246,7 +246,7 @@
                       <a href="#C:Sansar.Simulation.ScriptCameraOptions()">ScriptCameraOptions</a>
                     </b>()</div>
                 </td>
-                <td>Creates options with cursor, lens and follow disabled.</td>
+                <td>Creates options with cursor, lens, follow and heading lock disabled.</td>
               </tr>
             </table>
           </div>
@@ -255,6 +255,21 @@
         <div class="SectionBox" id="Public Properties">
           <div class="SubsectionBox">
             <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.ScriptCameraOptions.AgentHeading">AgentHeading</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/ScriptCameraAgentHeadingSettings.html">ScriptCameraAgentHeadingSettings</a>
+                  </i>. Gets or sets local-avatar yaw-only heading lock; null or Mode Free preserves the user's normal facing setting. Default null.</td>
+              </tr>
               <tr valign="top">
                 <td>
                   <div>
@@ -310,7 +325,7 @@
       <div class="SectionBox" id="_MemberDetails">
         <h3 id="C:Sansar.Simulation.ScriptCameraOptions()">ScriptCameraOptions Constructor</h3>
         <blockquote id="C:Sansar.Simulation.ScriptCameraOptions():member">
-          <div class="msummary">Creates options with cursor, lens and follow disabled.</div>
+          <div class="msummary">Creates options with cursor, lens, follow and heading lock disabled.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public  <b>ScriptCameraOptions</b> ()</div>
           <h2 class="Section">Remarks</h2>
@@ -319,6 +334,24 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="C:Sansar.Simulation.ScriptCameraOptions():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.ScriptCameraOptions.AgentHeading">AgentHeading Property</h3>
+        <blockquote id="P:Sansar.Simulation.ScriptCameraOptions.AgentHeading:member">
+          <div class="msummary">Gets or sets local-avatar yaw-only heading lock; null or Mode Free preserves the user's normal facing setting. Default null.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/ScriptCameraAgentHeadingSettings.html">ScriptCameraAgentHeadingSettings</a> <b>AgentHeading</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.ScriptCameraOptions.AgentHeading:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.ScriptCameraOptions.AgentHeading:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.ScriptCameraOptions.AgentHeading:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

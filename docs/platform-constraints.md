@@ -141,6 +141,36 @@ tell you the current replacement. Known changes you may hit in older community c
 - `StreamChannel.AudioChannel1` — renamed to `StreamChannel.AudioChannel`.
 - `Vector.Up` (and friends) — obsolete in favor of `ObjectUp` etc.
 
+New in **48.2.0**:
+
+- Script camera heading lock: `ScriptCameraOptions.AgentHeading` takes a
+  `ScriptCameraAgentHeadingSettings` (`Mode`, `Forward`). With
+  `ScriptCameraAgentHeadingMode.FaceCamera` the avatar faces the camera's
+  horizontal forward; with `Fixed` it faces a fixed horizontal world `Forward`
+  (XY length must be nonzero). Movement then strafes relative to the camera
+  instead of turning the avatar. `Free` or null keeps the user's normal facing.
+  Yaw only: avatars stay upright, and in VR only body/locomotion yaw is locked.
+  It needs `ScriptCameraControlMode.AgentControlOnly` or `FullControl`, and
+  `Client.SupportsScriptCameraHeading`; check that flag before relying on it.
+  See `examples/official/ScriptCameraHeadingExample.cs`.
+- `CommandAction.Held`: opt in (for example `CommandAction.All |
+  CommandAction.Held`) to receive desktop cursor-ray updates while a command is
+  held: one when the hold starts, then only when the target or ray direction
+  changes, at most 20 Hz per client. On a miss, `TargetingComponent` is
+  `ComponentId.Invalid` and `TargetingPosition` is 1000 m along the ray, so
+  `(TargetingPosition - TargetingOrigin).Normalized()` is the aim direction.
+  Desktop only: VR and gamepad never send `Held`. `CommandAction.All` still
+  means `Pressed | Released`, so existing scripts get no extra events. See
+  `examples/official/CommandHeldExample.cs`.
+- Aircraft are usable. Planes and helicopters can now be imported and built,
+  so the 48.1.0 aircraft members (below) have something to act on. There are no
+  new aircraft API members in 48.2.0. Use `SetType(VehicleDriveType.Rotor,
+  VehicleWheelType.Airframe)` to fly a rig with both wings and a main rotor as a
+  helicopter, and `FixedWing` to switch back; aircraft always use `Airframe`.
+  Tunables are SI (m/s, rad/s, newtons) even where the editor shows km/h or
+  degrees. `examples/official/ScriptLibrary/Scene/AirRaceGate.cs` is a ring-gate
+  lap timer for planes.
+
 New in **48.1.0**:
 
 - Vehicle passengers: `VehicleComponent.SeatCount` (driver seat 0 included) and
@@ -156,9 +186,8 @@ New in **48.1.0**:
   `VehicleSetting.FlightAssist` with `VehicleFlightAssist`, the `Stalled` and
   `StallRecovered` events, and flight readouts (`Airspeed`, `Altitude`,
   `VerticalSpeed`, `Throttle`, `HeightAboveGround`, `IsStalled`, `Support` with
-  `VehicleSupport`). Aircraft can't be authored or imported yet, and a vehicle
-  without an aircraft rig refuses the aircraft drive types, so treat these as
-  not yet usable.
+  `VehicleSupport`). In 48.1.0 aircraft couldn't be authored or imported, so
+  these members had nothing to act on; they work from 48.2.0 (see above).
 
 New since **47.10.0** (added in 47.11.0, 47.12.0 and 48.0.0):
 

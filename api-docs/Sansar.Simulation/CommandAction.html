@@ -233,7 +233,20 @@
             <td id="F:Sansar.Simulation.CommandAction.All">
               <b>All</b>
             </td>
-            <td> A combination of all other values. </td>
+            <td> A combination of Pressed and Released. Does not include Held. </td>
+          </tr>
+          <tr valign="top">
+            <td id="F:Sansar.Simulation.CommandAction.Held">
+              <b>Held</b>
+            </td>
+            <td> Opt-in desktop cursor targeting updates while the command is held.
+            Emits one initial update per desktop hold (subject to the 20 Hz / 50 ms per-client rate limit)
+            and subsequent updates only when the desktop target or miss ray direction changes.
+            When no collider is hit (TargetingComponent == ComponentId.Invalid), TargetingNormal is Vector.Zero,
+            TargetingOrigin is the ray origin, and TargetingPosition is a point 1000 m along the ray direction
+            (Pressed and Released retain their zero-position miss convention).
+            Stops on release, focus loss, subscription cancellation, or player leave.
+            VR and gamepad inputs are unchanged and do not emit Held updates. </td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.CommandAction.Invalid">
