@@ -323,6 +323,36 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.BeginSweepWindow()">BeginSweepWindow</a>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/CombatSweepWindow.html">CombatSweepWindow</a></nobr><blockquote>Opens a melee hit window handle for multi-segment sweeps. Dispose the handle (or call End) when the swing finishes or cancels to release the window slot.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.ObjectId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single)">BindTargets</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Simulation/CombatSchemaKey.html">CombatSchemaKey</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<nobr> : <a href="../Sansar.Simulation/CombatRegistration.html">CombatRegistration</a></nobr><blockquote>Binds up to 4096 objects with an optional schema and no hit volumes, enabling direct effects and engine bindings. Use Unregister to unbind and restore default bindings.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.SessionId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single)">BindTargets</a>
+                  </b>(<a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>[], <a href="../Sansar.Simulation/CombatSchemaKey.html">CombatSchemaKey</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<nobr> : <a href="../Sansar.Simulation/CombatRegistration.html">CombatRegistration</a></nobr><blockquote>Binds up to 4096 avatar sessions with an optional schema and no hit volumes, enabling direct effects and character engine bindings. Use Unregister to unbind and restore default speed and gates.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.CombatArena.CancelProjectiles(Sansar.Simulation.CombatProjectileId[])">CancelProjectiles</a>
                   </b>(<a href="../Sansar.Simulation/CombatProjectileId.html">CombatProjectileId</a>[])<nobr> : <a href="../Sansar.Simulation/CombatResult.html">CombatResult</a></nobr><blockquote>Queues 1..4096 cancellations as one ordered command. Codes are input-aligned admission codes. A foreign scoped identity rejects the whole call synchronously; stale or duplicate generations reject individually through Drain. Pending launches may be cancelled before their first step.</blockquote></td>
               </tr>
@@ -383,6 +413,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.CreateZone(Sansar.Simulation.CombatZoneDefinition)">CreateZone</a>
+                  </b>(<a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a>)<nobr> : <a href="../Sansar.Simulation/CombatZoneId.html">CombatZoneId</a></nobr><blockquote>Creates a static or anchor-following periodic combat zone. Zones require a valid effect or bundle; ZoneEnded records arrive through Drain when the zone expires, is removed, or loses its follow anchor. Leaving world bounds suspends hits while the zone's lifetime continues.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.CombatArena.DefineAttribute(Sansar.Simulation.CombatAttributeDefinition)">DefineAttribute</a>
                   </b>(<a href="../Sansar.Simulation/CombatAttributeDefinition.html">CombatAttributeDefinition</a>)<nobr> : <a href="../Sansar.Simulation/CombatAttributeKey.html">CombatAttributeKey</a></nobr><blockquote>Defines a reusable named attribute. Identical normalized descriptors return the same key; changing an existing name returns DefinitionConflict. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
               </tr>
@@ -433,6 +473,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.DefineEngineBindings(Sansar.Simulation.CombatEngineBindingDefinition)">DefineEngineBindings</a>
+                  </b>(<a href="../Sansar.Simulation/CombatEngineBindingDefinition.html">CombatEngineBindingDefinition</a>)<nobr> : <a href="../Sansar.Simulation/CombatCode.html">CombatCode</a></nobr><blockquote>Defines the arena engine-binding table mapping attributes and status flags to character speed multipliers and input gates. Identical redefinition is idempotent; conflicting redefinition returns DefinitionConflict.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.CombatArena.DefineProjectileStyle(Sansar.Simulation.CombatProjectileStyleDefinition)">DefineProjectileStyle</a>
                   </b>(<a href="../Sansar.Simulation/CombatProjectileStyleDefinition.html">CombatProjectileStyleDefinition</a>)<nobr> : <a href="../Sansar.Simulation/CombatProjectileStyleKey.html">CombatProjectileStyleKey</a></nobr><blockquote>Defines immutable arena tracer appearance. Identical numeric definitions return the existing key, including at capacity. Limits are 64 per arena and 1024 per region; disposal releases them. Color is linear unpremultiplied RGBA [0,1]; Intensity is a linear HDR scale [0,64]; WidthMetres is full width [0.001,1] metres; TrailSeconds is [0.001,0.25] seconds. Invalid descriptors throw ArgumentException; access and capacity failures return Code. Arbitrary launch PresentationStyleId values stay legal.</blockquote></td>
               </tr>
@@ -444,7 +494,7 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.CombatArena.DefineSchema(Sansar.Simulation.CombatSchemaDefinition)">DefineSchema</a>
-                  </b>(<a href="../Sansar.Simulation/CombatSchemaDefinition.html">CombatSchemaDefinition</a>)<nobr> : <a href="../Sansar.Simulation/CombatSchemaKey.html">CombatSchemaKey</a></nobr><blockquote>Defines attributes, channel responses, hysteresis thresholds and a death rule. Attribute/response/threshold order is normalized by key. Schema assignment cannot change an existing life to a different schema. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/CombatSchemaDefinition.html">CombatSchemaDefinition</a>)<nobr> : <a href="../Sansar.Simulation/CombatSchemaKey.html">CombatSchemaKey</a></nobr><blockquote>Defines attributes, channel responses, hysteresis thresholds, shield routes and a death rule. Attribute/response/threshold order is normalized by key; shield routes retain declared evaluation order. Schema assignment cannot change an existing life to a different schema. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -465,6 +515,16 @@
                   <b>
                     <a href="#M:Sansar.Simulation.CombatArena.Drain(System.UInt32)">Drain</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>)<nobr> : <a href="../Sansar.Simulation/CombatBatch.html">CombatBatch</a></nobr><blockquote>Consumes at most maxRecords (0..256) published records in one native call, and clears the exact overflow counter. Remaining rows are retained.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.IncludeNpcs(Sansar.Simulation.CombatNpcRules)">IncludeNpcs</a>
+                  </b>(<a href="../Sansar.Simulation/CombatNpcRules.html">CombatNpcRules</a>)<nobr> : <a href="../Sansar.Simulation/CombatCode.html">CombatCode</a></nobr><blockquote>Includes existing and future combat-enabled game NPCs until disposal or script stop. Register players separately. NPC deaths appear in Drain. The platform retains NPC lifecycle control and scales hit volumes for preset health and armour.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -553,6 +613,26 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.ReadBinding(Sansar.Simulation.TargetId)">ReadBinding</a>
+                  </b>(<a href="../Sansar.Simulation/TargetId.html">TargetId</a>)<nobr> : <a href="../Sansar.Simulation/CombatEngineBindingSnapshot.html">CombatEngineBindingSnapshot</a></nobr><blockquote>Reads the published combat engine binding output (speed multiplier and active gates) for one target.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.ReadBindings(Sansar.Simulation.TargetId[])">ReadBindings</a>
+                  </b>(<a href="../Sansar.Simulation/TargetId.html">TargetId</a>[])<nobr> : <a href="../Sansar.Simulation/CombatEngineBindingResult.html">CombatEngineBindingResult</a></nobr><blockquote>Reads the published combat engine binding output (speed multiplier and active gates) for up to 4096 targets.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.CombatArena.ReadProjectile(Sansar.Simulation.CombatProjectileId)">ReadProjectile</a>
                   </b>(<a href="../Sansar.Simulation/CombatProjectileId.html">CombatProjectileId</a>)<nobr> : <a href="../Sansar.Simulation/CombatProjectileSnapshot.html">CombatProjectileSnapshot</a></nobr><blockquote>Reads one published flight. Stale, foreign or still-pending identities return InvalidId. The returned launch and prior hit lives are authoritative recovery data.</blockquote></td>
               </tr>
@@ -585,6 +665,26 @@
                   <b>
                     <a href="#M:Sansar.Simulation.CombatArena.ReadTargets(Sansar.Simulation.TargetId[])">ReadTargets</a>
                   </b>(<a href="../Sansar.Simulation/TargetId.html">TargetId</a>[])<nobr> : <a href="../Sansar.Simulation/CombatTargetResult.html">CombatTargetResult</a></nobr><blockquote>Reads assigned schema, active flags and the death latch for each input target, including per-target errors. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.ReadZone(Sansar.Simulation.CombatZoneId)">ReadZone</a>
+                  </b>(<a href="../Sansar.Simulation/CombatZoneId.html">CombatZoneId</a>)<nobr> : <a href="../Sansar.Simulation/CombatZoneSnapshot.html">CombatZoneSnapshot</a></nobr><blockquote>Reads one published live zone. Stale, foreign or still-pending identities return InvalidId.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.ReadZones(System.UInt32)">ReadZones</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>)<nobr> : <a href="../Sansar.Simulation/CombatZoneResult.html">CombatZoneResult</a></nobr><blockquote>Reads at most maxZones (0..4096) published live zones, sorted by Value, with exact Count, TotalCount and OverflowCount. Zero counts only.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -653,6 +753,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.RemoveZone(Sansar.Simulation.CombatZoneId)">RemoveZone</a>
+                  </b>(<a href="../Sansar.Simulation/CombatZoneId.html">CombatZoneId</a>)<nobr> : <a href="../Sansar.Simulation/CombatCode.html">CombatCode</a></nobr><blockquote>Queues removal of a live combat zone. Removal emits a ZoneEnded record with reason Removed on Drain.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.CombatArena.Reset(Sansar.Simulation.TargetId[],System.Boolean)">Reset</a>
                   </b>(<a href="../Sansar.Simulation/TargetId.html">TargetId</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Simulation/CombatRegistration.html">CombatRegistration</a></nobr><blockquote>Returns input-aligned replacement lives and admission codes for at most 4096 targets. The reset applies at the next combat step: until then queries still report the old life, and afterwards commands using the old life are rejected. Failed rows are invalid. Teleport resets pose history when applied. Volumes and definitions remain unchanged.</blockquote></td>
               </tr>
@@ -705,6 +815,36 @@
                   <b>
                     <a href="#M:Sansar.Simulation.CombatArena.SetTeamRow(System.UInt32,System.UInt32)">SetTeamRow</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>)<nobr> : <a href="../Sansar.Simulation/CombatCode.html">CombatCode</a></nobr><blockquote>Sets all 32 directed permissions for one source team in one native command. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.Sweep(Sansar.Simulation.CombatSweep,Sansar.Simulation.CombatQuery)">Sweep</a>
+                  </b>(<a href="../Sansar.Simulation/CombatSweep.html">CombatSweep</a>, <a href="../Sansar.Simulation/CombatQuery.html">CombatQuery</a>)<nobr> : <a href="../Sansar.Simulation/CombatQueryResult.html">CombatQueryResult</a></nobr><blockquote>Sweeps a box or capsule over the last published step against moving volumes, sorted by contact fraction then volume id. StopAtWorld clips at world geometry.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.SweepBox(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery)">SweepBox</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar.Simulation/CombatQuery.html">CombatQuery</a>)<nobr> : <a href="../Sansar.Simulation/CombatQueryResult.html">CombatQueryResult</a></nobr><blockquote>Sweeps an oriented box over the last published step against moving volumes.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatArena.SweepCapsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery)">SweepCapsule</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar.Simulation/CombatQuery.html">CombatQuery</a>)<nobr> : <a href="../Sansar.Simulation/CombatQueryResult.html">CombatQueryResult</a></nobr><blockquote>Sweeps an oriented capsule over the last published step against moving volumes.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -971,6 +1111,118 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="E:Sansar.Simulation.CombatArena.BatchReady:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.BeginSweepWindow()">BeginSweepWindow Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.BeginSweepWindow():member">
+          <div class="msummary">Opens a melee hit window handle for multi-segment sweeps. Dispose the handle (or call End) when the swing finishes or cancels to release the window slot.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatSweepWindow.html">CombatSweepWindow</a> <b>BeginSweepWindow</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.BeginSweepWindow():Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.BeginSweepWindow():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.BeginSweepWindow():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.ObjectId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single)">BindTargets Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.ObjectId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):member">
+          <div class="msummary">Binds up to 4096 objects with an optional schema and no hit volumes, enabling direct effects and engine bindings. Use Unregister to unbind and restore default bindings.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatRegistration.html">CombatRegistration</a> <b>BindTargets</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] objects, <a href="../Sansar.Simulation/CombatSchemaKey.html">CombatSchemaKey</a> schema, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> team, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> sourceScale)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.ObjectId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>objects</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>schema</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>team</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>sourceScale</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.ObjectId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.ObjectId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.ObjectId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.SessionId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single)">BindTargets Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.SessionId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):member">
+          <div class="msummary">Binds up to 4096 avatar sessions with an optional schema and no hit volumes, enabling direct effects and character engine bindings. Use Unregister to unbind and restore default speed and gates.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatRegistration.html">CombatRegistration</a> <b>BindTargets</b> (<a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>[] agents, <a href="../Sansar.Simulation/CombatSchemaKey.html">CombatSchemaKey</a> schema, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> team, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> sourceScale)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.SessionId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>agents</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>schema</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>team</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>sourceScale</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.SessionId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.SessionId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.BindTargets(Sansar.Script.SessionId[],Sansar.Simulation.CombatSchemaKey,System.UInt32,System.Single):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1244,6 +1496,35 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.CreateZone(Sansar.Simulation.CombatZoneDefinition)">CreateZone Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.CreateZone(Sansar.Simulation.CombatZoneDefinition):member">
+          <div class="msummary">Creates a static or anchor-following periodic combat zone. Zones require a valid effect or bundle; ZoneEnded records arrive through Drain when the zone expires, is removed, or loses its follow anchor. Leaving world bounds suspends hits while the zone's lifetime continues.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatZoneId.html">CombatZoneId</a> <b>CreateZone</b> (<a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a> definition)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.CreateZone(Sansar.Simulation.CombatZoneDefinition):Parameters">
+            <dl>
+              <dt>
+                <i>definition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.CreateZone(Sansar.Simulation.CombatZoneDefinition):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.CreateZone(Sansar.Simulation.CombatZoneDefinition):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.CreateZone(Sansar.Simulation.CombatZoneDefinition):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.CombatArena.DefineAttribute(Sansar.Simulation.CombatAttributeDefinition)">DefineAttribute Method</h3>
         <blockquote id="M:Sansar.Simulation.CombatArena.DefineAttribute(Sansar.Simulation.CombatAttributeDefinition):member">
           <div class="msummary">Defines a reusable named attribute. Identical normalized descriptors return the same key; changing an existing name returns DefinitionConflict. Percentages use decimal fractions (0.10 = 10%).</div>
@@ -1395,6 +1676,35 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.DefineEngineBindings(Sansar.Simulation.CombatEngineBindingDefinition)">DefineEngineBindings Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.DefineEngineBindings(Sansar.Simulation.CombatEngineBindingDefinition):member">
+          <div class="msummary">Defines the arena engine-binding table mapping attributes and status flags to character speed multipliers and input gates. Identical redefinition is idempotent; conflicting redefinition returns DefinitionConflict.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatCode.html">CombatCode</a> <b>DefineEngineBindings</b> (<a href="../Sansar.Simulation/CombatEngineBindingDefinition.html">CombatEngineBindingDefinition</a> definition)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.DefineEngineBindings(Sansar.Simulation.CombatEngineBindingDefinition):Parameters">
+            <dl>
+              <dt>
+                <i>definition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.DefineEngineBindings(Sansar.Simulation.CombatEngineBindingDefinition):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.DefineEngineBindings(Sansar.Simulation.CombatEngineBindingDefinition):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.DefineEngineBindings(Sansar.Simulation.CombatEngineBindingDefinition):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.CombatArena.DefineProjectileStyle(Sansar.Simulation.CombatProjectileStyleDefinition)">DefineProjectileStyle Method</h3>
         <blockquote id="M:Sansar.Simulation.CombatArena.DefineProjectileStyle(Sansar.Simulation.CombatProjectileStyleDefinition):member">
           <div class="msummary">Defines immutable arena tracer appearance. Identical numeric definitions return the existing key, including at capacity. Limits are 64 per arena and 1024 per region; disposal releases them. Color is linear unpremultiplied RGBA [0,1]; Intensity is a linear HDR scale [0,64]; WidthMetres is full width [0.001,1] metres; TrailSeconds is [0.001,0.25] seconds. Invalid descriptors throw ArgumentException; access and capacity failures return Code. Arbitrary launch PresentationStyleId values stay legal.</div>
@@ -1426,7 +1736,7 @@
         </blockquote>
         <h3 id="M:Sansar.Simulation.CombatArena.DefineSchema(Sansar.Simulation.CombatSchemaDefinition)">DefineSchema Method</h3>
         <blockquote id="M:Sansar.Simulation.CombatArena.DefineSchema(Sansar.Simulation.CombatSchemaDefinition):member">
-          <div class="msummary">Defines attributes, channel responses, hysteresis thresholds and a death rule. Attribute/response/threshold order is normalized by key. Schema assignment cannot change an existing life to a different schema. Percentages use decimal fractions (0.10 = 10%).</div>
+          <div class="msummary">Defines attributes, channel responses, hysteresis thresholds, shield routes and a death rule. Attribute/response/threshold order is normalized by key; shield routes retain declared evaluation order. Schema assignment cannot change an existing life to a different schema. Percentages use decimal fractions (0.10 = 10%).</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatSchemaKey.html">CombatSchemaKey</a> <b>DefineSchema</b> (<a href="../Sansar.Simulation/CombatSchemaDefinition.html">CombatSchemaDefinition</a> definition)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -1497,6 +1807,31 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.Drain(System.UInt32):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.IncludeNpcs(Sansar.Simulation.CombatNpcRules)">IncludeNpcs Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.IncludeNpcs(Sansar.Simulation.CombatNpcRules):member">
+          <div class="msummary">Includes existing and future combat-enabled game NPCs until disposal or script stop. Register players separately. NPC deaths appear in Drain. The platform retains NPC lifecycle control and scales hit volumes for preset health and armour.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatCode.html">CombatCode</a> <b>IncludeNpcs</b> (<a href="../Sansar.Simulation/CombatNpcRules.html">CombatNpcRules</a> rules)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.IncludeNpcs(Sansar.Simulation.CombatNpcRules):Parameters">
+            <dl>
+              <dt>
+                <i>rules</i>
+              </dt>
+              <dd>Schema and effect keys defined in this arena and the teams for hostile and friendly NPCs.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.IncludeNpcs(Sansar.Simulation.CombatNpcRules):Returns">Ok on admission, AlreadyBound if the region's NPCs are claimed, InvalidId for a default or foreign key, or NoSchema if the schema has no usable death rule.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.IncludeNpcs(Sansar.Simulation.CombatNpcRules):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.IncludeNpcs(Sansar.Simulation.CombatNpcRules):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1894,6 +2229,64 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.ReadBinding(Sansar.Simulation.TargetId)">ReadBinding Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.ReadBinding(Sansar.Simulation.TargetId):member">
+          <div class="msummary">Reads the published combat engine binding output (speed multiplier and active gates) for one target.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatEngineBindingSnapshot.html">CombatEngineBindingSnapshot</a> <b>ReadBinding</b> (<a href="../Sansar.Simulation/TargetId.html">TargetId</a> target)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadBinding(Sansar.Simulation.TargetId):Parameters">
+            <dl>
+              <dt>
+                <i>target</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadBinding(Sansar.Simulation.TargetId):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadBinding(Sansar.Simulation.TargetId):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadBinding(Sansar.Simulation.TargetId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.ReadBindings(Sansar.Simulation.TargetId[])">ReadBindings Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.ReadBindings(Sansar.Simulation.TargetId[]):member">
+          <div class="msummary">Reads the published combat engine binding output (speed multiplier and active gates) for up to 4096 targets.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatEngineBindingResult.html">CombatEngineBindingResult</a> <b>ReadBindings</b> (<a href="../Sansar.Simulation/TargetId.html">TargetId</a>[] targets)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadBindings(Sansar.Simulation.TargetId[]):Parameters">
+            <dl>
+              <dt>
+                <i>targets</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadBindings(Sansar.Simulation.TargetId[]):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadBindings(Sansar.Simulation.TargetId[]):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadBindings(Sansar.Simulation.TargetId[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.CombatArena.ReadProjectile(Sansar.Simulation.CombatProjectileId)">ReadProjectile Method</h3>
         <blockquote id="M:Sansar.Simulation.CombatArena.ReadProjectile(Sansar.Simulation.CombatProjectileId):member">
           <div class="msummary">Reads one published flight. Stale, foreign or still-pending identities return InvalidId. The returned launch and prior hit lives are authoritative recovery data.</div>
@@ -2013,6 +2406,64 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadTargets(Sansar.Simulation.TargetId[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.ReadZone(Sansar.Simulation.CombatZoneId)">ReadZone Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.ReadZone(Sansar.Simulation.CombatZoneId):member">
+          <div class="msummary">Reads one published live zone. Stale, foreign or still-pending identities return InvalidId.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatZoneSnapshot.html">CombatZoneSnapshot</a> <b>ReadZone</b> (<a href="../Sansar.Simulation/CombatZoneId.html">CombatZoneId</a> zone)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadZone(Sansar.Simulation.CombatZoneId):Parameters">
+            <dl>
+              <dt>
+                <i>zone</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadZone(Sansar.Simulation.CombatZoneId):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadZone(Sansar.Simulation.CombatZoneId):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadZone(Sansar.Simulation.CombatZoneId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.ReadZones(System.UInt32)">ReadZones Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.ReadZones(System.UInt32):member">
+          <div class="msummary">Reads at most maxZones (0..4096) published live zones, sorted by Value, with exact Count, TotalCount and OverflowCount. Zero counts only.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatZoneResult.html">CombatZoneResult</a> <b>ReadZones</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> maxZones)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadZones(System.UInt32):Parameters">
+            <dl>
+              <dt>
+                <i>maxZones</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.ReadZones(System.UInt32):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadZones(System.UInt32):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.ReadZones(System.UInt32):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -2274,6 +2725,35 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.RemoveZone(Sansar.Simulation.CombatZoneId)">RemoveZone Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.RemoveZone(Sansar.Simulation.CombatZoneId):member">
+          <div class="msummary">Queues removal of a live combat zone. Removal emits a ZoneEnded record with reason Removed on Drain.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatCode.html">CombatCode</a> <b>RemoveZone</b> (<a href="../Sansar.Simulation/CombatZoneId.html">CombatZoneId</a> zone)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.RemoveZone(Sansar.Simulation.CombatZoneId):Parameters">
+            <dl>
+              <dt>
+                <i>zone</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.RemoveZone(Sansar.Simulation.CombatZoneId):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.RemoveZone(Sansar.Simulation.CombatZoneId):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.RemoveZone(Sansar.Simulation.CombatZoneId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.CombatArena.Reset(Sansar.Simulation.TargetId[],System.Boolean)">Reset Method</h3>
         <blockquote id="M:Sansar.Simulation.CombatArena.Reset(Sansar.Simulation.TargetId[],System.Boolean):member">
           <div class="msummary">Returns input-aligned replacement lives and admission codes for at most 4096 targets. The reset applies at the next combat step: until then queries still report the old life, and afterwards commands using the old life are rejected. Failed rows are invalid. Teleport resets pose history when applied. Volumes and definitions remain unchanged.</div>
@@ -2487,6 +2967,171 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.SetTeamRow(System.UInt32,System.UInt32):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.Sweep(Sansar.Simulation.CombatSweep,Sansar.Simulation.CombatQuery)">Sweep Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.Sweep(Sansar.Simulation.CombatSweep,Sansar.Simulation.CombatQuery):member">
+          <div class="msummary">Sweeps a box or capsule over the last published step against moving volumes, sorted by contact fraction then volume id. StopAtWorld clips at world geometry.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatQueryResult.html">CombatQueryResult</a> <b>Sweep</b> (<a href="../Sansar.Simulation/CombatSweep.html">CombatSweep</a> sweep, <a href="../Sansar.Simulation/CombatQuery.html">CombatQuery</a> query)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.Sweep(Sansar.Simulation.CombatSweep,Sansar.Simulation.CombatQuery):Parameters">
+            <dl>
+              <dt>
+                <i>sweep</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>query</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.Sweep(Sansar.Simulation.CombatSweep,Sansar.Simulation.CombatQuery):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.Sweep(Sansar.Simulation.CombatSweep,Sansar.Simulation.CombatQuery):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.Sweep(Sansar.Simulation.CombatSweep,Sansar.Simulation.CombatQuery):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.SweepBox(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery)">SweepBox Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.SweepBox(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):member">
+          <div class="msummary">Sweeps an oriented box over the last published step against moving volumes.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatQueryResult.html">CombatQueryResult</a> <b>SweepBox</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> halfExtents, <a href="../Sansar/Vector.html">Sansar.Vector</a> fromPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> fromRotation, <a href="../Sansar/Vector.html">Sansar.Vector</a> toPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> toRotation, <a href="../Sansar.Simulation/CombatQuery.html">CombatQuery</a> query)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.SweepBox(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Parameters">
+            <dl>
+              <dt>
+                <i>halfExtents</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>query</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.SweepBox(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.SweepBox(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.SweepBox(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatArena.SweepCapsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery)">SweepCapsule Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatArena.SweepCapsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):member">
+          <div class="msummary">Sweeps an oriented capsule over the last published step against moving volumes.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatQueryResult.html">CombatQueryResult</a> <b>SweepCapsule</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> localStart, <a href="../Sansar/Vector.html">Sansar.Vector</a> localEnd, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> radius, <a href="../Sansar/Vector.html">Sansar.Vector</a> fromPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> fromRotation, <a href="../Sansar/Vector.html">Sansar.Vector</a> toPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> toRotation, <a href="../Sansar.Simulation/CombatQuery.html">CombatQuery</a> query)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.SweepCapsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Parameters">
+            <dl>
+              <dt>
+                <i>localStart</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>localEnd</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>radius</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>query</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatArena.SweepCapsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.SweepCapsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatArena.SweepCapsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion,Sansar.Simulation.CombatQuery):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

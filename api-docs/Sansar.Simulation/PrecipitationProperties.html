@@ -257,13 +257,29 @@
                 </td>
                 <td>
                   <b>
+                    <a href="#F:Sansar.Simulation.PrecipitationProperties.FlakeSize">FlakeSize</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Snowflake size: zero is fine flakes, one is big clumps. Rain ignores it. A new struct holds zero, so Fields = All
+            without a FlakeSize selects the finest flakes; the scene default is 0.3.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
                     <a href="#F:Sansar.Simulation.PrecipitationProperties.Intensity">Intensity</a>
                   </b>
                 </td>
                 <td>
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
-                  </i>. Finite intensity from zero through one; zero disables rain.</td>
+                  </i>. Finite intensity from zero through one; zero stops the rain or snow.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -278,7 +294,7 @@
                 <td>
                   <i>
                     <a href="../Sansar.Simulation/PrecipitationType.html">PrecipitationType</a>
-                  </i>. Rain is the only supported type.</td>
+                  </i>. Rain or snow.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -317,9 +333,24 @@
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="F:Sansar.Simulation.PrecipitationProperties.FlakeSize">FlakeSize Field</h3>
+        <blockquote id="F:Sansar.Simulation.PrecipitationProperties.FlakeSize:member">
+          <div class="msummary">Snowflake size: zero is fine flakes, one is big clumps. Rain ignores it. A new struct holds zero, so Fields = All
+            without a FlakeSize selects the finest flakes; the scene default is 0.3.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>FlakeSize</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.PrecipitationProperties.FlakeSize:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.PrecipitationProperties.FlakeSize:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="F:Sansar.Simulation.PrecipitationProperties.Intensity">Intensity Field</h3>
         <blockquote id="F:Sansar.Simulation.PrecipitationProperties.Intensity:member">
-          <div class="msummary">Finite intensity from zero through one; zero disables rain.</div>
+          <div class="msummary">Finite intensity from zero through one; zero stops the rain or snow.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Intensity</b> </div>
           <h2 class="Section">Remarks</h2>
@@ -333,7 +364,7 @@
         </blockquote>
         <h3 id="F:Sansar.Simulation.PrecipitationProperties.Type">Type Field</h3>
         <blockquote id="F:Sansar.Simulation.PrecipitationProperties.Type:member">
-          <div class="msummary">Rain is the only supported type.</div>
+          <div class="msummary">Rain or snow.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/PrecipitationType.html">PrecipitationType</a> <b>Type</b> </div>
           <h2 class="Section">Remarks</h2>

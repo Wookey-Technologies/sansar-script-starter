@@ -54,10 +54,16 @@ public class ScriptCameraPlayModeExample : SceneObjectScript
             && view.Client.InputMode == ClientInputMode.Desktop;
         if (useScene && !view.RequestedSceneView)
         {
-            // Supporting viewers report SupportsScriptCameraPlayMode=true.
-            // Keep the capability check above for older viewers.
-            view.Client.SetActiveCamera(SceneCamera, ScriptCameraControlMode.AgentControlOnly,
-                new ScriptCameraOptions { FreeDesktopCursor = true, UseCameraFieldOfView = true });
+            var options = new ScriptCameraOptions { FreeDesktopCursor = true, UseCameraFieldOfView = true };
+            // Aim at the mouse while strafing. Older viewers keep their normal facing.
+            if (view.Client.SupportsScriptCameraCursorAim)
+            {
+                options.AgentHeading = new ScriptCameraAgentHeadingSettings
+                {
+                    Mode = ScriptCameraAgentHeadingMode.FaceCursor
+                };
+            }
+            view.Client.SetActiveCamera(SceneCamera, ScriptCameraControlMode.AgentControlOnly, options);
             view.RequestedSceneView = true;
         }
         else if (!useScene && view.RequestedSceneView)

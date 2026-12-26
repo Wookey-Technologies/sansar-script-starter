@@ -415,6 +415,12 @@
         </tr>
         <tr valign="top">
           <td>
+            <a href="./Client+PromptPurchaseData.html">Client.PromptPurchaseData</a>
+          </td>
+          <td>Result of the platform checkout.</td>
+        </tr>
+        <tr valign="top">
+          <td>
             <a href="./ClientInputMode.html">ClientInputMode</a>
           </td>
           <td>The viewer's actual headset presentation state, independent of hands and animation.</td>
@@ -609,9 +615,39 @@
         </tr>
         <tr valign="top">
           <td>
+            <a href="./CombatEngineBindingDefinition.html">CombatEngineBindingDefinition</a>
+          </td>
+          <td>Arena engine-binding table mapping attributes and status flags to character speed multipliers and input gates.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatEngineBindingResult.html">CombatEngineBindingResult</a>
+          </td>
+          <td>Materialized bulk engine-binding read results.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatEngineBindingSnapshot.html">CombatEngineBindingSnapshot</a>
+          </td>
+          <td>Published engine binding output for one combat target.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatEngineGates.html">CombatEngineGates</a>
+          </td>
+          <td>Engine gate bitmask controlled by combat engine bindings.</td>
+        </tr>
+        <tr valign="top">
+          <td>
             <a href="./CombatFalloff.html">CombatFalloff</a>
           </td>
           <td>Falloff options. Percentages use decimal fractions (0.10 = 10%).</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatGateBinding.html">CombatGateBinding</a>
+          </td>
+          <td>Condition that activates one combat engine gate from status flags and/or an attribute threshold.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -624,6 +660,18 @@
             <a href="./CombatHitKind.html">CombatHitKind</a>
           </td>
           <td>The kind of query contact.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatImpulse.html">CombatImpulse</a>
+          </td>
+          <td>Optional physics knockback applied when an application or hit succeeds. Characters receive delta-v in metres per second; free dynamic bodies receive linear impulse in newton seconds.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatNpcRules.html">CombatNpcRules</a>
+          </td>
+          <td>Maps combat-enabled game NPCs to an arena's schema, damage and teams.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -735,6 +783,12 @@
         </tr>
         <tr valign="top">
           <td>
+            <a href="./CombatShieldRoute.html">CombatShieldRoute</a>
+          </td>
+          <td>Layered damage-absorption route on a schema. Negative deltas on Channel drain ShieldAttribute before TargetAttribute.</td>
+        </tr>
+        <tr valign="top">
+          <td>
             <a href="./CombatStacking.html">CombatStacking</a>
           </td>
           <td>Stacking options. Percentages use decimal fractions (0.10 = 10%).</td>
@@ -765,6 +819,18 @@
         </tr>
         <tr valign="top">
           <td>
+            <a href="./CombatSweep.html">CombatSweep</a>
+          </td>
+          <td>Oriented box or capsule swept from FromPosition/FromRotation to ToPosition/ToRotation over one step.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatSweepWindow.html">CombatSweepWindow</a>
+          </td>
+          <td>Hit window handle for multi-segment melee sweeps. Deduplicates strikes per target life across segments and ends the window automatically on Dispose.</td>
+        </tr>
+        <tr valign="top">
+          <td>
             <a href="./CombatTargetResult.html">CombatTargetResult</a>
           </td>
           <td>Materialized call-local bulk results. Percentages use decimal fractions (0.10 = 10%).</td>
@@ -792,6 +858,36 @@
             <a href="./CombatVolumeDefinition.html">CombatVolumeDefinition</a>
           </td>
           <td>One shape attached to the canonical object or avatar root. Dimensions are metres, independent of render scale.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatZoneDefinition.html">CombatZoneDefinition</a>
+          </td>
+          <td>Descriptor for a static or anchor-following periodic combat zone.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatZoneEndReason.html">CombatZoneEndReason</a>
+          </td>
+          <td>Native combat zone termination reason. Leaving world bounds suspends hits while the zone's lifetime continues rather than ending the zone.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatZoneId.html">CombatZoneId</a>
+          </td>
+          <td>Opaque combat zone identity, scoped to a complete arena generation.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatZoneResult.html">CombatZoneResult</a>
+          </td>
+          <td>Bounded published zone recovery, sorted by zone Value. Pending creations are absent until the next combat step.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./CombatZoneSnapshot.html">CombatZoneSnapshot</a>
+          </td>
+          <td>Published state of one live combat zone.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -849,6 +945,24 @@
         </tr>
         <tr valign="top">
           <td>
+            <a href="./EncounterChange.html">EncounterChange</a>
+          </td>
+          <td>Lifecycle notifications from a placed NPC encounter.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./EncounterChangedData.html">EncounterChangedData</a>
+          </td>
+          <td>A server-authoritative change to a scene's NPC encounter.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./EncounterReward.html">EncounterReward</a>
+          </td>
+          <td>Data for a named encounter reward sent once per eligible session on defeat.</td>
+        </tr>
+        <tr valign="top">
+          <td>
             <a href="./FoldComponent.html">FoldComponent</a>
           </td>
           <td>The FoldComponent handles interactions with folds: openings that show, and lead to, the place in front of the other fold on the same channel.</td>
@@ -870,6 +984,42 @@
             <a href="./HeldObjectInfo.html">HeldObjectInfo</a>
           </td>
           <td>Information about if this HeldObjectInfo is being held by an agent. </td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./HopControlStyle.html">HopControlStyle</a>
+          </td>
+          <td>How the player selects and starts a directional hop.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./HopData.html">HopData</a>
+          </td>
+          <td>Event data reported for an avatar hop lifecycle transition.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./HopDirection.html">HopDirection</a>
+          </td>
+          <td>Direction associated with an avatar hop event.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./HopLeg.html">HopLeg</a>
+          </td>
+          <td>One parabolic leg of a directed avatar hop path.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./HopPath.html">HopPath</a>
+          </td>
+          <td>A sequence of 1 to 4 directed hop legs executed without pausing between landings.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./HopPhase.html">HopPhase</a>
+          </td>
+          <td>Lifecycle phase reported by an avatar hop event.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -964,6 +1114,12 @@
             <a href="./HudDirection.html">HudDirection</a>
           </td>
           <td>Selects a retained HUD direction.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./HudDismissBehavior.html">HudDismissBehavior</a>
+          </td>
+          <td>Controls what happens when a player dismisses a private HUD layer from Game UI mode.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -1363,6 +1519,48 @@
         </tr>
         <tr valign="top">
           <td>
+            <a href="./Motion.html">Motion</a>
+          </td>
+          <td>Scene script batch motion service. Installs engine-driven looping motions, reads/writes poses in bulk, runs bulk finite moves with one aggregate completion, and watches spherical triggers.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./MotionFlags.html">MotionFlags</a>
+          </td>
+          <td>Bit flags for <a href="../Sansar.Simulation/MotionSpec.html#F:Sansar.Simulation.MotionSpec.flags">Sansar.Simulation.MotionSpec.flags</a> and <a href="../Sansar.Simulation/MoveSegment.html#F:Sansar.Simulation.MoveSegment.flags">Sansar.Simulation.MoveSegment.flags</a>.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./MotionMode.html">MotionMode</a>
+          </td>
+          <td>Position or rotation interpolation/looping mode byte values for <a href="../Sansar.Simulation/MotionSpec.html">Sansar.Simulation.MotionSpec</a> and <a href="../Sansar.Simulation/MoveSegment.html">Sansar.Simulation.MoveSegment</a>.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./MotionResult.html">MotionResult</a>
+          </td>
+          <td>Per-row result codes returned by <a href="../Sansar.Simulation/Motion.html">Sansar.Simulation.Motion</a> batch operations.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./MotionSpec.html">MotionSpec</a>
+          </td>
+          <td>Blittable per-object motion specification (76 bytes). Prefer the factory methods (<a href="../Sansar.Simulation/MotionSpec.html#M:Sansar.Simulation.MotionSpec.Spin(Sansar.Vector,System.Single,System.Single,System.Single)">Sansar.Simulation.MotionSpec.Spin(Sansar.Vector, float, float, float)</a>, <a href="../Sansar.Simulation/MotionSpec.html#M:Sansar.Simulation.MotionSpec.Orbit(Sansar.Vector,Sansar.Vector,System.Single,System.Single,System.Boolean,System.Single)">Sansar.Simulation.MotionSpec.Orbit(Sansar.Vector, Sansar.Vector, float, float, bool, float)</a>, <a href="../Sansar.Simulation/MotionSpec.html#M:Sansar.Simulation.MotionSpec.Oscillate(Sansar.Vector,System.Single,System.Single)">Sansar.Simulation.MotionSpec.Oscillate(Sansar.Vector, float, float)</a>, <a href="../Sansar.Simulation/MotionSpec.html#M:Sansar.Simulation.MotionSpec.OscillateAndSpin(Sansar.Vector,Sansar.Vector,System.Single,System.Single,System.Single)">Sansar.Simulation.MotionSpec.OscillateAndSpin(Sansar.Vector, Sansar.Vector, float, float, float)</a>, <a href="../Sansar.Simulation/MotionSpec.html#M:Sansar.Simulation.MotionSpec.Pendulum(Sansar.Quaternion,System.Single,System.Single)">Sansar.Simulation.MotionSpec.Pendulum(Sansar.Quaternion, float, float)</a>) for valid rotation defaults and full-turn spin support.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./MotionWatch.html">MotionWatch</a>
+          </td>
+          <td>Handle to a native spherical trigger watch with bounded ring buffering and pull-model notifications.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./MoveManyResult.html">MoveManyResult</a>
+          </td>
+          <td>Aggregate completion summary for <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult})">Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[], Sansar.Simulation.MoveSegment[], Action&lt;Sansar.Simulation.MoveManyResult&gt;)</a> (24 bytes).</td>
+        </tr>
+        <tr valign="top">
+          <td>
             <a href="./MoveMode.html">MoveMode</a>
           </td>
           <td>Type of interpolation to use for movement</td>
@@ -1372,6 +1570,18 @@
             <a href="./Mover.html">Mover</a>
           </td>
           <td>The Mover handles adding moves to process for an object.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./MoveSegment.html">MoveSegment</a>
+          </td>
+          <td>Blittable finite move segment for <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult})">Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[], Sansar.Simulation.MoveSegment[], Action&lt;Sansar.Simulation.MoveManyResult&gt;)</a> (44 bytes).</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./NpcStimulus.html">NpcStimulus</a>
+          </td>
+          <td>What nearby NPCs notice when a script raises a stimulus.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -1432,6 +1642,12 @@
         </tr>
         <tr valign="top">
           <td>
+            <a href="./PayRewardStatus.html">PayRewardStatus</a>
+          </td>
+          <td>Result of paying a game wallet reward.</td>
+        </tr>
+        <tr valign="top">
+          <td>
             <a href="./PlayHandle.html">PlayHandle</a>
           </td>
           <td>The PlayHandle represents audio play handles.</td>
@@ -1449,6 +1665,12 @@
             <a href="./PlayStatus.html">PlayStatus</a>
           </td>
           <td>Current status of the PlayStatus.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./PoseRow.html">PoseRow</a>
+          </td>
+          <td>Blittable pose snapshot and instant-set row (52 bytes).</td>
         </tr>
         <tr valign="top">
           <td>
@@ -1473,6 +1695,24 @@
             <a href="./PrecipitationType.html">PrecipitationType</a>
           </td>
           <td>Supported precipitation types.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./PromptPurchaseStatus.html">PromptPurchaseStatus</a>
+          </td>
+          <td>Server-verified checkout outcome.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./PurchaseReceipt.html">PurchaseReceipt</a>
+          </td>
+          <td>A payment verified by Sansar. Store its transaction ID privately to prevent duplicate play.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./PurchasesStatus.html">PurchasesStatus</a>
+          </td>
+          <td>Result of a recent sales lookup.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -1697,6 +1937,18 @@
             <a href="./ScenePrivate+CreateClusterHandler.html">ScenePrivate.CreateClusterHandler</a>
           </td>
           <td>Handler for CreateCluster</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./ScenePrivate+PayRewardData.html">ScenePrivate.PayRewardData</a>
+          </td>
+          <td>Result of a reward request.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./ScenePrivate+PurchasesData.html">ScenePrivate.PurchasesData</a>
+          </td>
+          <td>Verified recent sales for a buyer and listing.</td>
         </tr>
         <tr valign="top">
           <td>
@@ -2068,6 +2320,24 @@
             <a href="./VolumeId.html">VolumeId</a>
           </td>
           <td>A generation scoped combat volume. Zero is invalid.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./WatchEvent.html">WatchEvent</a>
+          </td>
+          <td>Blittable sphere watch transition row (16 bytes).</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./WatchEventKind.html">WatchEventKind</a>
+          </td>
+          <td>Transition kind reported by a <a href="../Sansar.Simulation/MotionWatch.html">Sansar.Simulation.MotionWatch</a> sphere trigger.</td>
+        </tr>
+        <tr valign="top">
+          <td>
+            <a href="./WatchFailureReason.html">WatchFailureReason</a>
+          </td>
+          <td>Reason why <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single)">Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[], Sansar.Vector, float)</a> or <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector)">Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[], Sansar.Script.ObjectId, float, Sansar.Vector)</a> could not create a watch.</td>
         </tr>
         <tr valign="top">
           <td>

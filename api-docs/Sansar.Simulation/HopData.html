@@ -1,0 +1,515 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.HopData</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.HopData">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.HopData:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.HopData:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.HopData:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.HopData">HopData  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.HopData:Summary">Event data reported for an avatar hop lifecycle transition.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.HopData:Signature">[Sansar.Script.Interface]<br />public class  <b>HopData</b> : <a href="../Sansar.Script/EventData.html">Sansar.Script.EventData</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.HopData:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.HopData:Docs:Remarks">Delivered only when the event's epoch is still current when the callback is about to run.
+            Hop events for a client are delivered to every script subscribed to that client, not only the current owner.
+            Scripts should only answer events for tiles or hops they issued themselves (for example by comparing <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.FinalTile">HopData.FinalTile</a>,
+            <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.TargetTile">HopData.TargetTile</a>, and <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> against the tile identifiers they sent) so they do not accidentally
+            take control back from another script's hop.
+            <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Started">HopPhase.Started</a> is reported once per path (at leg 0) and <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Landed">HopPhase.Landed</a> is reported once per leg.
+            Every phase reports the active leg's own <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> and <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.TargetTile">HopData.TargetTile</a>, while <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.FinalTile">HopData.FinalTile</a>
+            reports the tile where the whole path ends. A teleport (including <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.TeleportTo(Sansar.Vector,Sansar.Vector)">Client.TeleportTo(Sansar.Vector, Sansar.Vector)</a>) ends hop control and reports
+            <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>, including when the player was standing still in hop mode; send choices again on
+            <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a> if the player should remain in hop mode. A <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">Client.SetHopChoices(uint, HopPath, HopPath, HopPath, HopPath)</a>
+            rejected by the client because the player is neither standing on nor heading for its source tile is also reported once
+            per epoch as <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a> with <a href="../Sansar.Simulation/HopDirection.html#F:Sansar.Simulation.HopDirection.Forced">HopDirection.Forced</a> and that source tile in
+            <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a>, <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.TargetTile">HopData.TargetTile</a>, and <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.FinalTile">HopData.FinalTile</a>.</div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.HopData:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="../Sansar.Script/EventData.html">Sansar.Script.EventData</a>.
+							</p>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HopData.Direction">Direction</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/HopDirection.html">HopDirection</a>
+                  </i>. The hop direction, or <a href="../Sansar.Simulation/HopDirection.html#F:Sansar.Simulation.HopDirection.Forced">HopDirection.Forced</a> for a <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">Client.HopTo(HopPath, bool)</a> path, standing cancellation, or rejected choices.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HopData.FinalTile">FinalTile</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>
+                  </i>. The tile identifier where the whole hop path ends (equals <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a> and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HopData.Leg">Leg</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i>. Zero-based leg index within the path (0 for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Started">HopPhase.Started</a>, <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a>, and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HopData.Phase">Phase</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/HopPhase.html">HopPhase</a>
+                  </i>. The hop lifecycle phase (Started, Landed, Blocked, or Cancelled).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HopData.SessionId">SessionId</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a>
+                  </i>. The session that reported the hop event.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HopData.SourceTile">SourceTile</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>
+                  </i>. Source tile identifier of the active leg (or standing tile for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a> and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HopData.TargetTile">TargetTile</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>
+                  </i>. Target tile identifier of the active leg (equals <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a> and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.HopData.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote>A string representation of this object.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>override </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="../Sansar.Script/EventData.html#M:Sansar.Script.EventData.ToString()">ToString</a>
+                  </b>()<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a></nobr><blockquote>
+            Generates a string representation of the EventData.
+             (<i>Inherited from <a href="../Sansar.Script/EventData.html">Sansar.Script.EventData</a>.</i>)</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.HopData:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="P:Sansar.Simulation.HopData.Direction">Direction Property</h3>
+        <blockquote id="P:Sansar.Simulation.HopData.Direction:member">
+          <div class="msummary">The hop direction, or <a href="../Sansar.Simulation/HopDirection.html#F:Sansar.Simulation.HopDirection.Forced">HopDirection.Forced</a> for a <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">Client.HopTo(HopPath, bool)</a> path, standing cancellation, or rejected choices.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HopDirection.html">HopDirection</a> <b>Direction</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HopData.Direction:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.Direction:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.Direction:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HopData.FinalTile">FinalTile Property</h3>
+        <blockquote id="P:Sansar.Simulation.HopData.FinalTile:member">
+          <div class="msummary">The tile identifier where the whole hop path ends (equals <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a> and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> <b>FinalTile</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HopData.FinalTile:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.FinalTile:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.FinalTile:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HopData.Leg">Leg Property</h3>
+        <blockquote id="P:Sansar.Simulation.HopData.Leg:member">
+          <div class="msummary">Zero-based leg index within the path (0 for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Started">HopPhase.Started</a>, <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a>, and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Leg</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HopData.Leg:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.Leg:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.Leg:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HopData.Phase">Phase Property</h3>
+        <blockquote id="P:Sansar.Simulation.HopData.Phase:member">
+          <div class="msummary">The hop lifecycle phase (Started, Landed, Blocked, or Cancelled).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HopPhase.html">HopPhase</a> <b>Phase</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HopData.Phase:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.Phase:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.Phase:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HopData.SessionId">SessionId Property</h3>
+        <blockquote id="P:Sansar.Simulation.HopData.SessionId:member">
+          <div class="msummary">The session that reported the hop event.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Script/SessionId.html">Sansar.Script.SessionId</a> <b>SessionId</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HopData.SessionId:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.SessionId:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.SessionId:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HopData.SourceTile">SourceTile Property</h3>
+        <blockquote id="P:Sansar.Simulation.HopData.SourceTile:member">
+          <div class="msummary">Source tile identifier of the active leg (or standing tile for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a> and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> <b>SourceTile</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HopData.SourceTile:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.SourceTile:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.SourceTile:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HopData.TargetTile">TargetTile Property</h3>
+        <blockquote id="P:Sansar.Simulation.HopData.TargetTile:member">
+          <div class="msummary">Target tile identifier of the active leg (equals <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> for <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Blocked">HopPhase.Blocked</a> and standing <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> <b>TargetTile</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HopData.TargetTile:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.TargetTile:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HopData.TargetTile:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.HopData.ToString()">ToString Method</h3>
+        <blockquote id="M:Sansar.Simulation.HopData.ToString():member">
+          <div class="msummary">A string representation of this object.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public override <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> <b>ToString</b> ()</div>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.HopData.ToString():Returns">A string representation of this object.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HopData.ToString():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.HopData.ToString():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

@@ -1,0 +1,719 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.MoveSegment</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.MoveSegment">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MoveSegment:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MoveSegment:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MoveSegment:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.MoveSegment">MoveSegment  Struct</h1>
+    <p class="Summary" id="T:Sansar.Simulation.MoveSegment:Summary">Blittable finite move segment for <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult})">Motion.MoveMany(Sansar.Script.ObjectId[], MoveSegment[], Action&lt;MoveManyResult&gt;)</a> (44 bytes).</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.MoveSegment:Signature">[Sansar.Script.Interface]<br />public struct  <b>MoveSegment</b></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.MoveSegment:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MoveSegment:Docs:Remarks">
+        <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MoveSegment:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ValueType">ValueType</a>.
+							</p>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MoveSegment.durationSeconds">durationSeconds</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Move duration in seconds (&gt;= 0).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MoveSegment.flags">flags</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt16">ushort</a>
+                  </i>. Option bit flags (2 = Enqueue).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MoveSegment.positionMode">positionMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Byte">byte</a>
+                  </i>. Position interpolation mode byte (finite modes only).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MoveSegment.rotationMode">rotationMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Byte">byte</a>
+                  </i>. Rotation interpolation mode byte (finite modes only).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MoveSegment.targetPosition">targetPosition</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. World-space target position.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.MoveSegment.targetRotation">targetRotation</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>
+                  </i>. World-space target rotation.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MoveSegment.Flags">Flags</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a>
+                  </i>. Typed option flags (e.g. <a href="../Sansar.Simulation/MotionFlags.html#F:Sansar.Simulation.MotionFlags.Enqueue">MotionFlags.Enqueue</a>).</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MoveSegment.PositionMode">PositionMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a>
+                  </i>. Typed finite position interpolation mode.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MoveSegment.RotationMode">RotationMode</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a>
+                  </i>. Typed finite rotation interpolation mode.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MoveSegment.Create(Sansar.Vector,Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags)">Create</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a>, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a>, <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a>)<nobr> : <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a></nobr><blockquote>Creates a finite <a href="../Sansar.Simulation/MoveSegment.html">Sansar.Simulation.MoveSegment</a> with explicit target position and rotation.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MoveSegment.Rotate(Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags)">Rotate</a>
+                  </b>(<a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a>, <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a>)<nobr> : <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a></nobr><blockquote>Creates a rotation-only finite <a href="../Sansar.Simulation/MoveSegment.html">Sansar.Simulation.MoveSegment</a> that holds current position.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MoveSegment.Translate(Sansar.Vector,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags)">Translate</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a>, <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a>)<nobr> : <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a></nobr><blockquote>Creates a position-only finite <a href="../Sansar.Simulation/MoveSegment.html">Sansar.Simulation.MoveSegment</a> that holds current rotation.</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.MoveSegment:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.MoveSegment.Create(Sansar.Vector,Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags)">Create Method</h3>
+        <blockquote id="M:Sansar.Simulation.MoveSegment.Create(Sansar.Vector,Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):member">
+          <div class="msummary">Creates a finite <a href="../Sansar.Simulation/MoveSegment.html">Sansar.Simulation.MoveSegment</a> with explicit target position and rotation.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a> <b>Create</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> targetPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> targetRotation, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> durationSeconds, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a> positionMode, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a> rotationMode, <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a> flags)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MoveSegment.Create(Sansar.Vector,Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Parameters">
+            <dl>
+              <dt>
+                <i>targetPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>targetRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>durationSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>positionMode</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>rotationMode</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>flags</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MoveSegment.Create(Sansar.Vector,Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MoveSegment.Create(Sansar.Vector,Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MoveSegment.Create(Sansar.Vector,Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MoveSegment.durationSeconds">durationSeconds Field</h3>
+        <blockquote id="F:Sansar.Simulation.MoveSegment.durationSeconds:member">
+          <div class="msummary">Move duration in seconds (&gt;= 0).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>durationSeconds</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.durationSeconds:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.durationSeconds:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MoveSegment.flags">flags Field</h3>
+        <blockquote id="F:Sansar.Simulation.MoveSegment.flags:member">
+          <div class="msummary">Option bit flags (2 = Enqueue).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt16">ushort</a> <b>flags</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.flags:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.flags:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MoveSegment.Flags">Flags Property</h3>
+        <blockquote id="P:Sansar.Simulation.MoveSegment.Flags:member">
+          <div class="msummary">Typed option flags (e.g. <a href="../Sansar.Simulation/MotionFlags.html#F:Sansar.Simulation.MotionFlags.Enqueue">MotionFlags.Enqueue</a>).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a> <b>Flags</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MoveSegment.Flags:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MoveSegment.Flags:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MoveSegment.Flags:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MoveSegment.positionMode">positionMode Field</h3>
+        <blockquote id="F:Sansar.Simulation.MoveSegment.positionMode:member">
+          <div class="msummary">Position interpolation mode byte (finite modes only).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Byte">byte</a> <b>positionMode</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.positionMode:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.positionMode:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MoveSegment.PositionMode">PositionMode Property</h3>
+        <blockquote id="P:Sansar.Simulation.MoveSegment.PositionMode:member">
+          <div class="msummary">Typed finite position interpolation mode.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a> <b>PositionMode</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MoveSegment.PositionMode:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MoveSegment.PositionMode:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MoveSegment.PositionMode:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MoveSegment.Rotate(Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags)">Rotate Method</h3>
+        <blockquote id="M:Sansar.Simulation.MoveSegment.Rotate(Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):member">
+          <div class="msummary">Creates a rotation-only finite <a href="../Sansar.Simulation/MoveSegment.html">Sansar.Simulation.MoveSegment</a> that holds current position.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a> <b>Rotate</b> (<a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> targetRotation, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> durationSeconds, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a> rotationMode, <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a> flags)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MoveSegment.Rotate(Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Parameters">
+            <dl>
+              <dt>
+                <i>targetRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>durationSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>rotationMode</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>flags</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MoveSegment.Rotate(Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MoveSegment.Rotate(Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MoveSegment.Rotate(Sansar.Quaternion,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MoveSegment.rotationMode">rotationMode Field</h3>
+        <blockquote id="F:Sansar.Simulation.MoveSegment.rotationMode:member">
+          <div class="msummary">Rotation interpolation mode byte (finite modes only).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Byte">byte</a> <b>rotationMode</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.rotationMode:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.rotationMode:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MoveSegment.RotationMode">RotationMode Property</h3>
+        <blockquote id="P:Sansar.Simulation.MoveSegment.RotationMode:member">
+          <div class="msummary">Typed finite rotation interpolation mode.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a> <b>RotationMode</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MoveSegment.RotationMode:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MoveSegment.RotationMode:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MoveSegment.RotationMode:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MoveSegment.targetPosition">targetPosition Field</h3>
+        <blockquote id="F:Sansar.Simulation.MoveSegment.targetPosition:member">
+          <div class="msummary">World-space target position.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>targetPosition</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.targetPosition:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.targetPosition:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.MoveSegment.targetRotation">targetRotation Field</h3>
+        <blockquote id="F:Sansar.Simulation.MoveSegment.targetRotation:member">
+          <div class="msummary">World-space target rotation.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> <b>targetRotation</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.targetRotation:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.MoveSegment.targetRotation:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MoveSegment.Translate(Sansar.Vector,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags)">Translate Method</h3>
+        <blockquote id="M:Sansar.Simulation.MoveSegment.Translate(Sansar.Vector,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):member">
+          <div class="msummary">Creates a position-only finite <a href="../Sansar.Simulation/MoveSegment.html">Sansar.Simulation.MoveSegment</a> that holds current rotation.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a> <b>Translate</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> targetPosition, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> durationSeconds, <a href="../Sansar.Simulation/MotionMode.html">MotionMode</a> positionMode, <a href="../Sansar.Simulation/MotionFlags.html">MotionFlags</a> flags)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MoveSegment.Translate(Sansar.Vector,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Parameters">
+            <dl>
+              <dt>
+                <i>targetPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>durationSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>positionMode</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>flags</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MoveSegment.Translate(Sansar.Vector,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MoveSegment.Translate(Sansar.Vector,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MoveSegment.Translate(Sansar.Vector,System.Single,Sansar.Simulation.MotionMode,Sansar.Simulation.MotionFlags):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>
