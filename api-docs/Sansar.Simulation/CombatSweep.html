@@ -1,0 +1,656 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.CombatSweep</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.CombatSweep">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatSweep:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatSweep:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatSweep:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.CombatSweep">CombatSweep  Struct</h1>
+    <p class="Summary" id="T:Sansar.Simulation.CombatSweep:Summary">Oriented box or capsule swept from FromPosition/FromRotation to ToPosition/ToRotation over one step.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.CombatSweep:Signature">[Sansar.Script.Interface]<br />public struct  <b>CombatSweep</b></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.CombatSweep:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CombatSweep:Docs:Remarks">
+        <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CombatSweep:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ValueType">ValueType</a>.
+							</p>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.CapsuleEnd">CapsuleEnd</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Capsule second local endpoint in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.CapsuleStart">CapsuleStart</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Capsule first local endpoint in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.FromPosition">FromPosition</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Start world position in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.FromRotation">FromRotation</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>
+                  </i>. Start unit world rotation.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.HalfExtents">HalfExtents</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Box half extents in metres; each component at least 0.01.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.Radius">Radius</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Capsule radius in metres, at least 0.01.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.Shape">Shape</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatShape.html">CombatShape</a>
+                  </i>. Sweep shape: Box or Capsule only.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.ToPosition">ToPosition</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. End world position in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatSweep.ToRotation">ToRotation</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>
+                  </i>. End unit world rotation.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatSweep.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion)">Box</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>)<nobr> : <a href="../Sansar.Simulation/CombatSweep.html">CombatSweep</a></nobr><blockquote>Creates an oriented box sweep from FromPosition/FromRotation to ToPosition/ToRotation.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatSweep.Capsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion)">Capsule</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>)<nobr> : <a href="../Sansar.Simulation/CombatSweep.html">CombatSweep</a></nobr><blockquote>Creates an oriented capsule sweep from FromPosition/FromRotation to ToPosition/ToRotation.</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.CombatSweep:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.CombatSweep.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion)">Box Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatSweep.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):member">
+          <div class="msummary">Creates an oriented box sweep from FromPosition/FromRotation to ToPosition/ToRotation.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatSweep.html">CombatSweep</a> <b>Box</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> halfExtents, <a href="../Sansar/Vector.html">Sansar.Vector</a> fromPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> fromRotation, <a href="../Sansar/Vector.html">Sansar.Vector</a> toPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> toRotation)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatSweep.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Parameters">
+            <dl>
+              <dt>
+                <i>halfExtents</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatSweep.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatSweep.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatSweep.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatSweep.Capsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion)">Capsule Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatSweep.Capsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):member">
+          <div class="msummary">Creates an oriented capsule sweep from FromPosition/FromRotation to ToPosition/ToRotation.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatSweep.html">CombatSweep</a> <b>Capsule</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> localStart, <a href="../Sansar/Vector.html">Sansar.Vector</a> localEnd, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> radius, <a href="../Sansar/Vector.html">Sansar.Vector</a> fromPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> fromRotation, <a href="../Sansar/Vector.html">Sansar.Vector</a> toPosition, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> toRotation)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatSweep.Capsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Parameters">
+            <dl>
+              <dt>
+                <i>localStart</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>localEnd</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>radius</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>fromRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toPosition</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>toRotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatSweep.Capsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatSweep.Capsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatSweep.Capsule(Sansar.Vector,Sansar.Vector,System.Single,Sansar.Vector,Sansar.Quaternion,Sansar.Vector,Sansar.Quaternion):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.CapsuleEnd">CapsuleEnd Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.CapsuleEnd:member">
+          <div class="msummary">Capsule second local endpoint in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>CapsuleEnd</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.CapsuleEnd:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.CapsuleEnd:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.CapsuleStart">CapsuleStart Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.CapsuleStart:member">
+          <div class="msummary">Capsule first local endpoint in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>CapsuleStart</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.CapsuleStart:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.CapsuleStart:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.FromPosition">FromPosition Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.FromPosition:member">
+          <div class="msummary">Start world position in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>FromPosition</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.FromPosition:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.FromPosition:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.FromRotation">FromRotation Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.FromRotation:member">
+          <div class="msummary">Start unit world rotation.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> <b>FromRotation</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.FromRotation:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.FromRotation:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.HalfExtents">HalfExtents Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.HalfExtents:member">
+          <div class="msummary">Box half extents in metres; each component at least 0.01.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>HalfExtents</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.HalfExtents:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.HalfExtents:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.Radius">Radius Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.Radius:member">
+          <div class="msummary">Capsule radius in metres, at least 0.01.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Radius</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.Radius:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.Radius:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.Shape">Shape Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.Shape:member">
+          <div class="msummary">Sweep shape: Box or Capsule only.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatShape.html">CombatShape</a> <b>Shape</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.Shape:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.Shape:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.ToPosition">ToPosition Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.ToPosition:member">
+          <div class="msummary">End world position in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>ToPosition</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.ToPosition:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.ToPosition:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatSweep.ToRotation">ToRotation Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatSweep.ToRotation:member">
+          <div class="msummary">End unit world rotation.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> <b>ToRotation</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.ToRotation:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatSweep.ToRotation:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

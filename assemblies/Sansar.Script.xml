@@ -3465,6 +3465,28 @@
             </summary>
             <returns>Returns the current thread ticks as returned by <see cref="M:Sansar.Microthreading.Microthread.GetCurrentThreadTicks"/>.</returns>
         </member>
+        <member name="F:Sansar.Microthreading.Microthread.StackGuardHeadroom">
+            <summary>
+            Stack kept free below the deepest point script code may reach: room for the yield check's native
+            callees, the frames between two checks, Mono's exception throw and unwind, and the runtime's own
+            guard area.
+            </summary>
+        </member>
+        <member name="F:Sansar.Microthreading.Microthread.StackGuardBand">
+            <summary>
+            Width of the band just under the limit where a check throws. Runaway recursion makes its first check
+            past the limit inside this band. The guard's exception is thrown from below a pad of this size, so
+            the finally and Dispose code that Mono then runs on top of its native unwind frames always starts
+            beneath the band, and its checks do not throw again.
+            </summary>
+        </member>
+        <member name="F:Sansar.Microthreading.Microthread.StackGuardFloor">
+            <summary>
+            Stack kept free below the deepest point that finally and Dispose code may reach while the guard's
+            exception unwinds. Below this, every check throws. A throw and catch near the end of the stack needs
+            about 8 KiB under Mono on Linux.
+            </summary>
+        </member>
         <member name="M:Sansar.Microthreading.Microthread.Dispose">
             <summary>
             Disposes resources used by this microthread.

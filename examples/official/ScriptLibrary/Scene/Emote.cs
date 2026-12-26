@@ -38,6 +38,10 @@ namespace ScriptLibrary
         [DefaultValue(false)]
         public readonly bool UpperBodyOnly;
 
+        [Tooltip("True to animate only the face and leave the body as it is. The animation needs a face; this overrides Upper Body Only.")]
+        [DefaultValue(false)]
+        public readonly bool FaceOnly;
+
         [Tooltip("If false, the animation will not play for VR users who have their hands enabled. Useful to avoid upper body animations which would overrule the user's hand positions.")]
         [DisplayName("Allow in VR")]
         [DefaultValue(true)]
@@ -84,7 +88,7 @@ If StartEnabled is false then the script will not respond to commands until an (
                             ScenePrivate.FindObject(data.Data.AsInterface<ISimpleData>().AgentInfo.ObjectId).TryGetFirstComponent(out cc);
                             if(cc != null)
                             {
-                                cc.PlayAnimation(Animation, (Repeat ? AnimationPlaybackMode.Loop : AnimationPlaybackMode.PlayOnce), (UpperBodyOnly ? AnimationBoneSubset.Subset1 : AnimationBoneSubset.Full), AnimationSpeed);
+                                cc.PlayAnimation(Animation, (Repeat ? AnimationPlaybackMode.Loop : AnimationPlaybackMode.PlayOnce), (FaceOnly ? AnimationBoneSubset.Face : UpperBodyOnly ? AnimationBoneSubset.Subset1 : AnimationBoneSubset.Full), AnimationSpeed);
                             }
                         }
                     }
@@ -99,7 +103,8 @@ If StartEnabled is false then the script will not respond to commands until an (
                         ScenePrivate.FindObject(data.Data.AsInterface<ISimpleData>().AgentInfo.ObjectId).TryGetFirstComponent(out cc);
                         if(cc != null)
                         {
-                            cc.StopAnimations();
+                            if (FaceOnly) cc.StopAnimations(AnimationBoneSubset.Face);
+                            else cc.StopAnimations();
                         }
                     }
                     catch{}

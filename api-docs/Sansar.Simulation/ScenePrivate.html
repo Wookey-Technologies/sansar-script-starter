@@ -400,6 +400,18 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.ScenePrivate.Motion">Motion</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/Motion.html">Motion</a>
+                  </i>. Batch native motion service for installing engine-driven looping motions and bulk pose/move operations. Available to scene scripts only.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.ScenePrivate.Reactions">Reactions</a>
                   </b>
                 </td>
@@ -825,7 +837,7 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode)">ClearPrecipitation</a>
-                  </b>(<a href="../Sansar.Simulation/PrecipitationFields.html">PrecipitationFields</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Clears selected targets to zero intensity, zero wind and Rain, with independent release schedules.</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/PrecipitationFields.html">PrecipitationFields</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Releases selected fields to the scene's saved weather, or to no rain, no wind, Rain and flake size 0.3 where it sets none.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -835,7 +847,7 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">ClearPrecipitation</a>
-                  </b>(<a href="../Sansar.Simulation/PrecipitationFields.html">PrecipitationFields</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Clears selected targets to zero intensity, zero wind and Rain, with independent release schedules.</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/PrecipitationFields.html">PrecipitationFields</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Releases selected fields to the scene's saved weather, or to no rain, no wind, Rain and flake size 0.3 where it sets none.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1317,6 +1329,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.ScenePrivate.GetPurchases(System.Guid,System.Guid,System.DateTime,System.Action{Sansar.Simulation.ScenePrivate.PurchasesData})">GetPurchases</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.DateTime">DateTime</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;ScenePrivate.PurchasesData&gt;</a>)<blockquote>Looks up the current experience owner's paid sales, newest first.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.GetSphereClosestPoints(System.Single,Sansar.Vector,System.Single)">GetSphereClosestPoints</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<nobr> : <a href="../Sansar.Simulation/RayCastHit.html">RayCastHit</a>[]</nobr><blockquote>Extends a sphere with the given radius the maximum distance and returns any hits.
             </blockquote></td>
@@ -1499,6 +1521,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.ScenePrivate.PayReward(System.String,System.Guid,System.Int32,System.String,System.Action{Sansar.Simulation.ScenePrivate.PayRewardData})">PayReward</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;ScenePrivate.PayRewardData&gt;</a>)<blockquote>Pays a persona from the experience owner's linked game wallet. Requires script approval.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.PerformIndexedMediaAction(Sansar.Simulation.MediaAction,System.Int32)">PerformIndexedMediaAction</a>
                   </b>(<a href="../Sansar.Simulation/MediaAction.html">MediaAction</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>)<blockquote>Performs a specific action on the indexed media surface.</blockquote></td>
               </tr>
@@ -1591,6 +1623,16 @@
                   <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.PlayStreamAtPosition(Sansar.Simulation.StreamChannel,Sansar.Vector,System.Single)">PlayStreamAtPosition</a>
                   </b>(<a href="../Sansar.Simulation/StreamChannel.html">StreamChannel</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<nobr> : <a href="../Sansar.Simulation/PlayHandle.html">PlayHandle</a></nobr><blockquote>Play web audio stream at specified position.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.ScenePrivate.RaiseStimulus(Sansar.Simulation.NpcStimulus,Sansar.Vector,System.Single)">RaiseStimulus</a>
+                  </b>(<a href="../Sansar.Simulation/NpcStimulus.html">NpcStimulus</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<blockquote>Makes nearby NPCs notice something, such as an alarm bell.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1802,7 +1844,7 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode)">SetPrecipitation</a>
-                  </b>(<a href="../Sansar.Simulation/PrecipitationProperties.html">PrecipitationProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Queues a sparse instance-local rain patch. Values are copied at admission.</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/PrecipitationProperties.html">PrecipitationProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>)<blockquote>Queues a sparse instance-local rain or snow patch. Values are copied at admission.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1812,7 +1854,7 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetPrecipitation</a>
-                  </b>(<a href="../Sansar.Simulation/PrecipitationProperties.html">PrecipitationProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Queues a sparse instance-local rain patch. Values are copied at admission.</blockquote></td>
+                  </b>(<a href="../Sansar.Simulation/PrecipitationProperties.html">PrecipitationProperties</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Queues a sparse instance-local rain or snow patch. Values are copied at admission.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -2001,6 +2043,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.ScenePrivate.SetWorldFact(System.String,System.Boolean)">SetWorldFact</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Sets a named true or false fact that every NPC in the scene can use.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.ShakeCameraAtPosition(Sansar.Vector,System.Single,Sansar.Simulation.CameraShakeSettings)">ShakeCameraAtPosition</a>
                   </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/CameraShakeSettings.html">CameraShakeSettings</a>)<nobr> : <a href="../Sansar.Simulation/CameraShakeHandle.html">CameraShakeHandle</a></nobr><blockquote>Requests a shake for current players, attenuated by camera distance from a world position.</blockquote></td>
               </tr>
@@ -2033,6 +2085,16 @@
                   <b>
                     <a href="#M:Sansar.Simulation.ScenePrivate.StopMedia(System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">StopMedia</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a>)<blockquote>Stops and clears media playback on the given channel for everyone in the scene, reporting completion to a handler.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean)">SubscribeToEncounterChanged</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;EncounterChangedData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to EncounterChanged Events.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -3239,7 +3301,7 @@
         </blockquote>
         <h3 id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode)">ClearPrecipitation Method</h3>
         <blockquote id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode):member">
-          <div class="msummary">Clears selected targets to zero intensity, zero wind and Rain, with independent release schedules.</div>
+          <div class="msummary">Releases selected fields to the scene's saved weather, or to no rain, no wind, Rain and flake size 0.3 where it sets none.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearPrecipitation</b> (<a href="../Sansar.Simulation/PrecipitationFields.html">PrecipitationFields</a> fields, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> seconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -3260,7 +3322,11 @@
             </dl>
           </blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode):Remarks">None succeeds without mutation. Duration is finite 0..3600 seconds. Completion means committed and queued.</div>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode):Remarks">None succeeds without mutation. Duration is finite 0..3600 seconds. Fields release on independent schedules.
+            The type decision uses the target intensity after the clear: the saved intensity when Intensity is cleared, otherwise the
+            scripted one still in force. When that target is zero, falling snow or rain keeps its look until it has faded out. When it
+            is above zero and the resulting type differs, that type rolls in from zero as in SetPrecipitation.
+            Completion means committed and queued.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -3268,7 +3334,7 @@
         </blockquote>
         <h3 id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">ClearPrecipitation Method</h3>
         <blockquote id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):member">
-          <div class="msummary">Clears selected targets to zero intensity, zero wind and Rain, with independent release schedules.</div>
+          <div class="msummary">Releases selected fields to the scene's saved weather, or to no rain, no wind, Rain and flake size 0.3 where it sets none.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearPrecipitation</b> (<a href="../Sansar.Simulation/PrecipitationFields.html">PrecipitationFields</a> fields, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> seconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -3293,7 +3359,11 @@
             </dl>
           </blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">None succeeds without mutation. Duration is finite 0..3600 seconds. Completion means committed and queued.</div>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">None succeeds without mutation. Duration is finite 0..3600 seconds. Fields release on independent schedules.
+            The type decision uses the target intensity after the clear: the saved intensity when Intensity is cleared, otherwise the
+            scripted one still in force. When that target is zero, falling snow or rain keeps its look until it has faded out. When it
+            is above zero and the resulting type differs, that type rolls in from zero as in SetPrecipitation.
+            Completion means committed and queued.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.ClearPrecipitation(Sansar.Simulation.PrecipitationFields,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -4782,6 +4852,39 @@ public class MediaPlayerExample : SceneObjectScript
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.ScenePrivate.GetPurchases(System.Guid,System.Guid,System.DateTime,System.Action{Sansar.Simulation.ScenePrivate.PurchasesData})">GetPurchases Method</h3>
+        <blockquote id="M:Sansar.Simulation.ScenePrivate.GetPurchases(System.Guid,System.Guid,System.DateTime,System.Action{Sansar.Simulation.ScenePrivate.PurchasesData}):member">
+          <div class="msummary">Looks up the current experience owner's paid sales, newest first.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>GetPurchases</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a> listingId, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a> buyerPersonaId, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.DateTime">DateTime</a> since, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;ScenePrivate.PurchasesData&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ScenePrivate.GetPurchases(System.Guid,System.Guid,System.DateTime,System.Action{Sansar.Simulation.ScenePrivate.PurchasesData}):Parameters">
+            <dl>
+              <dt>
+                <i>listingId</i>
+              </dt>
+              <dd>The owner's in-world listing.</dd>
+              <dt>
+                <i>buyerPersonaId</i>
+              </dt>
+              <dd>The buyer persona to look up.</dd>
+              <dt>
+                <i>since</i>
+              </dt>
+              <dd>UTC start time, clamped to the past 30 days. Unspecified times are treated as UTC.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Receives up to 50 receipts.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.GetPurchases(System.Guid,System.Guid,System.DateTime,System.Action{Sansar.Simulation.ScenePrivate.PurchasesData}):Remarks">Limited to ten calls per second per scene. Unavailable in edit mode.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.GetPurchases(System.Guid,System.Guid,System.DateTime,System.Action{Sansar.Simulation.ScenePrivate.PurchasesData}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.ScenePrivate.GetSphereClosestPoints(System.Single,Sansar.Vector,System.Single)">GetSphereClosestPoints Method</h3>
         <blockquote id="M:Sansar.Simulation.ScenePrivate.GetSphereClosestPoints(System.Single,Sansar.Vector,System.Single):member">
           <div class="msummary">Extends a sphere with the given radius the maximum distance and returns any hits.
@@ -5129,6 +5232,24 @@ public class MediaPlayerExample : SceneObjectScript
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.ScenePrivate.Motion">Motion Property</h3>
+        <blockquote id="P:Sansar.Simulation.ScenePrivate.Motion:member">
+          <div class="msummary">Batch native motion service for installing engine-driven looping motions and bulk pose/move operations. Available to scene scripts only.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/Motion.html">Motion</a> <b>Motion</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.ScenePrivate.Motion:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.ScenePrivate.Motion:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.ScenePrivate.Motion:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.ScenePrivate.OverrideAudioStream(System.String)">OverrideAudioStream Method</h3>
         <blockquote id="M:Sansar.Simulation.ScenePrivate.OverrideAudioStream(System.String):member">
           <div class="msummary">Overrides source of web audio streams.</div>
@@ -5354,6 +5475,48 @@ public class MediaPlayerExample : SceneObjectScript
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.OverrideMediaSource(System.String,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Applies to all agents in this scene.  NOTE: this will cause a few seconds of silence while restarting the stream.  To avoid silence, assign URLs in your SceneSettings instead, which will pre-load them.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.OverrideMediaSource(System.String,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.ScenePrivate.PayReward(System.String,System.Guid,System.Int32,System.String,System.Action{Sansar.Simulation.ScenePrivate.PayRewardData})">PayReward Method</h3>
+        <blockquote id="M:Sansar.Simulation.ScenePrivate.PayReward(System.String,System.Guid,System.Int32,System.String,System.Action{Sansar.Simulation.ScenePrivate.PayRewardData}):member">
+          <div class="msummary">Pays a persona from the experience owner's linked game wallet. Requires script approval.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface(Restricted=true)]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>PayReward</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> walletName, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a> recipientPersonaId, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> amount, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> idempotencyKey, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;ScenePrivate.PayRewardData&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ScenePrivate.PayReward(System.String,System.Guid,System.Int32,System.String,System.Action{Sansar.Simulation.ScenePrivate.PayRewardData}):Parameters">
+            <dl>
+              <dt>
+                <i>walletName</i>
+              </dt>
+              <dd>Owner's wallet name.</dd>
+              <dt>
+                <i>recipientPersonaId</i>
+              </dt>
+              <dd>Any recipient persona, including one who left the world.</dd>
+              <dt>
+                <i>amount</i>
+              </dt>
+              <dd>Whole S$ from 1 through 100,000. The wallet also pays tax.</dd>
+              <dt>
+                <i>idempotencyKey</i>
+              </dt>
+              <dd>1 to 64 printable ASCII characters, unique per wallet and experience.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Receives the verified payout result.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.PayReward(System.String,System.Guid,System.Int32,System.String,System.Action{Sansar.Simulation.ScenePrivate.PayRewardData}):Remarks">Call once per winner. The region queues up to 100 outstanding payouts per scene,
+            sends up to ten per second and runs one at a time per wallet. It retries uncertain results
+            after 2, 4, 8, 15 and 30 seconds. Pending means the platform has already retried. For a later
+            check, keep the same key, wallet, script, recipient and amount. Changed inputs conflict.
+            Failed proves this key can never pay. A new attempt then needs a new key. A denial before
+            approval does not reserve the key. Notify winners only after Ok. Unavailable in edit mode.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.PayReward(System.String,System.Guid,System.Int32,System.String,System.Action{Sansar.Simulation.ScenePrivate.PayRewardData}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -5751,6 +5914,88 @@ public class MediaPlayerExample : SceneObjectScript
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.PlayStreamAtPosition(Sansar.Simulation.StreamChannel,Sansar.Vector,System.Single):Remarks">Plays for all agents in this scene.  By setting an absolute position, the location of this sound will be static.  If you want the sound to move, you must play the sound on an audio component and move the audio component.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.PlayStreamAtPosition(Sansar.Simulation.StreamChannel,Sansar.Vector,System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.ScenePrivate.RaiseStimulus(Sansar.Simulation.NpcStimulus,Sansar.Vector,System.Single)">RaiseStimulus Method</h3>
+        <blockquote id="M:Sansar.Simulation.ScenePrivate.RaiseStimulus(Sansar.Simulation.NpcStimulus,Sansar.Vector,System.Single):member">
+          <div class="msummary">Makes nearby NPCs notice something, such as an alarm bell.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>RaiseStimulus</b> (<a href="../Sansar.Simulation/NpcStimulus.html">NpcStimulus</a> kind, <a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> radius)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ScenePrivate.RaiseStimulus(Sansar.Simulation.NpcStimulus,Sansar.Vector,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>kind</i>
+              </dt>
+              <dd>What the NPCs notice.</dd>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>Where it happens. NPCs look here, or flee from here.</dd>
+              <dt>
+                <i>radius</i>
+              </dt>
+              <dd>How far away NPCs notice it, in meters. Must be greater than zero.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.RaiseStimulus(Sansar.Simulation.NpcStimulus,Sansar.Vector,System.Single):Remarks">Each NPC reacts once, by its own reaction profile. An alarm makes skittish NPCs flee while the others stop and watch.
+            They return to their routines afterwards. Walls do not block a stimulus.
+            <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
+ * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
+ */
+using Sansar.Script;
+using Sansar.Simulation;
+
+/// &lt;summary&gt;An alarm bell. Skittish NPCs flee, the others stop and watch.&lt;/summary&gt;
+/// &lt;remarks&gt;While it rings, routine rows with the world fact condition bell_ringing == true are open. Give a
+/// marshal such a row, first in the list, to send them to the bell. Lines can use the same facts, such as
+/// &lt;c&gt;=&gt; Marshal: Who rang that? when: $world.bell_ringing&lt;/c&gt;&lt;/remarks&gt;
+public class NpcAlarmBellExample : SceneObjectScript
+{
+    [DefaultValue("Ring the bell")]
+    public Interaction Bell;
+
+    [DefaultValue(60f), Range(1f, 200f)]
+    public float Radius = 60f;
+
+    [DefaultValue(30f), Range(1f, 120f)]
+    public float RingSeconds = 30f;
+
+    private bool ringing;
+
+    public override void Init()
+    {
+        Bell.Subscribe(data =&gt; StartCoroutine(Ring));
+        // A line such as "They say the forge is quiet now. when: $world.boss_defeated" opens after the win.
+        ScenePrivate.SubscribeToEncounterChanged(0, data =&gt;
+        {
+            if (data.Change == EncounterChange.Defeated) ScenePrivate.SetWorldFact("boss_defeated", true);
+        });
+    }
+
+    private void Ring()
+    {
+        if (ringing) return;
+        ringing = true;
+        try
+        {
+            ScenePrivate.SetWorldFact("bell_ringing", true);
+            ScenePrivate.RaiseStimulus(NpcStimulus.Alarm, ObjectPrivate.Position, Radius);
+            Wait(RingSeconds);
+        }
+        finally
+        {
+            // Whatever happens above, the bell stops and can be rung again.
+            ScenePrivate.SetWorldFact("bell_ringing", false);
+            ringing = false;
+        }
+    }
+}
+</pre></td></tr></table></div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.RaiseStimulus(Sansar.Simulation.NpcStimulus,Sansar.Vector,System.Single):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -6405,7 +6650,7 @@ public class MediaPlayerExample : SceneObjectScript
         </blockquote>
         <h3 id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode)">SetPrecipitation Method</h3>
         <blockquote id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode):member">
-          <div class="msummary">Queues a sparse instance-local rain patch. Values are copied at admission.</div>
+          <div class="msummary">Queues a sparse instance-local rain or snow patch. Values are copied at admission.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetPrecipitation</b> (<a href="../Sansar.Simulation/PrecipitationProperties.html">PrecipitationProperties</a> properties, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> seconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -6414,7 +6659,7 @@ public class MediaPlayerExample : SceneObjectScript
               <dt>
                 <i>properties</i>
               </dt>
-              <dd>Selected fields: intensity 0..1, horizontal wind magnitude at most 20 m/s, vertical wind -2..2 m/s; Rain only.</dd>
+              <dd>Selected fields: intensity 0..1, horizontal wind magnitude at most 20 m/s, vertical wind -2..2 m/s; Rain or Snow; snow flake size 0..1.</dd>
               <dt>
                 <i>seconds</i>
               </dt>
@@ -6426,8 +6671,13 @@ public class MediaPlayerExample : SceneObjectScript
             </dl>
           </blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode):Remarks">Invalid requests fail atomically. Fields retain independent schedules and retarget from current values.
-            Completion reports committed and queued delivery, not fade completion. Older peers stay off.
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode):Remarks">Invalid requests fail atomically. Fields retain independent schedules and retarget from current values, except that
+            a type change restarts intensity. While the target intensity is above zero, the old type stops at once and the new type
+            rolls in from zero to that target over the given seconds, or two seconds when that is zero. This also applies when the
+            patch selects only Type, and during an intensity fade. With Step and positive seconds, the type changes at commit and the
+            intensity at midpoint; with zero seconds the two-second linear roll-in applies.
+            With a target intensity of zero, the old type finishes its fade. Rain ignores flake size.
+            Completion reports committed and queued delivery, not fade completion.
             Camera-local rendering is client-side; no drop or camera traffic. Requires the next hosted compiler release.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode):Version Information">
@@ -6436,7 +6686,7 @@ public class MediaPlayerExample : SceneObjectScript
         </blockquote>
         <h3 id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent})">SetPrecipitation Method</h3>
         <blockquote id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):member">
-          <div class="msummary">Queues a sparse instance-local rain patch. Values are copied at admission.</div>
+          <div class="msummary">Queues a sparse instance-local rain or snow patch. Values are copied at admission.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetPrecipitation</b> (<a href="../Sansar.Simulation/PrecipitationProperties.html">PrecipitationProperties</a> properties, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> seconds, <a href="../Sansar.Simulation/InterpolationMode.html">InterpolationMode</a> mode, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.OperationCompleteEvent&gt;</a> handler)</div>
           <h4 class="Subsection">Parameters</h4>
@@ -6445,7 +6695,7 @@ public class MediaPlayerExample : SceneObjectScript
               <dt>
                 <i>properties</i>
               </dt>
-              <dd>Selected fields: intensity 0..1, horizontal wind magnitude at most 20 m/s, vertical wind -2..2 m/s; Rain only.</dd>
+              <dd>Selected fields: intensity 0..1, horizontal wind magnitude at most 20 m/s, vertical wind -2..2 m/s; Rain or Snow; snow flake size 0..1.</dd>
               <dt>
                 <i>seconds</i>
               </dt>
@@ -6461,8 +6711,13 @@ public class MediaPlayerExample : SceneObjectScript
             </dl>
           </blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Invalid requests fail atomically. Fields retain independent schedules and retarget from current values.
-            Completion reports committed and queued delivery, not fade completion. Older peers stay off.
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Remarks">Invalid requests fail atomically. Fields retain independent schedules and retarget from current values, except that
+            a type change restarts intensity. While the target intensity is above zero, the old type stops at once and the new type
+            rolls in from zero to that target over the given seconds, or two seconds when that is zero. This also applies when the
+            patch selects only Type, and during an intensity fade. With Step and positive seconds, the type changes at commit and the
+            intensity at midpoint; with zero seconds the two-second linear roll-in applies.
+            With a target intensity of zero, the old type finishes its fade. Rain ignores flake size.
+            Completion reports committed and queued delivery, not fade completion.
             Camera-local rendering is client-side; no drop or camera traffic. Requires the next hosted compiler release.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetPrecipitation(Sansar.Simulation.PrecipitationProperties,System.Single,Sansar.Simulation.InterpolationMode,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
@@ -6544,6 +6799,17 @@ public class PrecipitationExample : SceneObjectScript
         });
         // Wind-only writes preserve the intensity schedule. Clear selected
         // fields when the controller releases them, as in StopRain below.
+    }
+
+    public void StartSnow()
+    {
+        // The rain stops at once and snow builds from nothing over eight seconds.
+        ScenePrivate.SetPrecipitation(new PrecipitationProperties {
+            Fields = PrecipitationFields.Type | PrecipitationFields.Intensity | PrecipitationFields.FlakeSize,
+            Type = PrecipitationType.Snow,
+            Intensity = 0.7f,
+            FlakeSize = 0.8f // 0 is fine flakes, 1 is big clumps
+        }, 8.0f, InterpolationMode.Linear);
     }
 
     public void StopRain()
@@ -7206,6 +7472,88 @@ public class SurfaceWetnessExample : SceneObjectScript
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.ScenePrivate.SetWorldFact(System.String,System.Boolean)">SetWorldFact Method</h3>
+        <blockquote id="M:Sansar.Simulation.ScenePrivate.SetWorldFact(System.String,System.Boolean):member">
+          <div class="msummary">Sets a named true or false fact that every NPC in the scene can use.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetWorldFact</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> name, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> value)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ScenePrivate.SetWorldFact(System.String,System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>name</i>
+              </dt>
+              <dd>The fact's name, without the world prefix. Up to 64 letters, digits, underscores and dots.
+            It starts with a letter or underscore, and a letter, digit or underscore follows every dot.
+            The names weather and season belong to the scene, and so does every name that starts with time., weather. or season.
+            The prefixes world., npc. and player. are reserved too.</dd>
+              <dt>
+                <i>value</i>
+              </dt>
+              <dd>The new value.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetWorldFact(System.String,System.Boolean):Remarks">Bark and dialogue lines read the fact with a dollar sign and the prefix world, as in the example.
+            Routine rows can require it with a world fact condition. A fact that was never set counts as false in lines, and
+            a routine row that requires it stays closed. Facts last until the scene restarts.
+            <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
+ * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
+ */
+using Sansar.Script;
+using Sansar.Simulation;
+
+/// &lt;summary&gt;An alarm bell. Skittish NPCs flee, the others stop and watch.&lt;/summary&gt;
+/// &lt;remarks&gt;While it rings, routine rows with the world fact condition bell_ringing == true are open. Give a
+/// marshal such a row, first in the list, to send them to the bell. Lines can use the same facts, such as
+/// &lt;c&gt;=&gt; Marshal: Who rang that? when: $world.bell_ringing&lt;/c&gt;&lt;/remarks&gt;
+public class NpcAlarmBellExample : SceneObjectScript
+{
+    [DefaultValue("Ring the bell")]
+    public Interaction Bell;
+
+    [DefaultValue(60f), Range(1f, 200f)]
+    public float Radius = 60f;
+
+    [DefaultValue(30f), Range(1f, 120f)]
+    public float RingSeconds = 30f;
+
+    private bool ringing;
+
+    public override void Init()
+    {
+        Bell.Subscribe(data =&gt; StartCoroutine(Ring));
+        // A line such as "They say the forge is quiet now. when: $world.boss_defeated" opens after the win.
+        ScenePrivate.SubscribeToEncounterChanged(0, data =&gt;
+        {
+            if (data.Change == EncounterChange.Defeated) ScenePrivate.SetWorldFact("boss_defeated", true);
+        });
+    }
+
+    private void Ring()
+    {
+        if (ringing) return;
+        ringing = true;
+        try
+        {
+            ScenePrivate.SetWorldFact("bell_ringing", true);
+            ScenePrivate.RaiseStimulus(NpcStimulus.Alarm, ObjectPrivate.Position, Radius);
+            Wait(RingSeconds);
+        }
+        finally
+        {
+            // Whatever happens above, the bell stops and can be rung again.
+            ScenePrivate.SetWorldFact("bell_ringing", false);
+            ringing = false;
+        }
+    }
+}
+</pre></td></tr></table></div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SetWorldFact(System.String,System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.ScenePrivate.ShakeCameraAtPosition(Sansar.Vector,System.Single,Sansar.Simulation.CameraShakeSettings)">ShakeCameraAtPosition Method</h3>
         <blockquote id="M:Sansar.Simulation.ScenePrivate.ShakeCameraAtPosition(Sansar.Vector,System.Single,Sansar.Simulation.CameraShakeSettings):member">
           <div class="msummary">Requests a shake for current players, attenuated by camera distance from a world position.</div>
@@ -7457,6 +7805,47 @@ public class CameraShakeExample : SceneObjectScript
             Shares the per-scene media rate limit (5 calls per 10 seconds) with <a href="../Sansar.Simulation/ScenePrivate.html#M:Sansar.Simulation.ScenePrivate.PlayMedia(System.Int32,System.String,Sansar.Simulation.MediaOptions,System.Action{Sansar.Script.OperationCompleteEvent})">ScenePrivate.PlayMedia(int, string, MediaOptions, Action&lt;Sansar.Script.OperationCompleteEvent&gt;)</a> and <a href="../Sansar.Simulation/ScenePrivate.html#M:Sansar.Simulation.ScenePrivate.OverrideMediaSource(System.String,System.Int32,System.Int32,System.Action{Sansar.Script.OperationCompleteEvent})">ScenePrivate.OverrideMediaSource(string, int, int, Action&lt;Sansar.Script.OperationCompleteEvent&gt;)</a>.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.StopMedia(System.Int32,System.Action{Sansar.Script.OperationCompleteEvent}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean)">SubscribeToEncounterChanged Method</h3>
+        <blockquote id="M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean):member">
+          <div class="msummary">Subscribes to EncounterChanged Events.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>SubscribeToEncounterChanged</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a> EncounterId, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;EncounterChangedData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/EncounterChangedData.html">EncounterChangedData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>EncounterId</i>
+              </dt>
+              <dd> Component identifier within this scene instance. Subscribe with zero to match any encounter.</dd>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback which is executed when the event completes.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional, set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean):Remarks">
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.ScenePrivate.SubscribeToEncounterChanged(System.UInt64,System.Action{Sansar.Simulation.EncounterChangedData},System.Boolean):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

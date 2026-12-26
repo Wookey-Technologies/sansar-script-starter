@@ -234,6 +234,36 @@
           <div class="SubsectionBox">
             <table class="TypeMembers">
               <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HudLayer.DismissBehavior">DismissBehavior</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/HudDismissBehavior.html">HudDismissBehavior</a>
+                  </i>. Controls how Esc, the mode chip and gamepad exit dismiss this private layer. Default <a href="../Sansar.Simulation/HudDismissBehavior.html#F:Sansar.Simulation.HudDismissBehavior.ReturnToGame">HudDismissBehavior.ReturnToGame</a>.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HudLayer.HideModeChip">HideModeChip</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Hides the platform mode chip on desktop while this private layer owns Game UI mode. Default false.</td>
+              </tr>
+              <tr valign="top">
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
@@ -246,6 +276,21 @@
                   </i>. 
             Whether or not this interface is valid.
              (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.HudLayer.PointerOnly">PointerOnly</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Allows buttons and controls on this private layer to accept pointer and touch input whenever the cursor is free, without entering or owning Game UI mode. Default false.</td>
               </tr>
             </table>
           </div>
@@ -1033,6 +1078,43 @@ public class HudInventoryExample : SceneObjectScript
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.HudLayer.DismissBehavior">DismissBehavior Property</h3>
+        <blockquote id="P:Sansar.Simulation.HudLayer.DismissBehavior:member">
+          <div class="msummary">Controls how Esc, the mode chip and gamepad exit dismiss this private layer. Default <a href="../Sansar.Simulation/HudDismissBehavior.html#F:Sansar.Simulation.HudDismissBehavior.ReturnToGame">HudDismissBehavior.ReturnToGame</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/HudDismissBehavior.html">HudDismissBehavior</a> <b>DismissBehavior</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudLayer.DismissBehavior:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudLayer.DismissBehavior:Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>The value is outside <a href="../Sansar.Simulation/HudDismissBehavior.html">Sansar.Simulation.HudDismissBehavior</a>.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.InvalidOperationException">InvalidOperationException</a>
+                </td>
+                <td>This layer is broadcast, disposed, foreign, or belongs to a stopped script or world.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudLayer.DismissBehavior:Remarks">Private layers only. <a href="../Sansar.Simulation/HudDismissBehavior.html#F:Sansar.Simulation.HudDismissBehavior.NotifyOnly">HudDismissBehavior.NotifyOnly</a> raises HudDismissed for this layer without entering mouse-look or latching the dismissed state on the first press; if the same owner remains open on a second deliberate Esc, gamepad B, or chip press, the platform releases HUD capture as <a href="../Sansar.Simulation/HudDismissBehavior.html#F:Sansar.Simulation.HudDismissBehavior.ReturnToGame">HudDismissBehavior.ReturnToGame</a> would so players cannot be trapped. Older viewers that do not support layer options use the default behaviour.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudLayer.DismissBehavior:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.HudLayer.Dispose()">Dispose Method</h3>
         <blockquote id="M:Sansar.Simulation.HudLayer.Dispose():member">
           <div class="msummary">Removes this layer and every element from its private player or all broadcast recipients.</div>
@@ -1042,6 +1124,68 @@ public class HudInventoryExample : SceneObjectScript
           <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.Dispose():Remarks">Repeated disposal is harmless. Only the creating active script may dispose a layer.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.HudLayer.Dispose():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HudLayer.HideModeChip">HideModeChip Property</h3>
+        <blockquote id="P:Sansar.Simulation.HudLayer.HideModeChip:member">
+          <div class="msummary">Hides the platform mode chip on desktop while this private layer owns Game UI mode. Default false.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>HideModeChip</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudLayer.HideModeChip:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudLayer.HideModeChip:Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.InvalidOperationException">InvalidOperationException</a>
+                </td>
+                <td>This layer is broadcast, disposed, foreign, or belongs to a stopped script or world.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudLayer.HideModeChip:Remarks">Private layers only. The reserved chip zone stays reserved. In VR, the platform mode chip remains visible so wand users always have a reachable exit. On desktop, the chip may reappear if a <a href="../Sansar.Simulation/HudDismissBehavior.html#F:Sansar.Simulation.HudDismissBehavior.NotifyOnly">HudDismissBehavior.NotifyOnly</a> exit attempt goes unanswered. Older viewers that do not support layer options use the default behaviour.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudLayer.HideModeChip:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.HudLayer.PointerOnly">PointerOnly Property</h3>
+        <blockquote id="P:Sansar.Simulation.HudLayer.PointerOnly:member">
+          <div class="msummary">Allows buttons and controls on this private layer to accept pointer and touch input whenever the cursor is free, without entering or owning Game UI mode. Default false.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>PointerOnly</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudLayer.PointerOnly:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.HudLayer.PointerOnly:Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.InvalidOperationException">InvalidOperationException</a>
+                </td>
+                <td>This layer is broadcast, disposed, foreign, or belongs to a stopped script or world.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudLayer.PointerOnly:Remarks">Private layers only. No mode chip, no Esc capture, and skipped by shortcuts, keyboard focus/navigation and gamepad routing. Older viewers that do not support layer options use the default behaviour (including default rendering and input admission).</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.HudLayer.PointerOnly:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

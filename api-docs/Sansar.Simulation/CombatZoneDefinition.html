@@ -1,0 +1,875 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.CombatZoneDefinition</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.CombatZoneDefinition">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatZoneDefinition:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatZoneDefinition:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.CombatZoneDefinition:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.CombatZoneDefinition">CombatZoneDefinition  Struct</h1>
+    <p class="Summary" id="T:Sansar.Simulation.CombatZoneDefinition:Summary">Descriptor for a static or anchor-following periodic combat zone.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.CombatZoneDefinition:Signature">[Sansar.Script.Interface]<br />public struct  <b>CombatZoneDefinition</b></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.CombatZoneDefinition:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CombatZoneDefinition:Docs:Remarks">
+        <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.CombatZoneDefinition:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ValueType">ValueType</a>.
+							</p>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.Application">Application</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a>
+                  </i>. Effect or bundle applied to overlapping targets on each tick. Zones require an effect or bundle.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.CapsuleEnd">CapsuleEnd</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Capsule second local endpoint in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.CapsuleStart">CapsuleStart</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Capsule first local endpoint in metres.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.CategoryMask">CategoryMask</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>
+                  </i>. Match target volumes sharing any of these category bits.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.FollowAnchor">FollowAnchor</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/TargetId.html">TargetId</a>
+                  </i>. Optional target life to follow. Default creates a static zone. If a following zone leaves world bounds, hits are suspended while its lifetime continues.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.HalfExtents">HalfExtents</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. Box half extents in metres; each component at least 0.01.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.LifetimeSeconds">LifetimeSeconds</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>
+                  </i>. Positive exclusive lifetime in seconds, up to 86400.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.PeriodSeconds">PeriodSeconds</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>
+                  </i>. Positive tick period in seconds, up to 86400.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.Position">Position</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Vector.html">Sansar.Vector</a>
+                  </i>. World position for static zones, or local offset from FollowAnchor when valid.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.Radius">Radius</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>
+                  </i>. Sphere or capsule radius in metres, at least 0.01.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.Rotation">Rotation</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>
+                  </i>. Unit world rotation for static zones, or local rotation offset from FollowAnchor when valid.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.CombatZoneDefinition.Shape">Shape</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatShape.html">CombatShape</a>
+                  </i>. Zone shape: Sphere, Box or Capsule.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.CombatZoneDefinition.TickOnSpawn">TickOnSpawn</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether the zone ticks immediately when spawned, in addition to periodic ticks.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatZoneDefinition.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId)">Box</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a>, <a href="../Sansar.Simulation/TargetId.html">TargetId</a>)<nobr> : <a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a></nobr><blockquote>Creates an oriented box periodic zone. When followAnchor is valid, position and rotation are local offsets from the anchor root.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatZoneDefinition.Capsule(Sansar.Vector,Sansar.Vector,Sansar.Vector,System.Single,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId)">Capsule</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a>, <a href="../Sansar.Simulation/TargetId.html">TargetId</a>)<nobr> : <a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a></nobr><blockquote>Creates an oriented capsule periodic zone. When followAnchor is valid, position and rotation are local offsets from the anchor root.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatZoneDefinition.Sphere(Sansar.Vector,System.Single,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId)">Sphere</a>
+                  </b>(<a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a>, <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a>, <a href="../Sansar.Simulation/TargetId.html">TargetId</a>)<nobr> : <a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a></nobr><blockquote>Creates a spherical periodic zone. When followAnchor is valid, position is a local offset from the anchor root.</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.CombatZoneDefinition:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.Application">Application Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.Application:member">
+          <div class="msummary">Effect or bundle applied to overlapping targets on each tick. Zones require an effect or bundle.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a> <b>Application</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Application:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Application:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatZoneDefinition.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId)">Box Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatZoneDefinition.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):member">
+          <div class="msummary">Creates an oriented box periodic zone. When followAnchor is valid, position and rotation are local offsets from the anchor root.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a> <b>Box</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Vector.html">Sansar.Vector</a> halfExtents, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> rotation, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> periodSeconds, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> lifetimeSeconds, <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a> application, <a href="../Sansar.Simulation/TargetId.html">TargetId</a> followAnchor)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>halfExtents</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>rotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>periodSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>lifetimeSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>application</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>followAnchor</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Box(Sansar.Vector,Sansar.Vector,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatZoneDefinition.Capsule(Sansar.Vector,Sansar.Vector,Sansar.Vector,System.Single,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId)">Capsule Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatZoneDefinition.Capsule(Sansar.Vector,Sansar.Vector,Sansar.Vector,System.Single,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):member">
+          <div class="msummary">Creates an oriented capsule periodic zone. When followAnchor is valid, position and rotation are local offsets from the anchor root.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a> <b>Capsule</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="../Sansar/Vector.html">Sansar.Vector</a> localStart, <a href="../Sansar/Vector.html">Sansar.Vector</a> localEnd, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> radius, <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> rotation, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> periodSeconds, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> lifetimeSeconds, <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a> application, <a href="../Sansar.Simulation/TargetId.html">TargetId</a> followAnchor)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Capsule(Sansar.Vector,Sansar.Vector,Sansar.Vector,System.Single,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>localStart</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>localEnd</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>radius</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>rotation</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>periodSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>lifetimeSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>application</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>followAnchor</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Capsule(Sansar.Vector,Sansar.Vector,Sansar.Vector,System.Single,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Capsule(Sansar.Vector,Sansar.Vector,Sansar.Vector,System.Single,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Capsule(Sansar.Vector,Sansar.Vector,Sansar.Vector,System.Single,Sansar.Quaternion,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleEnd">CapsuleEnd Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleEnd:member">
+          <div class="msummary">Capsule second local endpoint in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>CapsuleEnd</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleEnd:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleEnd:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleStart">CapsuleStart Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleStart:member">
+          <div class="msummary">Capsule first local endpoint in metres.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>CapsuleStart</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleStart:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.CapsuleStart:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.CategoryMask">CategoryMask Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.CategoryMask:member">
+          <div class="msummary">Match target volumes sharing any of these category bits.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> <b>CategoryMask</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.CategoryMask:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.CategoryMask:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.FollowAnchor">FollowAnchor Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.FollowAnchor:member">
+          <div class="msummary">Optional target life to follow. Default creates a static zone. If a following zone leaves world bounds, hits are suspended while its lifetime continues.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/TargetId.html">TargetId</a> <b>FollowAnchor</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.FollowAnchor:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.FollowAnchor:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.HalfExtents">HalfExtents Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.HalfExtents:member">
+          <div class="msummary">Box half extents in metres; each component at least 0.01.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>HalfExtents</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.HalfExtents:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.HalfExtents:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.LifetimeSeconds">LifetimeSeconds Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.LifetimeSeconds:member">
+          <div class="msummary">Positive exclusive lifetime in seconds, up to 86400.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> <b>LifetimeSeconds</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.LifetimeSeconds:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.LifetimeSeconds:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.PeriodSeconds">PeriodSeconds Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.PeriodSeconds:member">
+          <div class="msummary">Positive tick period in seconds, up to 86400.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> <b>PeriodSeconds</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.PeriodSeconds:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.PeriodSeconds:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.Position">Position Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.Position:member">
+          <div class="msummary">World position for static zones, or local offset from FollowAnchor when valid.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Vector.html">Sansar.Vector</a> <b>Position</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Position:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Position:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.Radius">Radius Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.Radius:member">
+          <div class="msummary">Sphere or capsule radius in metres, at least 0.01.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> <b>Radius</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Radius:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Radius:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.Rotation">Rotation Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.Rotation:member">
+          <div class="msummary">Unit world rotation for static zones, or local rotation offset from FollowAnchor when valid.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar/Quaternion.html">Sansar.Quaternion</a> <b>Rotation</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Rotation:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Rotation:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatZoneDefinition.Shape">Shape Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatZoneDefinition.Shape:member">
+          <div class="msummary">Zone shape: Sphere, Box or Capsule.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatShape.html">CombatShape</a> <b>Shape</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Shape:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatZoneDefinition.Shape:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatZoneDefinition.Sphere(Sansar.Vector,System.Single,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId)">Sphere Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatZoneDefinition.Sphere(Sansar.Vector,System.Single,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):member">
+          <div class="msummary">Creates a spherical periodic zone. When followAnchor is valid, position is a local offset from the anchor root.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatZoneDefinition.html">CombatZoneDefinition</a> <b>Sphere</b> (<a href="../Sansar/Vector.html">Sansar.Vector</a> position, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> radius, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> periodSeconds, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Double">double</a> lifetimeSeconds, <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a> application, <a href="../Sansar.Simulation/TargetId.html">TargetId</a> followAnchor)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Sphere(Sansar.Vector,System.Single,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Parameters">
+            <dl>
+              <dt>
+                <i>position</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>radius</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>periodSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>lifetimeSeconds</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>application</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>followAnchor</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Sphere(Sansar.Vector,System.Single,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Sphere(Sansar.Vector,System.Single,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatZoneDefinition.Sphere(Sansar.Vector,System.Single,System.Double,System.Double,Sansar.Simulation.CombatApplication,Sansar.Simulation.TargetId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.CombatZoneDefinition.TickOnSpawn">TickOnSpawn Property</h3>
+        <blockquote id="P:Sansar.Simulation.CombatZoneDefinition.TickOnSpawn:member">
+          <div class="msummary">Whether the zone ticks immediately when spawned, in addition to periodic ticks.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>TickOnSpawn</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.CombatZoneDefinition.TickOnSpawn:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.CombatZoneDefinition.TickOnSpawn:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.CombatZoneDefinition.TickOnSpawn:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

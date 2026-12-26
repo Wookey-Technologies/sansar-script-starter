@@ -237,6 +237,18 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.Client.ActiveCameraSelectionId">ActiveCameraSelectionId</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a>
+                  </i>. Identifies the camera selection scripts last made for this client, or 0 if there is none.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.Client.AgentInfo">AgentInfo</a>
                   </b>
                 </td>
@@ -287,6 +299,54 @@
                 <td>[read-only]<div></div></td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsHopControlStyle">SupportsHopControlStyle</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether the connected viewer supports changing the hop control style.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsHops">SupportsHops</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether the viewer supports directed avatar hops and hop choices.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsPromptPurchase">SupportsPromptPurchase</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. True when this client supports checkout, server dismissal and replies.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsScriptCameraCursorAim">SupportsScriptCameraCursorAim</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether this viewer negotiated support for FaceCursor heading (camera activation v4 or later).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.Client.SupportsScriptCameraFollow">SupportsScriptCameraFollow</a>
                   </b>
                 </td>
@@ -294,6 +354,18 @@
                   <i>
                     <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
                   </i>. Whether this viewer supports complete local-player camera follow, including activation v2.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.Client.SupportsScriptCameraFollowContinue">SupportsScriptCameraFollowContinue</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Whether the viewer can continue an active script camera's follow without recapturing (activation v5 or later).</td>
               </tr>
               <tr valign="top">
                 <td>[read-only]<div></div></td>
@@ -355,6 +427,16 @@
                 </td>
                 <td colspan="2">
                   <b>
+                    <a href="#M:Sansar.Simulation.Client.ClearHops()">ClearHops</a>
+                  </b>()<blockquote>Ends hop mode, cancels any active hop, and restores normal avatar movement if the calling script owns hops on this client.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
                     <a href="#M:Sansar.Simulation.Client.ClearTutorialHint()">ClearTutorialHint</a>
                   </b>()<blockquote>
             Clears any scripted tutorial hint being shown to the player
@@ -404,7 +486,27 @@
                 <td colspan="2">
                   <b>
                     <a href="#M:Sansar.Simulation.Client.GetActiveCamera()">GetActiveCamera</a>
-                  </b>()<nobr> : <a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a></nobr><blockquote> Returns the active camera for this instance. </blockquote></td>
+                  </b>()<nobr> : <a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a></nobr><blockquote> Returns the camera scripts last requested for this instance. </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath)">HopTo</a>
+                  </b>(<a href="../Sansar.Simulation/HopPath.html">HopPath</a>)<blockquote>Throws this player along a directed 1-to-4 leg parabolic hop path, interrupting any hop in progress.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">HopTo</a>
+                  </b>(<a href="../Sansar.Simulation/HopPath.html">HopPath</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Throws this player along a directed 1-to-4 leg parabolic hop path, interrupting any hop in progress.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -441,6 +543,16 @@
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>)<blockquote>
             Opens the user's Store page.
             </blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.PromptPurchase(System.Guid,System.String,System.Action{Sansar.Simulation.Client.PromptPurchaseData})">PromptPurchase</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Client.PromptPurchaseData&gt;</a>)<blockquote>Asks this player to buy the experience owner's in-world listing in Sansar checkout.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -501,6 +613,26 @@
                   <b>
                     <a href="#M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean)">SetCameraAutoCenter</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<blockquote>Enables or disables automatic yaw centering behind this player's forward direction in desktop third person.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">SetHopChoices</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>, <a href="../Sansar.Simulation/HopPath.html">HopPath</a>, <a href="../Sansar.Simulation/HopPath.html">HopPath</a>, <a href="../Sansar.Simulation/HopPath.html">HopPath</a>, <a href="../Sansar.Simulation/HopPath.html">HopPath</a>)<blockquote>Enables hop mode and pre-authorizes the next local directional hop from <i>sourceTile</i>.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle)">SetHopControlStyle</a>
+                  </b>(<a href="../Sansar.Simulation/HopControlStyle.html">HopControlStyle</a>)<blockquote>Sets how this player starts hops offered by SetHopChoices.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -589,6 +721,16 @@
                   <b>
                     <a href="#M:Sansar.Simulation.Client.SubscribeToCommand(System.String,Sansar.Simulation.CommandAction,System.Action{Sansar.Simulation.CommandData},System.Action{Sansar.Script.CancelData},System.Boolean)">SubscribeToCommand</a>
                   </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a>, <a href="../Sansar.Simulation/CommandAction.html">CommandAction</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;CommandData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Sansar.Script.CancelData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to Command Events.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean)">SubscribeToHop</a>
+                  </b>(<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;HopData&gt;</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>)<nobr> : <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a></nobr><blockquote>Subscribes to avatar hop lifecycle events for this client.</blockquote></td>
               </tr>
               <tr valign="top">
                 <td>
@@ -755,6 +897,27 @@
     <div class="Members" id="T:Sansar.Simulation.Client:Members">
       <h2 class="Section" id="MemberDetails">Member Details</h2>
       <div class="SectionBox" id="_MemberDetails">
+        <h3 id="P:Sansar.Simulation.Client.ActiveCameraSelectionId">ActiveCameraSelectionId Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.ActiveCameraSelectionId:member">
+          <div class="msummary">Identifies the camera selection scripts last made for this client, or 0 if there is none.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a> <b>ActiveCameraSelectionId</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.ActiveCameraSelectionId:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.ActiveCameraSelectionId:Remarks">Changes each time any script selects a camera, even the same one again. ContinueFromActive keeps it only when
+            the calling script also made the last request with options. It changes when another script continues the camera, or when
+            a script continues one selected without options. A method called from another script counts as that script's request.
+            Save it after every SetActiveCamera, including continuations, and compare it before a delayed update to avoid taking
+            the camera back from another script.
+            Like GetActiveCamera, it doesn't change when the player leaves the camera locally.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.ActiveCameraSelectionId:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.Client.AgentInfo">AgentInfo Property</h3>
         <blockquote id="P:Sansar.Simulation.Client.AgentInfo:member">
           <div class="msummary"> Returns the <a href="../Sansar.Simulation/AgentInfo.html">Sansar.Simulation.AgentInfo</a> for this instance. </div>
@@ -791,6 +954,19 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.CaptureImage(Sansar.Simulation.CameraComponent):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.ClearHops()">ClearHops Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.ClearHops():member">
+          <div class="msummary">Ends hop mode, cancels any active hop, and restores normal avatar movement if the calling script owns hops on this client.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>ClearHops</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.ClearHops():Remarks">Only one script owns hop control on a client at a time. Calling <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.ClearHops">Client.ClearHops</a> from a script that is not the current
+            owner does nothing. Safe to call even when hop mode is inactive or <a href="../Sansar.Simulation/Client.html#P:Sansar.Simulation.Client.SupportsHops">Client.SupportsHops</a> is false.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.ClearHops():Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -885,17 +1061,136 @@
         </blockquote>
         <h3 id="M:Sansar.Simulation.Client.GetActiveCamera()">GetActiveCamera Method</h3>
         <blockquote id="M:Sansar.Simulation.Client.GetActiveCamera():member">
-          <div class="msummary"> Returns the active camera for this instance. </div>
+          <div class="msummary"> Returns the camera scripts last requested for this instance. </div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CameraComponent.html">CameraComponent</a> <b>GetActiveCamera</b> ()</div>
           <h4 class="Subsection">Returns</h4>
-          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.GetActiveCamera():Returns">The active camera for this instance</blockquote>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.GetActiveCamera():Returns">The last requested camera, or null after ResetCamera or once that camera's object is gone</blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.Client.GetActiveCamera():Remarks">
-            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
-          </div>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.GetActiveCamera():Remarks">This isn't confirmation from the viewer. It doesn't change when the player leaves the camera locally, for example by sitting or using the teleport tool.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.GetActiveCamera():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath)">HopTo Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath):member">
+          <div class="msummary">Throws this player along a directed 1-to-4 leg parabolic hop path, interrupting any hop in progress.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>HopTo</b> (<a href="../Sansar.Simulation/HopPath.html">HopPath</a> path)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath):Parameters">
+            <dl>
+              <dt>
+                <i>path</i>
+              </dt>
+              <dd>Path of 1 to 4 legs copied atomically.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentNullException">ArgumentNullException</a>
+                </td>
+                <td>
+                  <i>path</i> is null.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>Leg count is not 1 to 4 or any leg is null.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentOutOfRangeException">ArgumentOutOfRangeException</a>
+                </td>
+                <td>Any target, duration, apex height, or arc peak is nonfinite or out of bounds.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.NotSupportedException">NotSupportedException</a>
+                </td>
+                <td>The connected viewer does not support directed avatar hops (<a href="../Sansar.Simulation/Client.html#P:Sansar.Simulation.Client.SupportsHops">Client.SupportsHops</a> is false).</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath):Remarks">Equivalent to calling <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">Client.HopTo(HopPath, bool)</a> with <tt>holdAfterLanding: false</tt>.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">HopTo Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean):member">
+          <div class="msummary">Throws this player along a directed 1-to-4 leg parabolic hop path, interrupting any hop in progress.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>HopTo</b> (<a href="../Sansar.Simulation/HopPath.html">HopPath</a> path, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> holdAfterLanding)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>path</i>
+              </dt>
+              <dd>Path of 1 to 4 legs copied atomically.</dd>
+              <dt>
+                <i>holdAfterLanding</i>
+              </dt>
+              <dd>When true, hop control stays active after landing so the player stands still and cannot walk
+            until <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">Client.SetHopChoices(uint, HopPath, HopPath, HopPath, HopPath)</a>, <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.ClearHops">Client.ClearHops</a>, another <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">Client.HopTo(HopPath, bool)</a>, or a cancellation.
+            Presses made while holding follow the normal buffering rules. When false, standalone hops end on landing.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentNullException">ArgumentNullException</a>
+                </td>
+                <td>
+                  <i>path</i> is null.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>Leg count is not 1 to 4 or any leg is null.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentOutOfRangeException">ArgumentOutOfRangeException</a>
+                </td>
+                <td>Any target, duration, apex height, or arc peak is nonfinite or out of bounds.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.NotSupportedException">NotSupportedException</a>
+                </td>
+                <td>The connected viewer does not support directed avatar hops (<a href="../Sansar.Simulation/Client.html#P:Sansar.Simulation.Client.SupportsHops">Client.SupportsHops</a> is false).</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean):Remarks">Works with or without <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">Client.SetHopChoices(uint, HopPath, HopPath, HopPath, HopPath)</a> active. Bumps the hop epoch so stale client events from prior hops are ignored.
+            Only one script owns hop control on a client at a time: calling <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">Client.HopTo(HopPath, bool)</a> from another script takes over fully, ending the
+            previous owner's choices and hop mode so its stop no longer clears hops; if a taken-over <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">Client.HopTo(HopPath, bool)</a> with
+            <i>holdAfterLanding</i> false finishes without new choices, normal walking resumes. A teleport (including <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.TeleportTo(Sansar.Vector,Sansar.Vector)">Client.TeleportTo(Sansar.Vector, Sansar.Vector)</a>)
+            ends hop control and reports <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>; scripts should send choices again when they see <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>.
+            Hop mode and active hops are cleared automatically if the owning script stops or faults.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1017,6 +1312,40 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.OpenUserStore(System.String):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.PromptPurchase(System.Guid,System.String,System.Action{Sansar.Simulation.Client.PromptPurchaseData})">PromptPurchase Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.PromptPurchase(System.Guid,System.String,System.Action{Sansar.Simulation.Client.PromptPurchaseData}):member">
+          <div class="msummary">Asks this player to buy the experience owner's in-world listing in Sansar checkout.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>PromptPurchase</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Guid">Guid</a> listingId, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.String">string</a> attemptId, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;Client.PromptPurchaseData&gt;</a> handler)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.PromptPurchase(System.Guid,System.String,System.Action{Sansar.Simulation.Client.PromptPurchaseData}):Parameters">
+            <dl>
+              <dt>
+                <i>listingId</i>
+              </dt>
+              <dd>The owner's in-world listing.</dd>
+              <dt>
+                <i>attemptId</i>
+              </dt>
+              <dd>1 to 64 printable ASCII characters. Persist before prompting.</dd>
+              <dt>
+                <i>handler</i>
+              </dt>
+              <dd>Receives the server-verified result.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.PromptPurchase(System.Guid,System.String,System.Action{Sansar.Simulation.Client.PromptPurchaseData}):Remarks">Pending may already be charged. Retry the same attempt to recover its result. A paid replay
+            returns the original receipt without opening checkout. The region retries uncertain close
+            results for about a minute while the slot stays busy. Deduplicate by transaction ID in a private
+            DataStore before granting play. Cancelled and expired attempts stay closed. One prompt per agent,
+            at most once every two seconds, with five seconds after cancellation. Expires after 120 seconds.
+            Unavailable in edit mode.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.PromptPurchase(System.Guid,System.String,System.Action{Sansar.Simulation.Client.PromptPurchaseData}):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1165,7 +1494,7 @@
                 <td>
                   <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
                 </td>
-                <td>Unknown mode/mask, cursor/follow outside AgentControlOnly, or heading lock outside AgentControlOnly/FullControl.</td>
+                <td>Unknown mode/mask, cursor/follow outside AgentControlOnly, FaceCursor without FreeDesktopCursor, or heading lock outside AgentControlOnly/FullControl.</td>
               </tr>
               <tr valign="top">
                 <td>
@@ -1183,10 +1512,19 @@
           </blockquote>
           <h2 class="Section">Remarks</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.SetActiveCamera(Sansar.Simulation.CameraComponent,Sansar.Simulation.ScriptCameraControlMode,Sansar.Simulation.ScriptCameraOptions):Remarks">Empty options use the released two-argument route. All validation precedes sending or selection changes.
-            Cursor/lens require SupportsScriptCameraPlayMode; follow additionally requires SupportsScriptCameraFollow;
-            heading lock additionally requires SupportsScriptCameraHeading.
+            Cursor and lens require SupportsScriptCameraPlayMode. Follow also requires SupportsScriptCameraFollow.
+            Check SupportsScriptCameraFollowContinue first. Older viewers ignore ContinueFromActive and may snap.
+            With ContinueFromActive, viewers that support it ignore the request unless they are still showing this camera.
+            Heading lock additionally requires SupportsScriptCameraHeading. FaceCursor requires SupportsScriptCameraCursorAim
+            and FreeDesktopCursor with AgentControlOnly. It turns the avatar locally without reporting idle cursor positions.
             Subscribe to InputModeChanged before reading InputMode and activate desktop-only options (cursor/follow) only in Desktop mode.
-            GetActiveCamera reports requested selection, not an acknowledgement. Identical canonical snapshots are idempotent.
+            If the script that last set these options stops or faults, the viewer returns to player view.
+            A viewer refuses activation if WorldBounds excludes a locked coordinate, and keeps its current camera. The server
+            detects this only for a camera that never moves with UseActivationOffset true, and not when the coordinate is within
+            rounding distance of a bound. In other cases, and when ContinueFromActive adds such a bound, the refused request still
+            counts as the last one, so stopping its script returns the viewer to player view, while stopping the script whose
+            camera is still showing does not.
+            GetActiveCamera reports requested selection, not an acknowledgement. It does not report a player leaving the camera locally. Identical canonical snapshots are idempotent.
             <table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
  * Copyright 2026 Sansar, Inc. https://creativecommons.org/licenses/by/4.0/
  */
@@ -1243,10 +1581,16 @@ public class ScriptCameraPlayModeExample : SceneObjectScript
             &amp;&amp; view.Client.InputMode == ClientInputMode.Desktop;
         if (useScene &amp;&amp; !view.RequestedSceneView)
         {
-            // Supporting viewers report SupportsScriptCameraPlayMode=true.
-            // Keep the capability check above for older viewers.
-            view.Client.SetActiveCamera(SceneCamera, ScriptCameraControlMode.AgentControlOnly,
-                new ScriptCameraOptions { FreeDesktopCursor = true, UseCameraFieldOfView = true });
+            var options = new ScriptCameraOptions { FreeDesktopCursor = true, UseCameraFieldOfView = true };
+            // Aim at the mouse while strafing. Older viewers keep their normal facing.
+            if (view.Client.SupportsScriptCameraCursorAim)
+            {
+                options.AgentHeading = new ScriptCameraAgentHeadingSettings
+                {
+                    Mode = ScriptCameraAgentHeadingMode.FaceCursor
+                };
+            }
+            view.Client.SetActiveCamera(SceneCamera, ScriptCameraControlMode.AgentControlOnly, options);
             view.RequestedSceneView = true;
         }
         else if (!useScene &amp;&amp; view.RequestedSceneView)
@@ -1267,7 +1611,8 @@ public class ScriptCameraPlayModeExample : SceneObjectScript
         players.Remove(data.User);
     }
 }
-</pre></td></tr></table><table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">using System.Collections.Generic;
+</pre></td></tr></table><table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">using System;
+using System.Collections.Generic;
 using Sansar.Script;
 using Sansar.Simulation;
 
@@ -1280,7 +1625,9 @@ public class LocalPlayerCameraFollow : SceneObjectScript
         public Client Client;
         public IEventSubscription ModeSubscription;
         public bool AwaitInitialDesktop = true;
-        public bool Requested; // intent only; not an acknowledgement
+        public ScriptCameraOptions Options; // Last request, not an acknowledgement.
+        public ulong Selection; // Changes if any script selects a camera or takes this one over.
+        public IEventSubscription PendingRestore;
     }
 
     private readonly Dictionary&lt;SessionId, View&gt; views =
@@ -1295,6 +1642,7 @@ public class LocalPlayerCameraFollow : SceneObjectScript
             View view;
             if (!views.TryGetValue(data.User, out view)) return;
             view.ModeSubscription.Unsubscribe();
+            CancelRestore(view);
             views.Remove(data.User);
         });
         foreach (AgentPrivate agent in ScenePrivate.GetAgents()) Watch(agent);
@@ -1316,64 +1664,108 @@ public class LocalPlayerCameraFollow : SceneObjectScript
         if (view.Client.InputMode == ClientInputMode.VR)
         {
             view.AwaitInitialDesktop = false;
-            if (view.Requested) view.Client.ResetCamera();
-            view.Requested = false;
+            CancelRestore(view);
+            view.Options = null; // The viewer leaves the follow camera by itself.
             return;
         }
         if (view.AwaitInitialDesktop)
         {
             view.AwaitInitialDesktop = false;
 #if SCRIPT_CAMERA_TWO_AXIS
-            Activate(view, true); // two-axis example: horizontal and jump height
+            Activate(view, ScriptCameraFollowAxes.Y | ScriptCameraFollowAxes.Z);
 #else
-            Activate(view, false); // side-scroller example: horizontal only
+            Activate(view, ScriptCameraFollowAxes.Y); // Keep height fixed during jumps.
 #endif
         }
-        // After VR/teleport/sit, a game button can call UseSideScroller or
-        // UseTwoAxisFollow explicitly. No per-frame reactivation/poll loop.
     }
 
-    // Connect these to per-session game buttons/menu actions.
-    public void UseSideScroller(SessionId session) { Select(session, false); }
-    public void UseTwoAxisFollow(SessionId session) { Select(session, true); }
+    // Connect these to per-player game buttons or menu actions after VR or reset.
+    public void UseForwardScroller(SessionId session) { Select(session, ScriptCameraFollowAxes.Y); }
+    public void UseTwoAxisFollow(SessionId session) { Select(session, ScriptCameraFollowAxes.Y | ScriptCameraFollowAxes.Z); }
 
-    private void Select(SessionId session, bool followJumpHeight)
+    private void Select(SessionId session, ScriptCameraFollowAxes axes)
     {
         View view;
-        if (views.TryGetValue(session, out view)) Activate(view, followJumpHeight);
+        if (views.TryGetValue(session, out view)) Activate(view, axes);
     }
 
-    private void Activate(View view, bool followJumpHeight)
+    private void Activate(View view, ScriptCameraFollowAxes axes)
     {
         if (SceneCamera == null || !view.Client.SupportsScriptCameraFollow ||
             view.Client.InputMode != ClientInputMode.Desktop) return;
+        SetFollow(view, axes, null, .10f, false);
+    }
 
-        var follow = new ScriptCameraFollowSettings
+    // Call at wave entry. A late cap holds the eye even if it has passed the estimate.
+    public void Freeze(SessionId session, float estimatedCameraY)
+    {
+        var view = ActiveView(session);
+        if (view != null)
+            SetFollow(view, view.Options.Follow.Axes, estimatedCameraY + .5f, .10f, true);
+    }
+
+    // Call at wave end. Catch up gently, then restore normal damping.
+    public void Release(SessionId session)
+    {
+        var view = ActiveView(session);
+        if (view == null) return;
+        SetFollow(view, view.Options.Follow.Axes, null, .45f, true);
+        var released = view.Options;
+        // SetFollow, VR entry and leaving the scene cancel this. Scripts can't see every
+        // exit, such as the teleport tool, but the viewer ignores ContinueFromActive then.
+        view.PendingRestore = Timer.Create(TimeSpan.FromSeconds(1.5), () =&gt;
         {
-            // X: horizontal follow, no vertical bob when the avatar jumps.
-            // X|Z: follow horizontal AND jump height; world Y stays fixed.
-            Axes = followJumpHeight
-                ? ScriptCameraFollowAxes.X | ScriptCameraFollowAxes.Z
-                : ScriptCameraFollowAxes.X,
-            UseActivationOffset = true,
-            DeadZone = new Sansar.Vector(0, 0, 0),
-            HalfLife = new Sansar.Vector(0, 0, 0),
-            WorldBounds = new ScriptCameraWorldBounds
+            view.PendingRestore = null;
+            if (ActiveView(session) == view &amp;&amp; view.Options == released)
+                SetFollow(view, released.Follow.Axes, null, .10f, true);
+        });
+    }
+
+    // Also call this from the game's own exits, such as a seat's SitObject event.
+    private static void CancelRestore(View view)
+    {
+        if (view.PendingRestore != null) view.PendingRestore.Unsubscribe();
+        view.PendingRestore = null;
+    }
+
+    // Null once any other script has selected, continued or reset the camera, even if it
+    // chose SceneCamera. The player may have left the camera without scripts knowing.
+    private View ActiveView(SessionId session)
+    {
+        View view;
+        if (!views.TryGetValue(session, out view) || view.Options == null ||
+            !view.Client.SupportsScriptCameraFollowContinue ||
+            view.Client.InputMode != ClientInputMode.Desktop) return null;
+        return view.Client.ActiveCameraSelectionId == view.Selection ? view : null;
+    }
+
+    private void SetFollow(View view, ScriptCameraFollowAxes axes, float? capY, float halfLifeY, bool continueFromActive)
+    {
+        CancelRestore(view);
+        // Use a fresh snapshot so continuation applies only to this request.
+        var options = new ScriptCameraOptions
+        {
+            FreeDesktopCursor = true,
+            UseCameraFieldOfView = true,
+            Follow = new ScriptCameraFollowSettings
             {
-                Axes = ScriptCameraFollowAxes.X,
-                Min = new Sansar.Vector(-10, 0, 0),
-                Max = new Sansar.Vector(30, 0, 0)
+                Axes = axes,
+                ContinueFromActive = continueFromActive,
+                UseActivationOffset = true,
+                HalfLife = new Sansar.Vector(0, halfLifeY, 0),
+                WorldBounds = capY.HasValue ? new ScriptCameraWorldBounds
+                {
+                    Axes = ScriptCameraFollowAxes.Y,
+                    Min = new Sansar.Vector(0, -100000f, 0),
+                    Max = new Sansar.Vector(0, capY.Value, 0)
+                } : null
             }
         };
-        view.Client.SetActiveCamera(SceneCamera,
-            ScriptCameraControlMode.AgentControlOnly,
-            new ScriptCameraOptions
-            {
-                FreeDesktopCursor = true,
-                UseCameraFieldOfView = true,
-                Follow = follow
-            });
-        view.Requested = true;
+        view.Client.SetActiveCamera(SceneCamera, ScriptCameraControlMode.AgentControlOnly, options);
+        view.Options = options;
+        // Save this after continuing too. If another script calls Freeze or Release, that
+        // script becomes the camera's owner and the ID changes.
+        view.Selection = view.Client.ActiveCameraSelectionId;
     }
 }
 </pre></td></tr></table><table class="CodeExampleTable"><tr><td><b><font size="-1">C# Example</font></b></td></tr><tr><td><pre class="code-csharp">/* This example is licensed under the Creative Commons Attribution 4.0 International License.
@@ -1445,6 +1837,122 @@ public class ScriptCameraHeadingExample : SceneObjectScript
             scripted cameras and teleport aiming pause it and restart the wait; first person and VR ignore it.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.Client.SetCameraAutoCenter(System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">SetHopChoices Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath):member">
+          <div class="msummary">Enables hop mode and pre-authorizes the next local directional hop from <i>sourceTile</i>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetHopChoices</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> sourceTile, <a href="../Sansar.Simulation/HopPath.html">HopPath</a> up, <a href="../Sansar.Simulation/HopPath.html">HopPath</a> down, <a href="../Sansar.Simulation/HopPath.html">HopPath</a> left, <a href="../Sansar.Simulation/HopPath.html">HopPath</a> right)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath):Parameters">
+            <dl>
+              <dt>
+                <i>sourceTile</i>
+              </dt>
+              <dd>Opaque tile identifier the avatar is on or is about to land on.</dd>
+              <dt>
+                <i>up</i>
+              </dt>
+              <dd>Path for Up (world +Y), or null if blocked.</dd>
+              <dt>
+                <i>down</i>
+              </dt>
+              <dd>Path for Down (world -Y), or null if blocked.</dd>
+              <dt>
+                <i>left</i>
+              </dt>
+              <dd>Path for Left (world -X), or null if blocked.</dd>
+              <dt>
+                <i>right</i>
+              </dt>
+              <dd>Path for Right (world +X), or null if blocked.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>Any non-null direction path has invalid leg count (must be 1 to 4) or a null leg.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentOutOfRangeException">ArgumentOutOfRangeException</a>
+                </td>
+                <td>Any leg field or arc peak is nonfinite or out of bounds.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.NotSupportedException">NotSupportedException</a>
+                </td>
+                <td>The connected viewer does not support directed avatar hops (<a href="../Sansar.Simulation/Client.html#P:Sansar.Simulation.Client.SupportsHops">Client.SupportsHops</a> is false).</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath):Remarks">Use <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle)">Client.SetHopControlStyle(HopControlStyle)</a> to choose immediate hops or separate turning and jumping.
+            While hop mode is active, walking, normal jumping, crouching and flying are blocked, including between hops
+            and while waiting for fresh choices. Choices are consumed once a hop starts and may arrive while the previous hop is in flight
+            (keyed by the path's <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.FinalTile">HopData.FinalTile</a>). Only one script owns hop control on a client at a time: calling
+            <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">Client.SetHopChoices(uint, HopPath, HopPath, HopPath, HopPath)</a> from another script takes over fully, ending the previous owner's choices and hop mode so its stop no
+            longer clears hops. A teleport (including <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.TeleportTo(Sansar.Vector,Sansar.Vector)">Client.TeleportTo(Sansar.Vector, Sansar.Vector)</a>) is not serialized with <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">Client.SetHopChoices(uint, HopPath, HopPath, HopPath, HopPath)</a>; it ends hop
+            control and reports <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a> (including when standing still in hop mode), and scripts should send choices again
+            when they receive <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a>. If the client rejects <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">Client.SetHopChoices(uint, HopPath, HopPath, HopPath, HopPath)</a> because the player is neither
+            standing on nor heading for <i>sourceTile</i> (and the choices were not merely superseded by newer ones), it reports
+            <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a> once for that epoch with <a href="../Sansar.Simulation/HopDirection.html#F:Sansar.Simulation.HopDirection.Forced">HopDirection.Forced</a> and <i>sourceTile</i> in
+            <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a>, <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.TargetTile">HopData.TargetTile</a>, and <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.FinalTile">HopData.FinalTile</a> so the script can recover.
+            Call <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.ClearHops">Client.ClearHops</a> from the owning script to end hop mode and restore normal movement.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle)">SetHopControlStyle Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle):member">
+          <div class="msummary">Sets how this player starts hops offered by SetHopChoices.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetHopControlStyle</b> (<a href="../Sansar.Simulation/HopControlStyle.html">HopControlStyle</a> style)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle):Parameters">
+            <dl>
+              <dt>
+                <i>style</i>
+              </dt>
+              <dd>Direct hops immediately on direction input. TurnAndJump turns in place and hops on Jump.</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle):Remarks">Direct is the default. Holding Jump repeats hops in TurnAndJump. Turning toward a blocked path is allowed.
+            The style lasts until changed or the player leaves the world, including across ClearHops, HopTo and SetHopChoices.
+            A change during a hop takes effect on landing. This call does nothing if SupportsHopControlStyle is false.</div>
+          <h2 class="Section">Example</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle):Example:1">
+            <table class="CodeExampleTable">
+              <tr>
+                <td>
+                  <b>
+                    <font size="-1"> Example</font>
+                  </b>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <pre class="">
+                  </pre>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SetHopControlStyle(Sansar.Simulation.HopControlStyle):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -1849,6 +2357,52 @@ public class CameraShakeExample : SceneObjectScript
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean)">SubscribeToHop Method</h3>
+        <blockquote id="M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean):member">
+          <div class="msummary">Subscribes to avatar hop lifecycle events for this client.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> <b>SubscribeToHop</b> (<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;HopData&gt;</a> callback, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> persistent)</div>
+          <h4 class="Subsection">See Also</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean):See Also">
+            <div>
+              <a href="../Sansar.Simulation/HopData.html">HopData</a>
+            </div>
+            <div>
+              <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a>
+            </div>
+          </blockquote>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean):Parameters">
+            <dl>
+              <dt>
+                <i>callback</i>
+              </dt>
+              <dd>Callback invoked when a hop starts, lands, hits a blocked direction, or is cancelled.
+            Events for this client are broadcast to every subscribed script. Compare <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.FinalTile">HopData.FinalTile</a>,
+            <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.TargetTile">HopData.TargetTile</a>, and <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> against the hops or choices this script issued
+            before calling <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.SetHopChoices(System.UInt32,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath,Sansar.Simulation.HopPath)">Client.SetHopChoices(uint, HopPath, HopPath, HopPath, HopPath)</a> or <a href="../Sansar.Simulation/Client.html#M:Sansar.Simulation.Client.HopTo(Sansar.Simulation.HopPath,System.Boolean)">Client.HopTo(HopPath, bool)</a>, so you do not take control back from another script's hop.
+            <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Started">HopPhase.Started</a> fires once per path and <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Landed">HopPhase.Landed</a> fires once per leg; every phase reports
+            the active leg's own <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.SourceTile">HopData.SourceTile</a> and <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.TargetTile">HopData.TargetTile</a> along with <a href="../Sansar.Simulation/HopData.html#P:Sansar.Simulation.HopData.FinalTile">HopData.FinalTile</a>.
+            Stale events whose epoch is already out of date when the callback is about to run are dropped.
+            A teleport ends hop control and reports <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a> (including when standing still in hop mode);
+            send choices again on <a href="../Sansar.Simulation/HopPhase.html#F:Sansar.Simulation.HopPhase.Cancelled">HopPhase.Cancelled</a> if the player should stay in hop mode.</dd>
+              <dt>
+                <i>persistent</i>
+              </dt>
+              <dd>Optional; set to false to unsubscribe after one event.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean):Returns">An <a href="../Sansar.Script/IEventSubscription.html">Sansar.Script.IEventSubscription</a> that can be used to cancel the subscription, or null if <i>callback</i> is null.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Client.SubscribeToHop(System.Action{Sansar.Simulation.HopData},System.Boolean):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean)">SubscribeToInputModeChanged Method</h3>
         <blockquote id="M:Sansar.Simulation.Client.SubscribeToInputModeChanged(System.Action{Sansar.Simulation.InputModeChangedData},System.Boolean):member">
           <div class="msummary">Subscribes to InputModeChanged Events.</div>
@@ -1964,6 +2518,76 @@ public class CameraShakeExample : SceneObjectScript
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsHopControlStyle">SupportsHopControlStyle Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsHopControlStyle:member">
+          <div class="msummary">Whether the connected viewer supports changing the hop control style.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsHopControlStyle</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsHopControlStyle:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsHopControlStyle:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsHopControlStyle:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsHops">SupportsHops Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsHops:member">
+          <div class="msummary">Whether the viewer supports directed avatar hops and hop choices.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsHops</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsHops:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsHops:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsHops:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsPromptPurchase">SupportsPromptPurchase Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsPromptPurchase:member">
+          <div class="msummary">True when this client supports checkout, server dismissal and replies.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsPromptPurchase</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsPromptPurchase:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsPromptPurchase:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsPromptPurchase:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsScriptCameraCursorAim">SupportsScriptCameraCursorAim Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsScriptCameraCursorAim:member">
+          <div class="msummary">Whether this viewer negotiated support for FaceCursor heading (camera activation v4 or later).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsScriptCameraCursorAim</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraCursorAim:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraCursorAim:Remarks">Wait for Desktop input mode and request FreeDesktopCursor with AgentControlOnly.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraCursorAim:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
         <h3 id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow">SupportsScriptCameraFollow Property</h3>
         <blockquote id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:member">
           <div class="msummary">Whether this viewer supports complete local-player camera follow, including activation v2.</div>
@@ -1977,6 +2601,22 @@ public class CameraShakeExample : SceneObjectScript
           <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:Remarks">Requires complete play mode and follow runtimes. Wait for Desktop input mode before activation.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollow:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.Client.SupportsScriptCameraFollowContinue">SupportsScriptCameraFollowContinue Property</h3>
+        <blockquote id="P:Sansar.Simulation.Client.SupportsScriptCameraFollowContinue:member">
+          <div class="msummary">Whether the viewer can continue an active script camera's follow without recapturing (activation v5 or later).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>SupportsScriptCameraFollowContinue</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollowContinue:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollowContinue:Remarks">Check before using ScriptCameraFollowSettings.ContinueFromActive. Earlier viewers ignore the flag.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.Client.SupportsScriptCameraFollowContinue:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

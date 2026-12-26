@@ -276,6 +276,21 @@
                 </td>
                 <td>
                   <b>
+                    <a href="#P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive">ContinueFromActive</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. Gets or sets whether to continue following from the current camera pose on reactivation. Default false.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
                     <a href="#P:Sansar.Simulation.ScriptCameraFollowSettings.DeadZone">DeadZone</a>
                   </b>
                 </td>
@@ -342,7 +357,9 @@
                 <td>
                   <i>
                     <a href="../Sansar.Simulation/ScriptCameraWorldBounds.html">ScriptCameraWorldBounds</a>
-                  </i>. Gets or sets inclusive world camera-origin bounds; default null (unbounded). Bounds outrank centering and never move a locked coordinate.</td>
+                  </i>. Gets or sets inclusive world camera-origin bounds; default null (unbounded).
+            Bounds take priority over centering and never move a locked coordinate. See <a href="../Sansar.Simulation/ScriptCameraFollowSettings.html#P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive">ScriptCameraFollowSettings.ContinueFromActive</a>
+            for how a followed coordinate already outside a new bound is handled.</td>
               </tr>
             </table>
           </div>
@@ -381,6 +398,33 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="P:Sansar.Simulation.ScriptCameraFollowSettings.Axes:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive">ContinueFromActive Property</h3>
+        <blockquote id="P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive:member">
+          <div class="msummary">Gets or sets whether to continue following from the current camera pose on reactivation. Default false.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>ContinueFromActive</b>  { get; set; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive:Remarks">Call SetActiveCamera again with the same camera and the complete updated options.
+            The viewer retains follow history, captured offsets and an unchanged FaceCursor heading.
+            On each followed axis, the effective maximum is the greater of WorldBounds.Max and the current
+            camera position. The effective minimum is the lesser of WorldBounds.Min and the current position.
+            A new bound behind the camera stops further travel without pulling it back. The camera can still
+            follow the player back into range, where the authored bounds apply normally.
+            The request applies only while the viewer is still showing this camera. The viewer ignores it if the
+            player has left the camera, for example by sitting or using the teleport tool, or if ResetCamera or
+            another camera replaced it. Leave this false to activate a camera. Client.GetActiveCamera returns the
+            last camera scripts requested, so it cannot tell you that the player has left. If another script may
+            select or continue the same camera, compare Client.ActiveCameraSelectionId before a delayed update.
+            Axes None and viewers without SupportsScriptCameraFollowContinue ignore this flag and activate normally.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>
@@ -458,7 +502,9 @@
         </blockquote>
         <h3 id="P:Sansar.Simulation.ScriptCameraFollowSettings.WorldBounds">WorldBounds Property</h3>
         <blockquote id="P:Sansar.Simulation.ScriptCameraFollowSettings.WorldBounds:member">
-          <div class="msummary">Gets or sets inclusive world camera-origin bounds; default null (unbounded). Bounds outrank centering and never move a locked coordinate.</div>
+          <div class="msummary">Gets or sets inclusive world camera-origin bounds; default null (unbounded).
+            Bounds take priority over centering and never move a locked coordinate. See <a href="../Sansar.Simulation/ScriptCameraFollowSettings.html#P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive">ScriptCameraFollowSettings.ContinueFromActive</a>
+            for how a followed coordinate already outside a new bound is handled.</div>
           <h2>Syntax</h2>
           <div class="Signature">[Sansar.Script.Interface]<br />[get: Sansar.Script.Interface]<br />[set: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/ScriptCameraWorldBounds.html">ScriptCameraWorldBounds</a> <b>WorldBounds</b>  { get; set; }</div>
           <h4 class="Subsection">Value</h4>

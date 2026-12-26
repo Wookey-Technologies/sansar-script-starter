@@ -73,6 +73,8 @@ in here — you do not need the Sansar client installed to write and validate sc
 | Vehicle / seated driving input | guide "Vehicle / seated driving input", `api-docs/Sansar.Simulation/CommandData.html` |
 | Held-object input (guns, flashlights) | `examples/snippets/FlashlightScript.cs`, `examples/official/PewPewExample.cs` |
 | Moving objects (non-physics) | `examples/official/MoverExample1.cs`, `MoverExample2.cs`, `MoverExample3.cs`, `MoverExample4.cs` (separate translation/rotation easing), `examples/snippets/PatrolMoverScript.cs` |
+| Moving many objects at once | `api-docs/Sansar.Simulation/Motion.html`, `MotionSpec.html`, `MoveSegment.html` |
+| Hop-based movement | `examples/official/ScriptHopsExample.cs`, `api-docs/Sansar.Simulation/HopPath.html` |
 | Physics: forces, collisions | `examples/snippets/RigidBodyImpulseScript.cs`, guide "How to control physical objects" |
 | Agent ragdoll | `api-docs/Sansar.Simulation/AgentPrivate.html`, `api-docs/Sansar.Simulation/RagdollRegion.html` |
 | Trigger volumes | `examples/snippets/TriggerVolumeScript.cs` |
@@ -88,9 +90,11 @@ in here — you do not need the Sansar client installed to write and validate sc
 | Vehicles | `examples/official/VehicleComponentExample.cs`, `examples/official/ScriptLibrary/Scene/VehicleBoostPad.cs`, `ScriptLibrary/Scene/AirRaceGate.cs` (aircraft lap timer), `api-docs/Sansar.Simulation/VehicleComponent.html` |
 | Water | `examples/official/WaterExample.cs`, `WaterLab.cs`, `WaterLookZoneExample.cs`, `api-docs/Sansar.Simulation/WaterProperties.html` |
 | Weather and atmosphere | `examples/official/AtmosphereExample.cs`, `PrecipitationExample.cs`, `LightningStrikeExample.cs`, `SurfaceWetnessExample.cs`, `WeatherSoundExample.cs` |
-| Combat (damage, projectiles) | `examples/official/CombatTurretExample.cs`, `api-docs/Sansar.Simulation/Combat.html` |
+| Combat (damage, projectiles) | `examples/official/CombatTurretExample.cs`, `CombatShieldExample.cs`, `CombatSlowZoneExample.cs` (zone that follows its caster), `CombatMeleeStunExample.cs` (sweeps, stun, knockback), `api-docs/Sansar.Simulation/Combat.html` |
+| Game NPCs (beta) | `examples/official/EncounterExample.cs` (boss fights), `NpcAlarmBellExample.cs` (alarms and world facts), `CombatNpcArenaExample.cs` + `CombatNpcWeaponExample.cs` |
+| Purchases and prizes (real S$) | `examples/official/ScriptTransactionsArcade.cs`, `docs/platform-constraints.md` ("New in 48.8.0"), `api-docs/Sansar.Simulation/PromptPurchaseStatus.html`, `PayRewardStatus.html` |
 | Attaching objects to objects or avatars | `examples/official/ObjectAttachmentExample.cs`, `AvatarAttachmentExample.cs`, `api-docs/Sansar.Simulation/AttachOptions.html` |
-| Script camera | `examples/official/ScriptCameraFollowExample.cs`, `ScriptCameraPlayModeExample.cs`, `ScriptCameraHeadingExample.cs` (avatar heading lock) |
+| Script camera | `examples/official/ScriptCameraFollowExample.cs`, `ScriptCameraPlayModeExample.cs` (aim at the cursor), `ScriptCameraHeadingExample.cs` (avatar heading lock) |
 | Shared media playback | `examples/official/MediaPlayerExample.cs` |
 | VR or desktop input mode | `examples/official/ClientInputModeExample.cs` |
 | Mesh render scale and stretch | `examples/official/MeshRenderScaleExample.cs`, `MeshRenderStretchToHitExample.cs` |

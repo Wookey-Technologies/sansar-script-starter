@@ -219,7 +219,9 @@
     </div>
     <div class="Remarks" id="T:Sansar.Simulation.ScriptCameraWorldBounds:Docs">
       <h2 class="Section">Remarks</h2>
-      <div class="SectionBox" id="T:Sansar.Simulation.ScriptCameraWorldBounds:Docs:Remarks">Enabled minimum must not exceed maximum before clamping. Equal endpoints pin a coordinate.
+      <div class="SectionBox" id="T:Sansar.Simulation.ScriptCameraWorldBounds:Docs:Remarks">Enabled minimum must not exceed maximum before clamping. Equal endpoints pin a coordinate,
+            except that a camera already beyond them when continued with <a href="../Sansar.Simulation/ScriptCameraFollowSettings.html#P:Sansar.Simulation.ScriptCameraFollowSettings.ContinueFromActive">ScriptCameraFollowSettings.ContinueFromActive</a>
+            holds its position until following the player brings it back to them.
             A bound excluding an initially locked coordinate refuses activation locally.</div>
       <h2 class="Section">Requirements</h2>
       <div class="SectionBox" id="T:Sansar.Simulation.ScriptCameraWorldBounds:Docs:Version Information">

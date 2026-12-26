@@ -272,6 +272,21 @@
                 </td>
                 <td>
                   <b>
+                    <a href="#F:Sansar.Simulation.CombatApplication.Impulse">Impulse</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/CombatImpulse.html">CombatImpulse</a>
+                  </i>. Optional hit impulse applied when the hit succeeds. Zero magnitude disables; direct, spatial, sweep and projectile applications may omit Effect and Bundle to apply an impulse alone.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
                     <a href="#F:Sansar.Simulation.CombatApplication.Potency">Potency</a>
                   </b>
                 </td>
@@ -341,6 +356,15 @@
                   <b>
                     <a href="#M:Sansar.Simulation.CombatApplication.ForEffect(Sansar.Simulation.CombatEffectKey,System.Single,Sansar.Simulation.TargetId)">ForEffect</a>
                   </b>(<a href="../Sansar.Simulation/CombatEffectKey.html">CombatEffectKey</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar.Simulation/TargetId.html">TargetId</a>)<nobr> : <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a></nobr><blockquote>Selects a effect for a single native spatial or direct application. Percentages use decimal fractions (0.10 = 10%).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>static </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.CombatApplication.ForImpulse(Sansar.Simulation.CombatImpulse,Sansar.Simulation.TargetId)">ForImpulse</a>
+                  </b>(<a href="../Sansar.Simulation/CombatImpulse.html">CombatImpulse</a>, <a href="../Sansar.Simulation/TargetId.html">TargetId</a>)<nobr> : <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a></nobr><blockquote>Creates an impulse-only application with no effect or bundle. Valid on direct, spatial, sweep and projectile applications; zones require an effect or bundle.</blockquote></td>
               </tr>
             </table>
           </div>
@@ -475,6 +499,55 @@
           </div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.CombatApplication.ForEffect(Sansar.Simulation.CombatEffectKey,System.Single,Sansar.Simulation.TargetId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.CombatApplication.ForImpulse(Sansar.Simulation.CombatImpulse,Sansar.Simulation.TargetId)">ForImpulse Method</h3>
+        <blockquote id="M:Sansar.Simulation.CombatApplication.ForImpulse(Sansar.Simulation.CombatImpulse,Sansar.Simulation.TargetId):member">
+          <div class="msummary">Creates an impulse-only application with no effect or bundle. Valid on direct, spatial, sweep and projectile applications; zones require an effect or bundle.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public static <a href="../Sansar.Simulation/CombatApplication.html">CombatApplication</a> <b>ForImpulse</b> (<a href="../Sansar.Simulation/CombatImpulse.html">CombatImpulse</a> impulse, <a href="../Sansar.Simulation/TargetId.html">TargetId</a> source)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatApplication.ForImpulse(Sansar.Simulation.CombatImpulse,Sansar.Simulation.TargetId):Parameters">
+            <dl>
+              <dt>
+                <i>impulse</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+              <dt>
+                <i>source</i>
+              </dt>
+              <dd>
+                <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+              </dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.CombatApplication.ForImpulse(Sansar.Simulation.CombatImpulse,Sansar.Simulation.TargetId):Returns">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatApplication.ForImpulse(Sansar.Simulation.CombatImpulse,Sansar.Simulation.TargetId):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.CombatApplication.ForImpulse(Sansar.Simulation.CombatImpulse,Sansar.Simulation.TargetId):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.CombatApplication.Impulse">Impulse Field</h3>
+        <blockquote id="F:Sansar.Simulation.CombatApplication.Impulse:member">
+          <div class="msummary">Optional hit impulse applied when the hit succeeds. Zero magnitude disables; direct, spatial, sweep and projectile applications may omit Effect and Bundle to apply an impulse alone.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/CombatImpulse.html">CombatImpulse</a> <b>Impulse</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatApplication.Impulse:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.CombatApplication.Impulse:Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
           <hr size="1" />
         </blockquote>

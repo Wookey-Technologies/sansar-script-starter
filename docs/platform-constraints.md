@@ -141,6 +141,64 @@ tell you the current replacement. Known changes you may hit in older community c
 - `StreamChannel.AudioChannel1` — renamed to `StreamChannel.AudioChannel`.
 - `Vector.Up` (and friends) — obsolete in favor of `ObjectUp` etc.
 
+New in **48.8.0**:
+
+- Purchases and prizes: `Client.PromptPurchase` opens the Sansar checkout for one
+  of the world owner's in-world listings (check `Client.SupportsPromptPurchase`
+  first), `ScenePrivate.GetPurchases` looks up a player's purchases of a listing
+  over the past 30 days, and `ScenePrivate.PayReward` pays a player from a game
+  wallet. `PayReward` works only after the wallet's owner links the world and
+  approves the script. These calls move real S$ and don't work in edit mode. Only
+  `PromptPurchaseStatus.Purchased` and `PayRewardStatus.Ok` mean the money moved.
+  After `Pending`, call again with the same attempt ID or idempotency key and the
+  same inputs; a new one can charge or pay twice. Use
+  `SceneInfo.TransactionExperienceId` to tie saved prizes to their world. See
+  `examples/official/ScriptTransactionsArcade.cs`.
+- Batch motion: `ScenePrivate.Motion` (scene scripts only) spins, orbits, swings
+  and places up to 16,384 objects per call with `SetMotions`, `SetPoses`, `GetPoses`
+  and `MoveMany`. Build rows with the `MotionSpec` and `MoveSegment` factory
+  methods. Objects need Movable From Script and either no rigid body or a
+  keyframed one. `WatchSphere` returns a `MotionWatch` that reports objects
+  entering and leaving a sphere.
+- Directed hops: `Client.HopTo` throws a player along a `HopPath` of one to four
+  `HopLeg`s, and `Client.SetHopChoices` lets the player pick the next hop.
+  `SetHopControlStyle`, `SubscribeToHop` and `ClearHops` complete the set. Check
+  `Client.SupportsHops` first: both calls throw `NotSupportedException` on older
+  clients. See `examples/official/ScriptHopsExample.cs`.
+- Script cameras: `ScriptCameraAgentHeadingMode.FaceCursor` turns the avatar to
+  the mouse cursor. It is desktop only and needs `FreeDesktopCursor`,
+  `ScriptCameraControlMode.AgentControlOnly` and
+  `Client.SupportsScriptCameraCursorAim`.
+  `ScriptCameraFollowSettings.ContinueFromActive` changes a follow camera that is
+  already showing without a jump (`Client.SupportsScriptCameraFollowContinue`).
+  Compare `Client.ActiveCameraSelectionId` before a delayed update, so you don't
+  take the camera back from another script.
+- Combat: shields (`CombatSchemaDefinition.ShieldRoutes`), lasting zones
+  (`CombatArena.CreateZone`), sweep attacks (`Sweep`, `SweepBox`, `SweepCapsule`
+  and `BeginSweepWindow`), knockback (`CombatApplication.Impulse`), and speed
+  changes and movement, jump or fire blocks while an effect lasts
+  (`DefineEngineBindings`). `BindTargets` adds targets without hit volumes. See
+  `CombatShieldExample.cs`, `CombatSlowZoneExample.cs` and
+  `CombatMeleeStunExample.cs` in `examples/official/`.
+- Game NPCs (**beta**, so expect changes in later updates):
+  `ScenePrivate.SubscribeToEncounterChanged` follows boss fights,
+  `ScenePrivate.RaiseStimulus` makes nearby NPCs notice something,
+  `ScenePrivate.SetWorldFact` sets a fact that NPC lines and routines can use, and
+  `CombatArena.IncludeNpcs` brings combat NPCs into a script's arena. See
+  `EncounterExample.cs`, `NpcAlarmBellExample.cs`, `CombatNpcArenaExample.cs` and
+  `CombatNpcWeaponExample.cs` in `examples/official/`.
+- Snow: `PrecipitationType.Snow` with `PrecipitationProperties.FlakeSize`.
+  `PrecipitationFields.All` now includes `FlakeSize`. A script recompiled with
+  `All` and no `FlakeSize` selects the finest flakes (0); the scene default is 0.3.
+- Script HUDs: private layers get `HudLayer.HideModeChip`, `PointerOnly` and
+  `DismissBehavior` (`HudDismissBehavior`). Each script can now show a player 64
+  different images.
+- `AnimationBoneSubset.Face` plays only the face part of an animation. The
+  animation needs face motion made for the avatar's head.
+- `assemblies/Sansar.Simulation.xml` and `api-docs/` also list
+  `ScriptTransactionsArcade`. Like the other example classes there, it is not
+  script API, and the shipped assembly leaves it out.
+
 New in **48.2.0**:
 
 - Script camera heading lock: `ScriptCameraOptions.AgentHeading` takes a

@@ -1,0 +1,720 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.Motion</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.Motion">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.Motion:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.Motion:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.Motion:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.Motion">Motion  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.Motion:Summary">Scene script batch motion service. Installs engine-driven looping motions, reads/writes poses in bulk, runs bulk finite moves with one aggregate completion, and watches spherical triggers.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.Motion:Signature">[Sansar.Script.Interface]<br />public class  <b>Motion</b> : <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.Motion:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.Motion:Docs:Remarks">
+        <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.Motion:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.
+							</p>
+        <h2 class="Section">Public Fields</h2>
+        <div class="SectionBox" id="Public Fields">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>const </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.Motion.MaxBatchRows">MaxBatchRows</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i> (16384). Maximum number of rows accepted by a single batch call.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>const </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#F:Sansar.Simulation.Motion.WatchRingCapacity">WatchRingCapacity</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>
+                  </i> (4096). Fixed capacity of each spherical watch FIFO ring before drop-newest overflow.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="../Sansar.Script/InstanceInterface.html#P:Sansar.Script.InstanceInterface.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. 
+            Whether or not this interface is valid.
+             (<i>Inherited from <a href="../Sansar.Script/InstanceInterface.html">Sansar.Script.InstanceInterface</a>.</i>)</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[])">GetPoses</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Simulation/PoseRow.html">PoseRow</a>[])<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Reads world-space poses and linear velocities for a batch of objects directly into a caller-owned array.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult})">MoveMany</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;MoveManyResult&gt;</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[]</nobr><blockquote>Starts finite moves for a batch of objects with ONE aggregate completion callback when all rows finish.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[])">SetMotions</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Simulation/MotionSpec.html">MotionSpec</a>[])<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[]</nobr><blockquote>Admits looping or finite motions for a batch of objects in ONE native crossing and queues ONE main-thread world task applied before the next simulation step.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[],System.Int32[])">SetMotions</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Simulation/MotionSpec.html">MotionSpec</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[])<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Admits looping or finite motions into a caller-owned result array (zero managed allocations) and queues ONE main-thread world task.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[])">SetPoses</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Simulation/PoseRow.html">PoseRow</a>[])<blockquote>Queues immediate zero-duration pose writes for a batch of objects in ONE native crossing and ONE main-thread world task.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[])">SetPoses</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Simulation/PoseRow.html">PoseRow</a>[], <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[])<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Queues immediate zero-duration pose writes for a batch of objects and writes per-row admission codes into a caller-owned array (zero managed allocations).</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single)">WatchSphere</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar/Vector.html">Sansar.Vector</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>)<nobr> : <a href="../Sansar.Simulation/MotionWatch.html">MotionWatch</a></nobr><blockquote>Watches a set of objects against a fixed world-space sphere. Initial membership is seeded without Enter events.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector)">WatchSphere</a>
+                  </b>(<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[], <a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a>, <a href="../Sansar/Vector.html">Sansar.Vector</a>)<nobr> : <a href="../Sansar.Simulation/MotionWatch.html">MotionWatch</a></nobr><blockquote>Watches a set of objects against a sphere centered on a moving object's root position.</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.Motion:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[])">GetPoses Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):member">
+          <div class="msummary">Reads world-space poses and linear velocities for a batch of objects directly into a caller-owned array.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>GetPoses</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar.Simulation/PoseRow.html">PoseRow</a>[] dst)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Object IDs to query.</dd>
+              <dt>
+                <i>dst</i>
+              </dt>
+              <dd>Caller-owned destination array (length at least <i>ids</i>.Length).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):Returns">Number of rows read successfully (<a href="../Sansar.Simulation/PoseRow.html#F:Sansar.Simulation.PoseRow.status">PoseRow.status</a> == 0).</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.Motion.MaxBatchRows">MaxBatchRows Field</h3>
+        <blockquote id="F:Sansar.Simulation.Motion.MaxBatchRows:member">
+          <div class="msummary">Maximum number of rows accepted by a single batch call.</div>
+          <p>
+            <b>Value: </b>16384</p>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public const <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>MaxBatchRows</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.Motion.MaxBatchRows:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.Motion.MaxBatchRows:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult})">MoveMany Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult}):member">
+          <div class="msummary">Starts finite moves for a batch of objects with ONE aggregate completion callback when all rows finish.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[] <b>MoveMany</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar.Simulation/MoveSegment.html">MoveSegment</a>[] segs, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action`1">Action&lt;MoveManyResult&gt;</a> done)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult}):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Target object IDs.</dd>
+              <dt>
+                <i>segs</i>
+              </dt>
+              <dd>Matching finite move segments.</dd>
+              <dt>
+                <i>done</i>
+              </dt>
+              <dd>Optional aggregate completion callback invoked once when all rows reach a terminal state.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult}):Returns">Per-row admission result codes (0 = <a href="../Sansar.Simulation/MotionResult.html#F:Sansar.Simulation.MotionResult.Ok">MotionResult.Ok</a>).</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult}):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.MoveMany(Sansar.Script.ObjectId[],Sansar.Simulation.MoveSegment[],System.Action{Sansar.Simulation.MoveManyResult}):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[])">SetMotions Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[]):member">
+          <div class="msummary">Admits looping or finite motions for a batch of objects in ONE native crossing and queues ONE main-thread world task applied before the next simulation step.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[] <b>SetMotions</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar.Simulation/MotionSpec.html">MotionSpec</a>[] specs)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[]):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Target object IDs.</dd>
+              <dt>
+                <i>specs</i>
+              </dt>
+              <dd>Matching motion specifications (same length as <i>ids</i>).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[]):Returns">Per-row admission result codes (0 = <a href="../Sansar.Simulation/MotionResult.html#F:Sansar.Simulation.MotionResult.Ok">MotionResult.Ok</a>).</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[]):Remarks">
+            Deferred visibility: poses change on the next simulation step, so an immediate <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[])">Motion.GetPoses(Sansar.Script.ObjectId[], PoseRow[])</a> in the same script turn still sees the prior pose.
+            Eligibility: objects must exist, be Movable From Script, not an avatar, not attached, not held/grabbed, and have either no rigid body or a keyframed body.
+            Replacement: looping specs and finite specs without <a href="../Sansar.Simulation/MotionFlags.html#F:Sansar.Simulation.MotionFlags.Enqueue">MotionFlags.Enqueue</a> cancel active or queued movement (including legacy Mover commands) on admitted objects.
+            <a href="../Sansar.Simulation/MotionResult.html#F:Sansar.Simulation.MotionResult.Ok">MotionResult.Ok</a> guarantees admission at submission time; the main-thread task rechecks grab generation, attachment ownership, and world presence before applying.
+            </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[],System.Int32[])">SetMotions Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[],System.Int32[]):member">
+          <div class="msummary">Admits looping or finite motions into a caller-owned result array (zero managed allocations) and queues ONE main-thread world task.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>SetMotions</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar.Simulation/MotionSpec.html">MotionSpec</a>[] specs, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[] results)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[],System.Int32[]):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Target object IDs.</dd>
+              <dt>
+                <i>specs</i>
+              </dt>
+              <dd>Matching motion specifications.</dd>
+              <dt>
+                <i>results</i>
+              </dt>
+              <dd>Caller-owned array receiving per-row admission result codes.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[],System.Int32[]):Returns">Number of rows admitted with <a href="../Sansar.Simulation/MotionResult.html#F:Sansar.Simulation.MotionResult.Ok">MotionResult.Ok</a>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[],System.Int32[]):Remarks">See <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[])">Motion.SetMotions(Sansar.Script.ObjectId[], MotionSpec[])</a> for deferred visibility, eligibility, replacement vs. Enqueue, and <a href="../Sansar.Simulation/MotionResult.html#F:Sansar.Simulation.MotionResult.Ok">MotionResult.Ok</a> semantics.</div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetMotions(Sansar.Script.ObjectId[],Sansar.Simulation.MotionSpec[],System.Int32[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[])">SetPoses Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):member">
+          <div class="msummary">Queues immediate zero-duration pose writes for a batch of objects in ONE native crossing and ONE main-thread world task.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>SetPoses</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar.Simulation/PoseRow.html">PoseRow</a>[] poses)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Target object IDs.</dd>
+              <dt>
+                <i>poses</i>
+              </dt>
+              <dd>World-space poses (position and rotation used per row; length at least <i>ids</i>.Length).</dd>
+            </dl>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):Remarks">
+            Deferred visibility: admitted writes execute on the main thread before the next simulation step, so an immediate <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.GetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[])">Motion.GetPoses(Sansar.Script.ObjectId[], PoseRow[])</a> in the same script turn still observes the pre-write pose.
+            Invalid, non-movable, attached, dynamic/static, or held rows are filtered out; use <a href="../Sansar.Simulation/Motion.html#M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[])">Motion.SetPoses(Sansar.Script.ObjectId[], PoseRow[], Int32[])</a> to inspect per-row admission results.
+            Admitted writes cancel any active or queued movement (including legacy Mover commands) on those objects.
+            </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[])">SetPoses Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[]):member">
+          <div class="msummary">Queues immediate zero-duration pose writes for a batch of objects and writes per-row admission codes into a caller-owned array (zero managed allocations).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>SetPoses</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar.Simulation/PoseRow.html">PoseRow</a>[] poses, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a>[] results)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[]):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Target object IDs.</dd>
+              <dt>
+                <i>poses</i>
+              </dt>
+              <dd>World-space poses (length at least <i>ids</i>.Length).</dd>
+              <dt>
+                <i>results</i>
+              </dt>
+              <dd>Caller-owned array receiving per-row <a href="../Sansar.Simulation/MotionResult.html">Sansar.Simulation.MotionResult</a> admission codes (length at least <i>ids</i>.Length).</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[]):Returns">Number of rows admitted with <a href="../Sansar.Simulation/MotionResult.html#F:Sansar.Simulation.MotionResult.Ok">MotionResult.Ok</a>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[]):Remarks">
+            Deferred visibility: admitted writes execute on the main thread before the next simulation step; <a href="../Sansar.Simulation/MotionResult.html#F:Sansar.Simulation.MotionResult.Ok">MotionResult.Ok</a> indicates admission at submission time and main-thread application rechecks grab generation and attachment ownership.
+            Admitted writes cancel any active or queued movement on those objects.
+            </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.SetPoses(Sansar.Script.ObjectId[],Sansar.Simulation.PoseRow[],System.Int32[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="F:Sansar.Simulation.Motion.WatchRingCapacity">WatchRingCapacity Field</h3>
+        <blockquote id="F:Sansar.Simulation.Motion.WatchRingCapacity:member">
+          <div class="msummary">Fixed capacity of each spherical watch FIFO ring before drop-newest overflow.</div>
+          <p>
+            <b>Value: </b>4096</p>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public const <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>WatchRingCapacity</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.Motion.WatchRingCapacity:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="F:Sansar.Simulation.Motion.WatchRingCapacity:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single)">WatchSphere Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single):member">
+          <div class="msummary">Watches a set of objects against a fixed world-space sphere. Initial membership is seeded without Enter events.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/MotionWatch.html">MotionWatch</a> <b>WatchSphere</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar/Vector.html">Sansar.Vector</a> center, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> radius)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Object IDs whose root positions will be tested once per simulation step.</dd>
+              <dt>
+                <i>center</i>
+              </dt>
+              <dd>World-space sphere center.</dd>
+              <dt>
+                <i>radius</i>
+              </dt>
+              <dd>Positive finite sphere radius in metres.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single):Returns">A watch handle delivering bounded <a href="../Sansar.Simulation/MotionWatch.html#E:Sansar.Simulation.MotionWatch.BatchReady">MotionWatch.BatchReady</a> notifications and synchronous <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a>. Inspect <a href="../Sansar.Simulation/MotionWatch.html#P:Sansar.Simulation.MotionWatch.IsValid">MotionWatch.IsValid</a> and <a href="../Sansar.Simulation/MotionWatch.html#P:Sansar.Simulation.MotionWatch.FailureReason">MotionWatch.FailureReason</a> for world/capacity failures.</blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentNullException">ArgumentNullException</a>
+                </td>
+                <td>Thrown if <i>ids</i> is null.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>Thrown if <i>ids</i> is empty or exceeds <a href="../Sansar.Simulation/Motion.html#F:Sansar.Simulation.Motion.MaxBatchRows">Motion.MaxBatchRows</a>, <i>center</i> is non-finite, or <i>radius</i> is not finite and positive.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Vector,System.Single):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector)">WatchSphere Method</h3>
+        <blockquote id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector):member">
+          <div class="msummary">Watches a set of objects against a sphere centered on a moving object's root position.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/MotionWatch.html">MotionWatch</a> <b>WatchSphere</b> (<a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a>[] ids, <a href="../Sansar.Script/ObjectId.html">Sansar.Script.ObjectId</a> centerObject, <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Single">float</a> radius, <a href="../Sansar/Vector.html">Sansar.Vector</a> offset)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector):Parameters">
+            <dl>
+              <dt>
+                <i>ids</i>
+              </dt>
+              <dd>Object IDs whose root positions will be tested once per simulation step.</dd>
+              <dt>
+                <i>centerObject</i>
+              </dt>
+              <dd>Non-zero valid object whose root position moves the sphere center each step.</dd>
+              <dt>
+                <i>radius</i>
+              </dt>
+              <dd>Positive finite sphere radius in metres.</dd>
+              <dt>
+                <i>offset</i>
+              </dt>
+              <dd>Optional world-space offset added to <i>centerObject</i>'s root position.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector):Returns">A watch handle delivering bounded <a href="../Sansar.Simulation/MotionWatch.html#E:Sansar.Simulation.MotionWatch.BatchReady">MotionWatch.BatchReady</a> notifications and synchronous <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a>. Inspect <a href="../Sansar.Simulation/MotionWatch.html#P:Sansar.Simulation.MotionWatch.IsValid">MotionWatch.IsValid</a> and <a href="../Sansar.Simulation/MotionWatch.html#P:Sansar.Simulation.MotionWatch.FailureReason">MotionWatch.FailureReason</a> for missing center (<a href="../Sansar.Simulation/WatchFailureReason.html#F:Sansar.Simulation.WatchFailureReason.InvalidCenter">WatchFailureReason.InvalidCenter</a>) or world/capacity failures.</blockquote>
+          <h4 class="Subsection">Exceptions</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector):Exceptions">
+            <table class="TypeDocumentation">
+              <tr>
+                <th>Type</th>
+                <th>Reason</th>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentNullException">ArgumentNullException</a>
+                </td>
+                <td>Thrown if <i>ids</i> is null.</td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.ArgumentException">ArgumentException</a>
+                </td>
+                <td>Thrown if <i>centerObject</i> is <a href="../Sansar.Script/ObjectId.html#F:Sansar.Script.ObjectId.Invalid">Sansar.Script.ObjectId.Invalid</a> or unset/zero, <i>ids</i> is empty or exceeds <a href="../Sansar.Simulation/Motion.html#F:Sansar.Simulation.Motion.MaxBatchRows">Motion.MaxBatchRows</a>, <i>offset</i> is non-finite, or <i>radius</i> is not finite and positive.</td>
+              </tr>
+            </table>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector):Remarks">
+            If a live <i>centerObject</i> is later removed from the world, the watch emits one <a href="../Sansar.Simulation/WatchEventKind.html#F:Sansar.Simulation.WatchEventKind.Removed">WatchEventKind.Removed</a> row with <i>centerObject</i>'s ID and stops evaluating further crossings while <a href="../Sansar.Simulation/MotionWatch.html#P:Sansar.Simulation.MotionWatch.IsValid">MotionWatch.IsValid</a> remains true so pending rows can still be drained and disposed.
+            </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.Motion.WatchSphere(Sansar.Script.ObjectId[],Sansar.Script.ObjectId,System.Single,Sansar.Vector):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

@@ -162,6 +162,19 @@ namespace ScriptLibrary.Hud
         { return new HudLayout { OffsetX=x,OffsetY=y,Width=width,Height=height,SafeArea=HudSafeArea.PlatformSafe }; }
         internal static HudLayout Center(float width,float height)
         { return new HudLayout { Anchor=HudAnchor.Center,Pivot=HudAnchor.Center,Width=width,Height=height,SafeArea=HudSafeArea.PlatformSafe }; }
+        // A refused image must not stop the kit: the built-in Icon stays and the platform
+        // logs one HUD warning per cause. Drop older art so it never shows for another item.
+        internal static bool Image(HudButton button,TextureResource image)
+        {
+            if (image!=null) try { button.SetImage(image); return true; } catch (InvalidOperationException) { }
+            button.ClearImage(); return false;
+        }
+        internal static bool SameImage(TextureResource a,TextureResource b)
+        {
+            if (a==null || b==null) return false;
+            try { return Object.ReferenceEquals(a,b) || a.ResourceId==b.ResourceId; }
+            catch (NullReferenceException) { return false; } // A disposed resource has no ID.
+        }
         internal static void Remove(Action remove) { try { remove(); } catch (InvalidOperationException) { } }
         internal static void Unsubscribe(List<IEventSubscription> subscriptions)
         { foreach (IEventSubscription s in subscriptions) s.Unsubscribe(); subscriptions.Clear(); }
@@ -194,7 +207,7 @@ namespace ScriptLibrary.Hud
         public string Id { get; }
         public string Name { get; }
         public string Icon { get; }
-        /// <summary>Optional creator item art; Icon remains the load-failure fallback.</summary>
+        /// <summary>Optional creator item art; Icon shows instead if the image is refused or fails to load.</summary>
         public TextureResource Image { get; }
         public int Count { get; }
         public Sansar.Color RarityColor { get; }
@@ -446,6 +459,7 @@ namespace ScriptLibrary.Hud
         private HudProgress weightBar;
         private HudButton detailIcon,use,drop,previous,next;
         private InventoryItem selected;
+        private TextureResource detailImage;
         public HudPanel Panel { get; private set; }
         public HudGrid Grid { get; private set; }
         public HudScroll Scroll { get; private set; }
@@ -716,6 +730,11 @@ namespace ScriptLibrary.Hud
             long epoch=++viewEpoch; RemoveCells(); RemoveActions(); RemovePaging(); selected=null;
             try
             {
+                // Old detail art counts toward the image limit; release it unless this page shows it too.
+                bool detailOnPage=false;
+                for (int index=Page*size;index<Math.Min(filtered.Count,(Page+1)*size);++index)
+                    detailOnPage|=KitParts.SameImage(filtered[index].Image,detailImage);
+                if (!detailOnPage) { detailIcon.ClearImage(); detailImage=null; }
                 for (int cell=0;cell<size;++cell)
                 {
                     int index=Page*size+cell; InventoryItem item=index<filtered.Count ? filtered[index] : null;
@@ -731,7 +750,7 @@ namespace ScriptLibrary.Hud
                     if (item==null) { b.Enabled=false; b.Icon=""; b.Badge=""; b.RarityPips=0; b.ClearAccent(); }
                     else
                     {
-                        b.Icon=item.Icon; if (item.Image!=null) b.SetImage(item.Image);
+                        b.Icon=item.Icon; if (item.Image!=null) KitParts.Image(b,item.Image);
                         b.Tooltip=item.Name; b.Badge=item.Count>1 ? KitParts.Decimal(item.Count) : "";
                         b.Accent=item.RarityColor; b.RarityPips=item.RarityPips;
                         InventoryItem captured=item;
@@ -765,7 +784,7 @@ namespace ScriptLibrary.Hud
             string[] tiers={"COMMON","UNCOMMON","RARE","EPIC","LEGENDARY"};
             rarity.Text=bound==null ? "" : tiers[bound.RarityPips]+(bound.Category.Length==0 ? "" : " \u00b7 "+bound.Category.ToUpperInvariant());
             if (bound!=null) rarity.Color=bound.RarityColor; detailIcon.Icon=bound==null ? "" : bound.Icon;
-            if (bound!=null && bound.Image!=null) detailIcon.SetImage(bound.Image); else detailIcon.ClearImage();
+            detailImage=bound!=null && KitParts.Image(detailIcon,bound.Image) ? bound.Image : null; if (bound==null) detailIcon.ClearImage();
             detailIcon.RarityPips=bound==null ? 0 : bound.RarityPips;
             if (bound==null) detailIcon.ClearAccent(); else detailIcon.Accent=bound.RarityColor;
             float side=SideX,width=SideWidth,half=(width-12)/2;

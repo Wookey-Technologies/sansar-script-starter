@@ -31,6 +31,17 @@ public class PrecipitationExample : SceneObjectScript
         // fields when the controller releases them, as in StopRain below.
     }
 
+    public void StartSnow()
+    {
+        // The rain stops at once and snow builds from nothing over eight seconds.
+        ScenePrivate.SetPrecipitation(new PrecipitationProperties {
+            Fields = PrecipitationFields.Type | PrecipitationFields.Intensity | PrecipitationFields.FlakeSize,
+            Type = PrecipitationType.Snow,
+            Intensity = 0.7f,
+            FlakeSize = 0.8f // 0 is fine flakes, 1 is big clumps
+        }, 8.0f, InterpolationMode.Linear);
+    }
+
     public void StopRain()
     {
         ScenePrivate.ClearPrecipitation(PrecipitationFields.All, 2, InterpolationMode.Linear);

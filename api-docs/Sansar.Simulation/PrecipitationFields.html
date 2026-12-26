@@ -236,6 +236,12 @@
             <td>All supported fields.</td>
           </tr>
           <tr valign="top">
+            <td id="F:Sansar.Simulation.PrecipitationFields.FlakeSize">
+              <b>FlakeSize</b>
+            </td>
+            <td>Snowflake size from zero through one.</td>
+          </tr>
+          <tr valign="top">
             <td id="F:Sansar.Simulation.PrecipitationFields.Intensity">
               <b>Intensity</b>
             </td>
@@ -251,7 +257,8 @@
             <td id="F:Sansar.Simulation.PrecipitationFields.Type">
               <b>Type</b>
             </td>
-            <td>Rain type.</td>
+            <td>Rain or snow. A change with intensity above zero rolls the new type in from zero over the call's seconds
+            (two seconds when that is zero), even when the call leaves out Intensity; the old type stops at once.</td>
           </tr>
           <tr valign="top">
             <td id="F:Sansar.Simulation.PrecipitationFields.Wind">

@@ -1,0 +1,540 @@
+<html>
+  <head>
+    <title>Sansar.Simulation.MotionWatch</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <style>
+        a { text-decoration: none }
+
+        body {margin-left: 20px;margin-right: 20px;}
+
+        div.SideBar {
+        padding-left: 1em;
+        padding-right: 1em;
+        right: 0;
+        float: right;
+        border: thin solid black;
+        background-color: #f2f2f2;
+        }
+
+        .CollectionTitle { font-weight: bold }
+        .PageTitle { font-size: 150%; font-weight: bold }
+
+        .Summary { }
+        .Signature { }
+        .Remarks { }
+        .Members { }
+        .Copyright { }
+
+        .Section { font-size: 125%; font-weight: bold }
+        p.Summary {
+        margin-left: 1em;
+        }
+        .SectionBox { margin-left: 2em }
+        .NamespaceName { font-size: 105%; font-weight: bold }
+        .NamespaceSumary { }
+        .MemberName { font-size: 115%; font-weight: bold; margin-top: 1em }
+        .Subsection { font-size: 105%; font-weight: bold }
+        .SubsectionBox { margin-left: 2em; margin-bottom: 1em }
+
+        .CodeExampleTable { background-color: #f5f5dd; border: thin solid black; padding: .25em; width: 60%;}
+
+        .TypesListing {
+        border-collapse: collapse;
+        }
+
+        td {
+        vertical-align: top;
+        }
+        th {
+        text-align: left;
+        }
+
+        .TypesListing td {
+        margin: 0px;
+        padding: .25em;
+        border: solid gray 1px;
+        }
+
+        .TypesListing th {
+        margin: 0px;
+        padding: .25em;
+        background-color: #f2f2f2;
+        border: solid gray 1px;
+        }
+
+        div.Footer {
+        border-top: 1px solid gray;
+        margin-top: 1.5em;
+        padding-top: 0.6em;
+        text-align: center;
+        color: gray;
+        }
+
+        span.NotEntered /* Documentation for this section has not yet been entered */ {
+        font-style: italic;
+        color: red;
+        }
+
+        [id$=Remarks] span.NotEntered {
+        visibility: hidden;
+        }
+
+        div.Header {
+        background: #B0C4DE;
+        border: double;
+        border-color: white;
+        border-width: 7px;
+        padding: 0.5em;
+        }
+
+        div.Header * {
+        font-size: smaller;
+        }
+
+        div.Note {
+        }
+
+        i.ParamRef {
+        }
+
+        i.subtitle {
+        }
+
+        ul.TypeMembersIndex {
+        text-align: left;
+        background: #F8F8F8;
+        }
+
+        ul.TypeMembersIndex li {
+        display: inline;
+        margin:  0.5em;
+        }
+
+        table.HeaderTable {
+        }
+
+        table.SignatureTable {
+        }
+
+        table.Documentation, table.Enumeration, table.TypeDocumentation {
+        border-collapse: collapse;
+        width: 100%;
+        }
+
+        table.Documentation tr th, table.TypeMembers tr th, table.Enumeration tr th, table.TypeDocumentation tr th {
+        background: whitesmoke;
+        padding: 0.8em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: bottom;
+        }
+
+        table.Documentation tr td, table.TypeMembers tr td, table.Enumeration tr td, table.TypeDocumentation tr td {
+        padding: 0.5em;
+        border: 1px solid gray;
+        text-align: left;
+        vertical-align: top;
+        }
+
+        table.TypeMembers {
+        border: 1px solid #C0C0C0;
+        width: 100%;
+        }
+
+        table.TypeMembers tr td {
+        background: #F8F8F8;
+        border: white;
+        }
+
+        table.Documentation {
+        }
+
+        table.TypeMembers {
+        }
+
+        div.CodeExample {
+        width: 100%;
+        border: 1px solid #DDDDDD;
+        background-color: #F8F8F8;
+        }
+
+        div.CodeExample p {
+        margin: 0.5em;
+        border-bottom: 1px solid #DDDDDD;
+        }
+
+        div.CodeExample div {
+        margin: 0.5em;
+        }
+
+        h4 {
+        margin-bottom: 0;
+        }
+
+        div.Signature {
+        border: 1px solid #C0C0C0;
+        background: #F2F2F2;
+        padding: 1em;
+        }
+    </style>
+    <script type="text/JavaScript">
+      function toggle_display (block) {
+        var w = document.getElementById (block);
+        var t = document.getElementById (block + ":toggle");
+        if (w.style.display == "none") {
+          w.style.display = "block";
+          t.innerHTML = "⊟";
+        } else {
+          w.style.display = "none";
+          t.innerHTML = "⊞";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="CollectionTitle">
+      <a href="../index.html">Sansar.Simulation</a> : <a href="index.html">Sansar.Simulation Namespace</a></div>
+    <div class="SideBar">
+      <p>
+        <a href="#T:Sansar.Simulation.MotionWatch">Overview</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MotionWatch:Signature">Signature</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MotionWatch:Docs">Remarks</a>
+      </p>
+      <p>
+        <a href="#Members">Members</a>
+      </p>
+      <p>
+        <a href="#T:Sansar.Simulation.MotionWatch:Members">Member Details</a>
+      </p>
+    </div>
+    <h1 class="PageTitle" id="T:Sansar.Simulation.MotionWatch">MotionWatch  Class</h1>
+    <p class="Summary" id="T:Sansar.Simulation.MotionWatch:Summary">Handle to a native spherical trigger watch with bounded ring buffering and pull-model notifications.</p>
+    <div>
+      <h2>Syntax</h2>
+      <div class="Signature" id="T:Sansar.Simulation.MotionWatch:Signature">[Sansar.Script.Interface]<br />public sealed class  <b>MotionWatch</b> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.IDisposable">IDisposable</a></div>
+    </div>
+    <div class="Remarks" id="T:Sansar.Simulation.MotionWatch:Docs">
+      <h2 class="Section">Remarks</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MotionWatch:Docs:Remarks">
+        <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+      </div>
+      <h2 class="Section">Requirements</h2>
+      <div class="SectionBox" id="T:Sansar.Simulation.MotionWatch:Docs:Version Information">
+        <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+      <h2 class="Section" id="Members">Members</h2>
+      <div class="SectionBox" id="_Members">
+        <p>
+								See Also: Inherited members from
+								<a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Object">object</a>.
+							</p>
+        <h2 class="Section">Public Properties</h2>
+        <div class="SectionBox" id="Public Properties">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MotionWatch.FailureReason">FailureReason</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="../Sansar.Simulation/WatchFailureReason.html">WatchFailureReason</a>
+                  </i>. Reason watch creation failed when <a href="../Sansar.Simulation/MotionWatch.html#P:Sansar.Simulation.MotionWatch.IsValid">MotionWatch.IsValid</a> is false (<a href="../Sansar.Simulation/WatchFailureReason.html#F:Sansar.Simulation.WatchFailureReason.None">WatchFailureReason.None</a> on success).</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MotionWatch.IsValid">IsValid</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a>
+                  </i>. True if the watch was created successfully and has not been disposed.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MotionWatch.LastDroppedCount">LastDroppedCount</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a>
+                  </i>. Exact number of events dropped by the bounded 4,096-row ring since the previous <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a>.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MotionWatch.RemainingCount">RemainingCount</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a>
+                  </i>. Unread events remaining in the ring after the most recent <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a>.</td>
+              </tr>
+              <tr valign="top">
+                <td>[read-only]<div></div></td>
+                <td>
+                  <b>
+                    <a href="#P:Sansar.Simulation.MotionWatch.TotalDroppedCount">TotalDroppedCount</a>
+                  </b>
+                </td>
+                <td>
+                  <i>
+                    <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a>
+                  </i>. Cumulative events dropped across all <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a> calls on this watch.</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Methods</h2>
+        <div class="SectionBox" id="Public Methods">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MotionWatch.Dispose()">Dispose</a>
+                  </b>()<blockquote>Detaches callbacks, suppresses pending notifications, and frees the native watch ring.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">Drain</a>
+                  </b>(<a href="../Sansar.Simulation/WatchEvent.html">WatchEvent</a>[])<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Synchronously drains unread transition events into a caller-owned array without allocating.</blockquote></td>
+              </tr>
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td colspan="2">
+                  <b>
+                    <a href="#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[],System.UInt64@)">Drain</a>
+                  </b>(<a href="../Sansar.Simulation/WatchEvent.html">WatchEvent</a>[], <i>out</i> <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a>)<nobr> : <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a></nobr><blockquote>Synchronously drains unread transition events into a caller-owned array and reports exact dropped rows since the previous drain.</blockquote></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <h2 class="Section">Public Events</h2>
+        <div class="SectionBox" id="Public Events">
+          <div class="SubsectionBox">
+            <table class="TypeMembers">
+              <tr valign="top">
+                <td>
+                  <div>
+                  </div>
+                </td>
+                <td>
+                  <b>
+                    <a href="#E:Sansar.Simulation.MotionWatch.BatchReady">BatchReady</a>
+                  </b>
+                </td>
+                <td>Fires at most once per script service turn while unread rows exist (exact CsCombat BatchReady token-latch semantics).</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="Members" id="T:Sansar.Simulation.MotionWatch:Members">
+      <h2 class="Section" id="MemberDetails">Member Details</h2>
+      <div class="SectionBox" id="_MemberDetails">
+        <h3 id="E:Sansar.Simulation.MotionWatch.BatchReady">BatchReady Event</h3>
+        <blockquote id="E:Sansar.Simulation.MotionWatch.BatchReady:member">
+          <div class="msummary">Fires at most once per script service turn while unread rows exist (exact CsCombat BatchReady token-latch semantics).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />[add: Sansar.Script.Interface]<br />[remove: Sansar.Script.Interface]<br />public event <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Action">Action</a> <b>BatchReady</b> </div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="E:Sansar.Simulation.MotionWatch.BatchReady:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="E:Sansar.Simulation.MotionWatch.BatchReady:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MotionWatch.Dispose()">Dispose Method</h3>
+        <blockquote id="M:Sansar.Simulation.MotionWatch.Dispose():member">
+          <div class="msummary">Detaches callbacks, suppresses pending notifications, and frees the native watch ring.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Void">void</a> <b>Dispose</b> ()</div>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MotionWatch.Dispose():Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MotionWatch.Dispose():Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">Drain Method</h3>
+        <blockquote id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[]):member">
+          <div class="msummary">Synchronously drains unread transition events into a caller-owned array without allocating.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Drain</b> (<a href="../Sansar.Simulation/WatchEvent.html">WatchEvent</a>[] dst)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[]):Parameters">
+            <dl>
+              <dt>
+                <i>dst</i>
+              </dt>
+              <dd>Caller-owned destination buffer.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[]):Returns">Number of events written into <i>dst</i>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[]):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[]):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[],System.UInt64@)">Drain Method</h3>
+        <blockquote id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[],System.UInt64@):member">
+          <div class="msummary">Synchronously drains unread transition events into a caller-owned array and reports exact dropped rows since the previous drain.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Int32">int</a> <b>Drain</b> (<a href="../Sansar.Simulation/WatchEvent.html">WatchEvent</a>[] dst, <i>out</i> <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a> dropped)</div>
+          <h4 class="Subsection">Parameters</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[],System.UInt64@):Parameters">
+            <dl>
+              <dt>
+                <i>dst</i>
+              </dt>
+              <dd>Caller-owned destination buffer.</dd>
+              <dt>
+                <i>dropped</i>
+              </dt>
+              <dd>Exact count of rows omitted because the 4,096-row ring was full.</dd>
+            </dl>
+          </blockquote>
+          <h4 class="Subsection">Returns</h4>
+          <blockquote class="SubsectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[],System.UInt64@):Returns">Number of events written into <i>dst</i>.</blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[],System.UInt64@):Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[],System.UInt64@):Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MotionWatch.FailureReason">FailureReason Property</h3>
+        <blockquote id="P:Sansar.Simulation.MotionWatch.FailureReason:member">
+          <div class="msummary">Reason watch creation failed when <a href="../Sansar.Simulation/MotionWatch.html#P:Sansar.Simulation.MotionWatch.IsValid">MotionWatch.IsValid</a> is false (<a href="../Sansar.Simulation/WatchFailureReason.html#F:Sansar.Simulation.WatchFailureReason.None">WatchFailureReason.None</a> on success).</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="../Sansar.Simulation/WatchFailureReason.html">WatchFailureReason</a> <b>FailureReason</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MotionWatch.FailureReason:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.FailureReason:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.FailureReason:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MotionWatch.IsValid">IsValid Property</h3>
+        <blockquote id="P:Sansar.Simulation.MotionWatch.IsValid:member">
+          <div class="msummary">True if the watch was created successfully and has not been disposed.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.Boolean">bool</a> <b>IsValid</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MotionWatch.IsValid:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.IsValid:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.IsValid:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MotionWatch.LastDroppedCount">LastDroppedCount Property</h3>
+        <blockquote id="P:Sansar.Simulation.MotionWatch.LastDroppedCount:member">
+          <div class="msummary">Exact number of events dropped by the bounded 4,096-row ring since the previous <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a> <b>LastDroppedCount</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MotionWatch.LastDroppedCount:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.LastDroppedCount:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.LastDroppedCount:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MotionWatch.RemainingCount">RemainingCount Property</h3>
+        <blockquote id="P:Sansar.Simulation.MotionWatch.RemainingCount:member">
+          <div class="msummary">Unread events remaining in the ring after the most recent <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a>.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt32">uint</a> <b>RemainingCount</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MotionWatch.RemainingCount:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.RemainingCount:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.RemainingCount:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+        <h3 id="P:Sansar.Simulation.MotionWatch.TotalDroppedCount">TotalDroppedCount Property</h3>
+        <blockquote id="P:Sansar.Simulation.MotionWatch.TotalDroppedCount:member">
+          <div class="msummary">Cumulative events dropped across all <a href="../Sansar.Simulation/MotionWatch.html#M:Sansar.Simulation.MotionWatch.Drain(Sansar.Simulation.WatchEvent[])">MotionWatch.Drain(WatchEvent[])</a> calls on this watch.</div>
+          <h2>Syntax</h2>
+          <div class="Signature">[get: Sansar.Script.Interface]<br />public <a href="http://www.go-mono.com/docs/monodoc.ashx?link=T:System.UInt64">ulong</a> <b>TotalDroppedCount</b>  { get; }</div>
+          <h4 class="Subsection">Value</h4>
+          <blockquote class="SubsectionBox" id="P:Sansar.Simulation.MotionWatch.TotalDroppedCount:Value">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </blockquote>
+          <h2 class="Section">Remarks</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.TotalDroppedCount:Remarks">
+            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
+          </div>
+          <h2 class="Section">Requirements</h2>
+          <div class="SectionBox" id="P:Sansar.Simulation.MotionWatch.TotalDroppedCount:Version Information">
+            <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
+          <hr size="1" />
+        </blockquote>
+      </div>
+    </div>
+    <hr size="1" />
+    <div class="Copyright">
+    </div>
+  </body>
+</html>

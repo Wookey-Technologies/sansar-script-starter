@@ -1313,9 +1313,9 @@
             </dl>
           </blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.HudButton.SetBackground(Sansar.Simulation.TextureResource,System.Int32,System.Int32,System.Int32,System.Int32):Remarks">
-            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
-          </div>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudButton.SetBackground(Sansar.Simulation.TextureResource,System.Int32,System.Int32,System.Int32,System.Int32):Remarks">Each player can be shown 64 different images from one script (its broadcast layers plus that player's private layers) and 128 across all scripts.
+            Going over raises InvalidOperationException, keeps the previous art and logs one HUD warning. Images also use viewer memory: width x height x 8 bytes
+            (1024 = 8 MiB, 512 = 2 MiB, 256 = 0.5 MiB), up to 48 MiB per script and 96 MiB in total per player. An image that does not fit shows the theme background and logs a HUD warning.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.HudButton.SetBackground(Sansar.Simulation.TextureResource,System.Int32,System.Int32,System.Int32,System.Int32):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
@@ -1338,9 +1338,9 @@
             </dl>
           </blockquote>
           <h2 class="Section">Remarks</h2>
-          <div class="SectionBox" id="M:Sansar.Simulation.HudButton.SetImage(Sansar.Simulation.TextureResource):Remarks">
-            <span class="NotEntered">Documentation for this section has not yet been entered.</span>
-          </div>
+          <div class="SectionBox" id="M:Sansar.Simulation.HudButton.SetImage(Sansar.Simulation.TextureResource):Remarks">Each player can be shown 64 different images from one script (its broadcast layers plus that player's private layers) and 128 across all scripts.
+            Going over raises InvalidOperationException, keeps the previous art and logs one HUD warning. Images also use viewer memory: width x height x 8 bytes
+            (1024 = 8 MiB, 512 = 2 MiB, 256 = 0.5 MiB), up to 48 MiB per script and 96 MiB in total per player. An image that does not fit shows the Icon and logs a HUD warning.</div>
           <h2 class="Section">Requirements</h2>
           <div class="SectionBox" id="M:Sansar.Simulation.HudButton.SetImage(Sansar.Simulation.TextureResource):Version Information">
             <b>Namespace: </b>Sansar.Simulation<br /><b>Assembly: </b>Sansar.Simulation (in Sansar.Simulation.dll)<br /><b>Assembly Versions: </b>1.1.0.0</div>
