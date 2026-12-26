@@ -148,18 +148,20 @@ New in **48.8.0**:
   first), `ScenePrivate.GetPurchases` looks up a player's purchases of a listing
   over the past 30 days, and `ScenePrivate.PayReward` pays a player from a game
   wallet. `PayReward` works only after the wallet's owner links the world and
-  approves the script. These calls move real S$ and don't work in edit mode. Only
-  `PromptPurchaseStatus.Purchased` and `PayRewardStatus.Ok` mean the money moved.
-  After `Pending`, call again with the same attempt ID or idempotency key and the
-  same inputs; a new one can charge or pay twice. Use
+  approves the script. None of the three work in edit mode. `PromptPurchase` and
+  `PayReward` move real S$: only `PromptPurchaseStatus.Purchased` and
+  `PayRewardStatus.Ok` mean the money moved. After `Pending`, call again with the
+  same attempt ID or idempotency key and the same inputs; a new one can charge or
+  pay twice. Repeating a paid attempt returns `Purchased` with the original
+  receipt, so save each receipt's `TransactionId` and grant its item only once. Use
   `SceneInfo.TransactionExperienceId` to tie saved prizes to their world. See
   `examples/official/ScriptTransactionsArcade.cs`.
 - Batch motion: `ScenePrivate.Motion` (scene scripts only) spins, orbits, swings
   and places up to 16,384 objects per call with `SetMotions`, `SetPoses`, `GetPoses`
   and `MoveMany`. Build rows with the `MotionSpec` and `MoveSegment` factory
-  methods. Objects need Movable From Script and either no rigid body or a
-  keyframed one. `WatchSphere` returns a `MotionWatch` that reports objects
-  entering and leaving a sphere.
+  methods. To be moved, objects need Movable From Script and either no rigid body
+  or a keyframed one; `GetPoses` reads any object. `WatchSphere` returns a
+  `MotionWatch` that reports objects entering and leaving a sphere.
 - Directed hops: `Client.HopTo` throws a player along a `HopPath` of one to four
   `HopLeg`s, and `Client.SetHopChoices` lets the player pick the next hop.
   `SetHopControlStyle`, `SubscribeToHop` and `ClearHops` complete the set. Check
